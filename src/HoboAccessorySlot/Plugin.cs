@@ -296,6 +296,15 @@ public partial class AccessoryBehaviour : MonoBehaviour
             {
                 var def = DefOf(id);
                 var item = ItemDatabase.GetItem(id, 1, false, true);
+                // v2.82: 原版 GUISheetItemDetailContent.ShowItem 在 gUISheet.isActive 时会读 gUISheet.actualManager（0x138），
+                // 它是 null 就直接抛 NRE。GUIManager.CloseGUISheet() 只把 actualManager 置 null、不清 isActive，
+                // 所以关过书（或任何走 CloseGUISheet 的地方）后 isActive 可能还是 true 而 actualManager 是 null —— 这时跳过原版 Show。
+                var gsh = GUIManager.Instance != null ? GUIManager.Instance.gUISheet : null;
+                if (gsh != null && gsh.isActive && gsh.actualManager == null)
+                {
+                    L.LogInfo("[Accessory] hover detail skipped (sheet active, actualManager null) id=" + id);
+                    return;
+                }
                 GUISheetItemDetail.Show(item, 1f);
                 var c = GUISheetItemDetail.Content;
                 if (c != null)

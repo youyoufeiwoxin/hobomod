@@ -291,6 +291,7 @@ public class DevBehaviour : MonoBehaviour
                 case "area": return AreaProbe();
                 case "npcprobe": return NpcProbe.Open();
                 case "inside": return NpcInside.Cmd(p);
+                case "detail4": { try { var inv = Character.Instance.Inventory; if (inv == null || inv.Count == 0) return "inv empty"; var it = inv[0]; if (it == null) return "inv[0] null"; UI.GUISheetItemDetail.Show(it, 1f); return "detail4 ok id=" + ((int)it.id) + " " + it.title + " count=" + inv.Count; } catch (Exception de) { return "detail4 ERR " + de.Message; } }
                 case "detail2": { try { uint di = uint.Parse(p[1]); var it = ItemDatabase.GetItem(di, 1, false, true); var c = GUISheetItemDetail.Content; if (c == null) return "detail2 content null"; c.ShowItem(it, 1f); return "detail2 ok " + di; } catch (Exception de) { return "detail2 ERR " + de.Message; } }
                 case "detail": { try { uint di = uint.Parse(p[1]); var it = ItemDatabase.GetItem(di, 1, false, true); if (it == null) return "detail: item null " + di; UI.GUISheetItemDetail.Show(it, 1f); return "detail shown " + di + " type=" + it.GetType().Name + " title=" + it.title; } catch (Exception de) { return "detail ERR " + de.Message; } }
                 case "areafront": return AreaFront();
@@ -345,7 +346,7 @@ public class DevBehaviour : MonoBehaviour
                 case "heal": LockStats(); return "healed";
                 case "take": if (p.Length >= 2) { uint id = uint.Parse(p[1]); int n = p.Length > 2 ? int.Parse(p[2]) : 1; for (int i = 0; i < n; i++) { bool del; Character.Instance.RemoveItem(id, 1, true, out del); } return "take " + id + " x" + n; } break;
                 case "sheet":
-                    if (p.Length > 1 && (p[1] == "off" || p[1] == "close")) { GUIManager.Instance.CloseGUISheet(); return "sheet closed"; }
+                    if (p.Length > 1 && (p[1] == "off" || p[1] == "close")) { var gsh = GUIManager.Instance != null ? GUIManager.Instance.gUISheet : null; if (gsh != null) gsh.CloseGUI(); else GUIManager.Instance.CloseGUISheet(); return "sheet closed (CloseGUI)"; }
                     GUIManager.Instance.CreateGUISheet(GUISheetBasePrimaryManager.Category.Inv, 0); return "sheet Inv opened";
                 case "rep": if (p.Length >= 3) { var arch = (NPCAttributes.Archetype)Enum.Parse(typeof(NPCAttributes.Archetype), p[1], true); Character.reputations[arch] = int.Parse(p[2]); return "rep " + p[1] + "=" + p[2]; } break;
                 case "continue":
