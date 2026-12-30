@@ -102,10 +102,16 @@ public static class NpcInside
                 if (tk == null) return "TryCast<ITalkable> null";
                 var gm = UI.GUIManager.Instance;
                 if (gm == null) return "GUIManager null";
+                try { L.LogInfo("[Inside] conv active=" + gm.GUIConversation.IsActive); } catch { }
                 L.LogInfo("[Inside] talk #" + idx + " arch " + arch + " -> StartConversation + CreateGUIConversation");
                 try { var gim = gm.GUIInside; if (gim != null) gim.StartConversation(); } catch (Exception ee) { L.LogWarning("[Inside] GUIInside.StartConversation: " + ee.Message); }
                 gm.CreateGUIConversation(tk, true, false, false);
                 return "inside #" + idx + " talk arch " + arch + " -> CreateGUIConversation called";
+            }
+            if (sub == "closetalk")
+            {
+                try { var gm2 = UI.GUIManager.Instance; if (gm2 != null) { string a0 = ""; try { a0 = "active=" + gm2.GUIConversation.IsActive; } catch {} gm2.CloseGUIConversation(); System.Threading.Thread.Sleep(300); string a1 = ""; try { a1 = "active=" + gm2.GUIConversation.IsActive; } catch {} try { if (gm2.GUIConversation.IsActive) gm2.GUIConversation.IsActive = false; } catch (Exception e3) { a1 += " setFAIL:" + e3.Message; } return "closetalk called " + a0 + " -> " + a1; } return "closetalk no gm"; }
+                catch (Exception e2) { return "closetalk ERR " + e2.Message; }
             }
             if (sub == "ui")
             {
