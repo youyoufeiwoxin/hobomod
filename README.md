@@ -2,7 +2,11 @@
 
 Hobo Tough Life（1.20.010）的 MOD 源码 + 内容数据 + 内容工具。基于 BepInEx 6（IL2CPP）+ Harmony，.NET 6。
 
-建议阅读顺序：本页 → `tools/README.md`（改内容）→ `docs/开发错题本.md`（踩过的坑）。
+建议阅读顺序：本页 → `tools/README.md`（改内容）→ `docs/dev-notes.md`（踩过的坑）。
+
+- 文档站：<https://youyoufeiwoxin.github.io/hobomod/>
+- 下载（编译好的插件）：<https://github.com/youyoufeiwoxin/hobomod/releases>
+
 
 ## 目录
 
@@ -15,7 +19,7 @@ Hobo Tough Life（1.20.010）的 MOD 源码 + 内容数据 + 内容工具。基�
 | `src/HoboDevTools` | 开发探针（独立插件，不依赖 HoboCore）：NPC 对话探针 + devctl 文件命令通道 |
 | `packs/` | 内容真源 JSON：`spellbook/`（法术、分区）`alchemy/`（配方）`items/`（物品库+商店）`dialogues/`（对话）`quests/`（任务）`furniture/`（家具） |
 | `tools/` | `modkit.py` 内容命令行（check/deploy/pull/new/clone/list/icon/status/test）、`hobojson.py` 对话/任务 JSON 构造器 + 校验器 → `tools/README.md` |
-| `docs/` | `开发错题本.md`（IL2CPP/HoboEX 踩坑）、`探针总表.md`（devctl 命令） |
+| `docs/` | `dev-notes.md`（开发错题本：IL2CPP/HoboEX 踩坑）、`probe-commands.md`（探针总表）、Pages 首页 `index.md` |
 
 ## 构建
 

@@ -26,7 +26,7 @@
 """
 import json, os, sys, glob, shutil, subprocess, copy
 
-ROOT = os.environ.get("HOBO_ROOT") or os.path.dirname(os.path.abspath(__file__))
+ROOT = os.environ.get("HOBO_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PACKS = os.path.join(ROOT, "packs")
 GAME = os.environ.get("HOBO_GAME_DIR") or ""
 CORE_DATA = os.path.join(ROOT, "02_源码", "HoboCore", "data")
