@@ -91,6 +91,10 @@ public class AlchemyBehaviour : MonoBehaviour
     public AlchemyBehaviour(IntPtr ptr) : base(ptr) { }
 
     AlchemyDb _db;
+    public static AlchemyBehaviour Inst;
+    public AlchemyDb Db => _db;
+    public bool KnowsRecipe(uint result) => _known.Contains(result);
+    public void LearnRecipe(uint result) { if (_known.Add(result)) { SaveKnown(); Log("learned recipe " + result); } }
     bool _registered, _uiBuilt, _open;
     int[] _slot = new int[3];
     readonly HashSet<uint> _known = new HashSet<uint>();
@@ -137,6 +141,7 @@ public class AlchemyBehaviour : MonoBehaviour
     {
         try
         {
+            Inst = this;
             HoboCore.Dev.Tick();
             PotionEffects.Tick();
             KrakenAfter.Tick();

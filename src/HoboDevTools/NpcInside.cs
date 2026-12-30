@@ -146,11 +146,3 @@ public static class NpcInside
         catch (Exception e) { L.LogWarning("[NpcInside] inject: " + e.Message); }
     }
 }
-
-[HarmonyPatch(typeof(UI.GUIInsideManager), "SetInside")]
-public static class PatchInsideSet
-{
-    public static void Prefix(Game.Inside ins) { NpcInside.EnsureInjected(ins); }
-}
-
-

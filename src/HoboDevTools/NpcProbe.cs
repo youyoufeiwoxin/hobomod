@@ -82,24 +82,3 @@ public static class NpcProbe
         catch (Exception ex) { L.LogWarning("[NpcProbe] open: " + ex); return "npcprobe ERR " + ex.Message; }
     }
 }
-
-[HarmonyPatch(typeof(ConversationManager), "GetConversationFromFile")]
-public static class PatchNpcMap
-{
-    public static bool Prefix(NPCAttributes.Archetype archetype, ref FMC_Map __result)
-    {
-        if ((int)archetype != NpcProbe.ArchId) return true;
-        __result = NpcProbe.GetMap();
-        DevPlugin.L.LogInfo("[NpcProbe] served custom map for archetype " + (int)archetype);
-        return false;
-    }
-}
-
-[HarmonyPatch(typeof(Core.Strings.StringsManager), "GetNameArchetype")]
-public static class PatchNpcName
-{
-    public static void Postfix(NPCAttributes.Archetype arch, ref string __result)
-    {
-        if ((int)arch == NpcProbe.ArchId) __result = NpcProbe.NpcName;
-    }
-}
