@@ -199,4 +199,29 @@ public static class UIFactory
         }
         return rt;
     }
+
+    /// <summary>新建一个只带 RectTransform 的空节点（锚点由调用方自己设；Spellbook 书页用）。</summary>
+    public static RectTransform RectGo(string name)
+    {
+        var go = new GameObject(name);
+        return go.AddComponent<RectTransform>();
+    }
+
+    /// <summary>居中定位文本（anchors=0.5,pivot=0.5 + anchoredPosition + sizeDelta）。font 为 null 时用 HUD 字体。</summary>
+    public static TextMeshProUGUI TextAt(Transform parent, string name, float size, Color col, Vector2 pos, Vector2 sizeDelta, TMP_FontAsset font = null, Material fontMat = null)
+    {
+        EnsureFont();
+        var go = new GameObject(name);
+        go.transform.SetParent(parent, false);
+        var rt = go.AddComponent<RectTransform>();
+        rt.anchorMin = new Vector2(0.5f, 0.5f); rt.anchorMax = new Vector2(0.5f, 0.5f); rt.pivot = new Vector2(0.5f, 0.5f);
+        rt.anchoredPosition = pos; rt.sizeDelta = sizeDelta;
+        var t = go.AddComponent<TextMeshProUGUI>();
+        if (t == null) return null;
+        t.fontSize = size; t.color = col; t.alignment = TextAlignmentOptions.Center; t.raycastTarget = false; t.text = "";
+        if (font != null) t.font = font;
+        else { if (_font != null) t.font = _font; if (_fontMat != null) t.fontSharedMaterial = _fontMat; }
+        if (fontMat != null) t.fontSharedMaterial = fontMat;
+        return t;
+    }
 }

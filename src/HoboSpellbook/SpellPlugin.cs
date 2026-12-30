@@ -211,19 +211,8 @@ public partial class SpellBehaviour : MonoBehaviour
     // ------------------------------------------------------------------ sprites
     Sprite LoadSprite(string file)
     {
-        Sprite sp;
-        if (_sprites.TryGetValue(file, out sp)) return sp;
-        try
-        {
-            var path = Path.Combine(_dir, file);
-            if (!File.Exists(path)) { L.LogWarning("[Spell] sprite not found: " + path); _sprites[file] = null; return null; }
-            var tex = new Texture2D(2, 2, TextureFormat.RGBA32, false);
-            if (!ImageConversion.LoadImage(tex, File.ReadAllBytes(path))) { L.LogWarning("[Spell] sprite load failed: " + file); return null; }
-            sp = Sprite.Create(tex, new Rect(0f, 0f, tex.width, tex.height), new Vector2(0.5f, 0.5f));
-            _sprites[file] = sp;
-            return sp;
-        }
-        catch (Exception ex) { L.LogWarning("[Spell] LoadSprite " + file + ": " + ex.Message); return null; }
+        // v2.70：走 HoboCore.UIFactory.SpriteFile（按完整路径缓存，同一张图全插件只读一次）
+        return HoboCore.UIFactory.SpriteFile(Path.Combine(_dir, file));
     }
     Sprite White() { if (_white == null) _white = LoadSprite("ui_white.png"); return _white; }
     Sprite Circle() { if (_circle == null) _circle = LoadSprite("ui_circle.png"); return _circle; }
@@ -234,11 +223,7 @@ public partial class SpellBehaviour : MonoBehaviour
         return rt;
     }
     static GameObject NewRectGo(string name)
-    {
-        var go = new GameObject(name);
-        go.AddComponent<RectTransform>();
-        return go;
-    }
+        => HoboCore.UIFactory.RectGo(name).gameObject;
     Vector2 SlotPos(int i)
     {
         float a = (90f - 45f * i) * Mathf.Deg2Rad;
@@ -247,26 +232,8 @@ public partial class SpellBehaviour : MonoBehaviour
 
     TextMeshProUGUI MakeText(Transform parent, string name, float size, Color col, Vector2 pos, Vector2 sz)
     {
-        var go = new GameObject(name);
-        go.transform.SetParent(parent, false);
-        var rt = go.AddComponent<RectTransform>();
-        CenterRt(rt); rt.anchoredPosition = pos; rt.sizeDelta = sz;
-        var t = go.AddComponent<TextMeshProUGUI>();
-        t.fontSize = size; t.color = col; t.alignment = TextAlignmentOptions.Center;
-        t.raycastTarget = false; t.text = "";
-        try
-        {
-            if (_font == null)
-            {
-                var hud = HUDManager.Instance;
-                var hm = hud != null ? hud.hudMainManager : null;
-                if (hm != null && hm.cashText != null) { _font = hm.cashText.font; _fontMat = hm.cashText.fontSharedMaterial; }
-            }
-            if (_craftFont != null) t.font = _craftFont;
-            else { if (_font != null) t.font = _font; if (_fontMat != null) t.fontSharedMaterial = _fontMat; }
-        }
-        catch (Exception ex) { L.LogWarning("[Spell] GrabFont: " + ex.Message); }
-        return t;
+        // v2.70：走 HoboCore.UIFactory.TextAt（居中锚点 + HUD 字体；_craftFont 优先：书页里借用的原版制作页字体）
+        return HoboCore.UIFactory.TextAt(parent, name, size, col, pos, sz, _craftFont, null);
     }
 
     // ------------------------------------------------------------------ state
