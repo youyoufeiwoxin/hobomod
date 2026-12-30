@@ -291,6 +291,7 @@ public class DevBehaviour : MonoBehaviour
                 case "area": return AreaProbe();
                 case "npcprobe": return NpcProbe.Open();
                 case "inside": return NpcInside.Cmd(p);
+                case "detail": { try { uint di = uint.Parse(p[1]); var it = ItemDatabase.GetItem(di, 1, false, true); if (it == null) return "detail: item null " + di; UI.GUISheetItemDetail.Show(it, 1f); return "detail shown " + di + " type=" + it.GetType().Name + " title=" + it.title; } catch (Exception de) { return "detail ERR " + de.Message; } }
                 case "areafront": return AreaFront();
                 case "cubefront": return CubeFront();
                 case "probestate": return ProbeState();
