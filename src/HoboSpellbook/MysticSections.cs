@@ -100,6 +100,26 @@ public static class AlchemyBook
     }
 
     static DateTime _knownMtimeFor(string key) { try { string kp = Path.GetFullPath(Path.Combine(Path.GetDirectoryName(typeof(AlchemyBook).Assembly.Location), "..", "HoboCore", "alchemy_known_" + key + ".json")); return File.Exists(kp) ? File.GetLastWriteTimeUtc(kp) : DateTime.MinValue; } catch { return DateTime.MinValue; } }
+    // ---- 配方来源：HoboAlchemy 的 TeacherNpc 每教一个写一条 teacher_taught_<guid>.json ----
+    static readonly HashSet<uint> _taught = new HashSet<uint>();
+    static DateTime _taughtMtime = DateTime.MinValue;
+    static string _taughtKey = "";
+    static DateTime TaughtMtimeFor(string key) { try { string kp = Path.GetFullPath(Path.Combine(Path.GetDirectoryName(typeof(AlchemyBook).Assembly.Location), "..", "HoboCore", "teacher_taught_" + key + ".json")); return File.Exists(kp) ? File.GetLastWriteTimeUtc(kp) : DateTime.MinValue; } catch { return DateTime.MinValue; } }
+    public static void RefreshTaught()
+    {
+        try
+        {
+            string key = SaveKey(); var mt = TaughtMtimeFor(key);
+            if (key == _taughtKey && mt == _taughtMtime) return;
+            _taughtKey = key; _taughtMtime = mt;
+            _taught.Clear();
+            var l = HoboCore.StateFile.Load<List<uint>>("teacher_taught_" + key + ".json");
+            if (l != null) foreach (var x in l) _taught.Add(x);
+        }
+        catch (Exception e) { SpellbookPlugin.L.LogWarning("[Spell] teacher_taught: " + e.Message); }
+    }
+    public static bool TaughtByTeacher(uint result) { RefreshTaught(); return _taught.Contains(result); }
+
     public static int KnownCount() { RefreshKnown(); int k = 0; foreach (var r in Recipes) if (r != null && _known.Contains(r.result)) k++; return k; }
     public static AlchemyRecipeDef KnownAt(int i)
     {

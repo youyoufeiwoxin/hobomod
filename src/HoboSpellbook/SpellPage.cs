@@ -608,6 +608,7 @@ public partial class SpellBehaviour : MonoBehaviour
                     var r = AlchemyBook.KnownAt(i); if (r == null) return l;
                     if (!string.IsNullOrEmpty(r.func)) l.Add(new MysticStat { Text = r.func });
                     if (r.dur > 0f) l.Add(new MysticStat { Icon = _icDur, Text = "持续 " + r.dur.ToString("0") + " 秒" });
+                    l.Add(new MysticStat { Text = "来源：" + (AlchemyBook.TaughtByTeacher(r.result) ? "卡雷尔那儿学的" : (r.result == 1341 ? "祖传的方子" : "自己试出来的")) });
                     return l;
                 },
                 IsDimmed = null,

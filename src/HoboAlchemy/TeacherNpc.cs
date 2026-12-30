@@ -28,6 +28,21 @@ public static class TeacherNpc
     public static int Stage() { try { return HoboCore.StateFile.Load<int>(StageFile(), 0); } catch { return 0; } }
     static void SetStage(int v) { try { HoboCore.StateFile.Save(StageFile(), v); } catch (Exception e) { L.LogWarning("[Teacher] SetStage: " + e.Message); } }
 
+    // 「从卡雷尔这儿学的」配方 id 列表（per-save；法术书配方详情里标来源用）
+    static string TaughtFile() { return "teacher_taught_" + HoboCore.SaveScope.WorldKey() + ".json"; }
+    static void RecordTaught(uint result)
+    {
+        try
+        {
+            var l = HoboCore.StateFile.Load<System.Collections.Generic.List<uint>>(TaughtFile());
+            if (l == null) l = new System.Collections.Generic.List<uint>();
+            if (l.Contains(result)) return;
+            l.Add(result);
+            HoboCore.StateFile.Save(TaughtFile(), l);
+        }
+        catch (Exception e) { L.LogWarning("[Teacher] RecordTaught: " + e.Message); }
+    }
+
     // 立绘：原版 GUIInsideManager.heads 是 Archetype → Sprite 的字典（OnAwake 里 Resources.LoadAll 后按 archetype 名填），
     // 没有 3100 → 用 defaultHead（灰剪影）。这里借 Hobo_Dedek(11) 那张「兜帽+花白胡子老头」给 3100（每次进内景/开对话前补一次）。
     public const int HeadSourceArch = 11;
@@ -250,7 +265,7 @@ public static class TeacherNpc
                 for (int i = 0; i < db.recipes.Count; i++)
                 {
                     var rc = db.recipes[i];
-                    if (!beh.KnowsRecipe(rc.result)) { beh.LearnRecipe(rc.result); L.LogInfo("[Teacher] taught recipe result=" + rc.result + " (" + rc.note + ")"); break; }
+                    if (!beh.KnowsRecipe(rc.result)) { beh.LearnRecipe(rc.result); RecordTaught(rc.result); L.LogInfo("[Teacher] taught recipe result=" + rc.result + " (" + rc.note + ")"); break; }
                 }
             }
             if (id == OptGiveBrew)

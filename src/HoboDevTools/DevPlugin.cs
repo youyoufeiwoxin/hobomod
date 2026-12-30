@@ -292,6 +292,43 @@ public class DevBehaviour : MonoBehaviour
                 case "tp": if (p.Length >= 4) { Teleport(new Vector3(float.Parse(p[1]), float.Parse(p[2]), float.Parse(p[3]))); return "tp ok"; } break;
                 case "area": return AreaProbe();
                 case "npcprobe": return NpcProbe.Open();
+                case "interactos":
+                    {
+                        try
+                        {
+                            var igm = UnityEngine.Object.FindObjectOfType<UI.InteractoGlobalManager>();
+                            if (igm == null) return "no InteractoGlobalManager";
+                            var bt = igm.GetType();
+                            var bf = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public;
+                            System.Func<string, object> GM = (n) => { var pp = bt.GetProperty(n, bf); if (pp != null) return pp.GetValue(igm); var ff = bt.GetField(n, bf); return ff != null ? ff.GetValue(igm) : null; };
+                            System.Func<object, long> Ptr = (o) => { if (o == null) return 0; var t2 = o.GetType(); var pp2 = t2.GetProperty("Pointer", bf); if (pp2 != null) { try { return ((IntPtr)pp2.GetValue(o)).ToInt64(); } catch { } } var ff2 = t2.GetField("Pointer", bf); if (ff2 != null) { try { return ((IntPtr)ff2.GetValue(o)).ToInt64(); } catch { } } return 0; };
+                            var sbx = new StringBuilder();
+                            var all = GM("allInteractos"); var near = GM("nearInteractos"); var actual = GM("actualInteracto"); var grp = GM("group"); var camT = GM("myCameraTransform");
+                            int allLen = -1; try { var lp = all.GetType().GetProperty("Length"); if (lp == null) lp = all.GetType().GetProperty("Count"); if (lp != null) allLen = (int)lp.GetValue(all); } catch { }
+                            int nearN = -1; try { var cp = near.GetType().GetProperty("Count"); if (cp != null) nearN = (int)cp.GetValue(near); } catch { }
+                            sbx.Append("all=").Append(allLen).Append(" near=").Append(nearN).Append(" actualIdx=").Append(GM("actualInteractoIndex")).Append(" actual=").Append(actual != null ? actual.GetType().Name : "null").Append(" enabled=").Append(GM("isEnabled")).Append(" camT=").Append(camT != null).Append(" minAngle=").Append(GM("minAngle")).Append(" actualMinAngle=").Append(GM("actualMinAngle"));
+                            if (grp != null) { try { var gg = grp as UnityEngine.CullingGroup; if (gg != null) { sbx.Append(" grp.enabled=").Append(gg.enabled).Append(" grp.cam=").Append(gg.targetCamera != null); } else sbx.Append(" grpType=").Append(grp.GetType().Name); } catch (Exception eg) { sbx.Append(" grpERR=").Append(eg.Message); } }
+                            if (near != null && nearN > 0 && nearN < 80) { try { var idxp = near.GetType().GetProperty("Item"); var s2 = new StringBuilder(); for (int i = 0; i < nearN; i++) s2.Append(idxp.GetValue(near, new object[] { i })).Append(" "); sbx.Append(" nearIdx=[").Append(s2).Append("]"); } catch { } }
+                            int pubIdx = -1;
+                            try
+                            {
+                                var pmX = UnityEngine.Object.FindObjectOfType<Game.Props_Manager>();
+                                var insArr = pmX != null ? pmX.allInsides : null;
+                                if (insArr != null && insArr.Length > 2 && insArr[2] != null)
+                                {
+                                    long pubPtr = Ptr(insArr[2]);
+                                    var ip = all.GetType().GetProperty("Item");
+                                    for (int i = 0; i < allLen; i++) { var o = ip.GetValue(all, new object[] { i }); if (Ptr(o) == pubPtr) { pubIdx = i; break; } }
+                                    sbx.Append(" pubIdx=").Append(pubIdx).Append(" pubPtr=").Append(pubPtr.ToString("X")); try { sbx.Append(" IsEmpty=").Append(insArr[2].IsEmpty()); } catch (Exception e7) { sbx.Append(" IsEmptyERR=").Append(e7.Message); } try { sbx.Append(" iconStr=").Append(insArr[2].GetIconString()); } catch (Exception e8) { sbx.Append(" iconStrERR=").Append(e8.Message); } try { var gm2 = UI.GUIManager.Instance; if (gm2 != null) { var gmt = gm2.GetType(); System.Func<string, object> GM2 = (n) => { var pp = gmt.GetProperty(n, bf); if (pp != null) return pp.GetValue(gm2); var ff = gmt.GetField(n, bf); return ff != null ? ff.GetValue(gm2) : null; }; sbx.Append(" isGUIActive=").Append(GM2("isGUIActive")); var nms = new[] { "gUISheet", "gUIDecorate", "gUIConversation", "gUIInside", "gUIBench", "gUIHIO" }; foreach (var nm in nms) { var o2 = GM2(nm); string act = "?"; if (o2 != null) { var pp = o2.GetType().GetProperty("isActive", bf); if (pp != null) act = pp.GetValue(o2).ToString(); } sbx.Append(" ").Append(nm).Append("=").Append(o2 != null ? act : "null"); } } } catch (Exception e6) { sbx.Append(" gmERR=").Append(e6.Message); } try { var ct = camT as UnityEngine.Transform; if (ct != null) { var p3 = insArr[2].GetIconPosition(); var dirv = (p3 - ct.position); sbx.Append(" camPos=").Append(ct.position.x.ToString("F1")).Append(",").Append(ct.position.y.ToString("F1")).Append(",").Append(ct.position.z.ToString("F1")).Append(" dist3d=").Append(dirv.magnitude.ToString("F1")).Append(" dot=").Append(UnityEngine.Vector3.Dot(ct.forward, dirv.normalized).ToString("F2")); } } catch (Exception e5) { sbx.Append(" dotERR=").Append(e5.Message); }
+                                    if (pubIdx >= 0) { try { var gg2 = grp as UnityEngine.CullingGroup; if (gg2 != null) { sbx.Append(" vis=").Append(gg2.IsVisible(pubIdx)).Append(" dist=").Append(gg2.GetDistance(pubIdx)); int visN = 0; string firstVis = ""; for (int vi = 0; vi < allLen; vi++) { try { if (gg2.IsVisible(vi)) { visN++; if (visN <= 8) firstVis += vi + " "; } } catch { } } sbx.Append(" visCount=").Append(visN).Append(" [").Append(firstVis).Append("]"); } } catch (Exception e2) { sbx.Append(" visERR=").Append(e2.Message); } }
+                                }
+                                else sbx.Append(" noPropsManager");
+                            }
+                            catch (Exception e3) { sbx.Append(" pubERR=").Append(e3.Message); }
+                            return sbx.ToString();
+                        }
+                        catch (Exception ex) { return "interactos ERR " + ex.Message; }
+                    }
                 case "inside": return NpcInside.Cmd(p);
                 case "detail4": { try { var inv = Character.Instance.Inventory; if (inv == null || inv.Count == 0) return "inv empty"; var it = inv[0]; if (it == null) return "inv[0] null"; UI.GUISheetItemDetail.Show(it, 1f); return "detail4 ok id=" + ((int)it.id) + " " + it.title + " count=" + inv.Count; } catch (Exception de) { return "detail4 ERR " + de.Message; } }
                 case "detail2": { try { uint di = uint.Parse(p[1]); var it = ItemDatabase.GetItem(di, 1, false, true); var c = GUISheetItemDetail.Content; if (c == null) return "detail2 content null"; c.ShowItem(it, 1f); return "detail2 ok " + di; } catch (Exception de) { return "detail2 ERR " + de.Message; } }
