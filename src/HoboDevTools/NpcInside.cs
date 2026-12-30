@@ -87,6 +87,35 @@ public static class NpcInside
                 for (int k = 0; k < res.Length; k++) { var x = res[k]; sb3.Append("\n  [").Append(k).Append("] ").Append(x == null ? "null" : ((int)x.archetype).ToString() + " " + x.GetType().Name); }
                 return sb3.ToString();
             }
+            if (sub == "info")
+            {
+                int idx = int.Parse(p[2]);
+                var ins = arr[idx]; if (ins == null) return "inside null";
+                var sb4 = new StringBuilder();
+                var ap = ins.ActualPosition;
+                sb4.Append("ActualPosition=").Append(ap.x.ToString("F2")).Append(",").Append(ap.y.ToString("F2")).Append(",").Append(ap.z.ToString("F2"));
+                sb4.Append(" InArea=").Append(ins.InArea);
+                var ip = ins.GetIconPosition(); sb4.Append(" iconPos=").Append(ip.x.ToString("F2")).Append(",").Append(ip.y.ToString("F2")).Append(",").Append(ip.z.ToString("F2"));
+                var cv = ins.MyCanvas; sb4.Append(" canvas=").Append(cv != null ? cv.transform.position.x.ToString("F1") + "," + cv.transform.position.y.ToString("F1") + "," + cv.transform.position.z.ToString("F1") + " inDist=" + cv.isInDistance : "null");
+                var hr = ins.OpeningHours; sb4.Append(" hours=").Append(hr.x).Append("-").Append(hr.y);
+                sb4.Append(" wantLock=").Append(ins.WantLock);
+                var plm = Game.PlayerManager.Instance; var pp = plm != null ? plm.transform.position : default(Vector3);
+                sb4.Append(" player=").Append(pp.x.ToString("F1")).Append(",").Append(pp.y.ToString("F1")).Append(",").Append(pp.z.ToString("F1"));
+                sb4.Append(" dist=").Append(Vector3.Distance(pp, ap).ToString("F1"));
+                try
+                {
+                    System.Reflection.MethodInfo mi = null; foreach (var mm in typeof(Game.Inside).GetMethods(System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public)) { if (mm.Name == "IsInteractive" && mm.GetParameters().Length == 2) { mi = mm; break; } }
+                    if (mi != null)
+                    {
+                        object[] oa = new object[] { default(Game.BaseLocker.Reason), 0u };
+                        bool ok2 = (bool)mi.Invoke(ins, oa);
+                        sb4.Append(" isInteractive=").Append(ok2).Append(" reason=").Append(oa[0]);
+                    }
+                    else sb4.Append(" (no IsInteractive)");
+                }
+                catch (Exception e9) { sb4.Append(" isiERR=").Append(e9.InnerException != null ? e9.InnerException.Message : e9.Message); }
+                return sb4.ToString();
+            }
             if (sub == "talk")
             {
                 int idx = int.Parse(p[2]);

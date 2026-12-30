@@ -20,11 +20,33 @@ public static class TeacherNpc
     public const string NpcName = "卡雷尔";
     public const uint HerbId = 383;
     public const string OptWho = "TCH_WHO", OptMutter = "TCH_MUTTER", OptMagic = "TCH_MAGIC", OptAskHerb = "TCH_ASKHERB", OptGiveHerb = "TCH_HERB", OptTeach = "UB_TCH_TEACH", OptDone = "TCH_DONE", OptBye = "TCH_BYE";
+    public const string OptAskCalm = "TCH_ASKCALM", OptGiveCalm = "TCH_CALM", OptWhy = "TCH_WHY";
+    public const uint CalmHerbId = 1303;   // 安神草药（第二道门槛）
     static ManualLogSource L => AlchemyPlugin.L;
 
     static string StageFile() { return "teacher_stage_" + HoboCore.SaveScope.WorldKey() + ".json"; }
     public static int Stage() { try { return HoboCore.StateFile.Load<int>(StageFile(), 0); } catch { return 0; } }
     static void SetStage(int v) { try { HoboCore.StateFile.Save(StageFile(), v); } catch (Exception e) { L.LogWarning("[Teacher] SetStage: " + e.Message); } }
+
+    // 立绘：原版 GUIInsideManager.heads 是 Archetype → Sprite 的字典（OnAwake 里 Resources.LoadAll 后按 archetype 名填），
+    // 没有 3100 → 用 defaultHead（灰剪影）。这里借 Hobo_Dedek(11) 那张「兜帽+花白胡子老头」给 3100（每次进内景/开对话前补一次）。
+    public const int HeadSourceArch = 11;
+    public static void EnsureHead(UI.GUIInsideManager gim)
+    {
+        try
+        {
+            if (gim == null) return;
+            var heads = gim.Heads;
+            if (heads == null) return;
+            if (heads.ContainsKey((NPCAttributes.Archetype)ArchId)) return;
+            UnityEngine.Sprite sp = null;
+            if (heads.ContainsKey((NPCAttributes.Archetype)HeadSourceArch)) sp = heads[(NPCAttributes.Archetype)HeadSourceArch];
+            if (sp == null) return;
+            heads[(NPCAttributes.Archetype)ArchId] = sp;
+            L.LogInfo("[Teacher] head sprite for 3100 <- " + sp.name);
+        }
+        catch (Exception e) { L.LogWarning("[Teacher] head: " + e.Message); }
+    }
 
     public static void EnsureInjected(Game.Inside inside)
     {
@@ -80,9 +102,11 @@ public static class TeacherNpc
                 }
             }
             bool hasNext = nextId != 0;
-            int stage = Stage(); if (stage < 0) stage = 0; if (stage > 4) stage = 4;
+            int stage = Stage(); if (stage < 0) stage = 0; if (stage > 6) stage = 6;
             bool hasHerb = false;
             try { hasHerb = Character.Instance.GetCountOfItemFromInventory(HerbId) > 0; } catch { }
+            bool hasCalm = false;
+            try { hasCalm = Character.Instance.GetCountOfItemFromInventory(CalmHerbId) > 0; } catch { }
 
             var map = new FMC_Map();
             map.isHobo = false; map.archetype = (NPCAttributes.Archetype)ArchId; map.title = NpcName;
@@ -126,9 +150,29 @@ public static class TeacherNpc
                         reactId = "TCH_R_ASKHERB"; reactText = "垃圾桶、草药铺子，随你找。别声张。";
                     }
                     break;
+                case 5:
+                    if (hasCalm)
+                    {
+                        rootText = "……安神草药呢？";
+                        optId = OptGiveCalm; optText = "安神草药，带来了。";
+                        reactId = "TCH_R_CALM"; reactText = "……嗯。成色不错。……行了，接着学吧。";
+                    }
+                    else
+                    {
+                        rootText = "……还没弄来？";
+                        optId = OptAskCalm; optText = "安神草药去哪儿找？";
+                        reactId = "TCH_R_ASKCALM"; reactText = "草药铺子，垃圾堆，随你翻。……别声张。";
+                    }
+                    break;
                 default:
                     rootText = "……坐下吧。";
-                    if (hasNext)
+                    if (stage == 4 && known == 3)
+                    {
+                        // 教完两方（1342/1343）后，第三次“教我炼药”改成要安神草药（门槛），给完才继续教
+                        optId = OptTeach; optText = "教我炼药。";
+                        reactId = "TCH_R_GATE"; reactText = "……停。……先别急着学下一个。……我这儿的安神草药快见底了。去弄一株【安神草药】来。……让我看看你是不是真打算走这条路。";
+                    }
+                    else if (hasNext)
                     {
                         optId = OptTeach; optText = "教我炼药。";
                         reactId = "TCH_R_TEACH"; reactText = "拿好这一方：" + nextNote + "。药材自己凑，火候自己看。熬坏了，别来找我。";
@@ -145,13 +189,21 @@ public static class TeacherNpc
             var rA = MkReact(reactId, reactText);
             reacts.Add(rA); // 1
 
+            bool addWhy = (stage == 4 || stage == 6);   // 学徒阶段的闲聊：问他为什么躲在这儿
+            FMC_Reaction rWhy = null;
+            if (addWhy) { rWhy = MkReact("TCH_R_WHY", "……这条街上，没人会多看一眼一个醉老头子。……二十年前，城那边的人可不这么想。……问那么多干什么，学你的。"); reacts.Add(rWhy); /* 2 */ }
+
             var oA = MkOpt(optId, optText, false, null); oA.nextIndxs.Add(1);
             opts.Add(oA); // 0
+            int whyIdx = -1;
+            if (addWhy) { whyIdx = opts.Count; var oWhy = MkOpt(OptWhy, "你为什么躲在这儿？", false, null); oWhy.nextIndxs.Add(2); opts.Add(oWhy); }
             var oBye = MkOpt(OptBye, "[离开]", true, "#bb786b");
-            opts.Add(oBye); // 1
+            opts.Add(oBye);
+            int byeIdx = opts.Count - 1;
 
-            root.nextIndxs.Add(0); root.nextIndxs.Add(1);
-            rA.nextIndxs.Add(1); // 反应后只剩 [离开]，要推进得重新对话
+            for (int oi = 0; oi < opts.Count; oi++) root.nextIndxs.Add(oi);
+            rA.nextIndxs.Add(byeIdx); // 反应后只剩 [离开]，要推进得重新对话
+            if (rWhy != null) rWhy.nextIndxs.Add(byeIdx);
 
             map.reacts = reacts; map.opts = opts; map.firstIndx = 0;
             try { map.AfterDeserialize(); } catch (Exception ex) { L.LogWarning("[Teacher] AfterDeserialize: " + ex.Message); }
@@ -188,14 +240,27 @@ public static class TeacherNpc
             }
             if (id == OptTeach)
             {
+                if (st == 5) { L.LogInfo("[Teacher] teach blocked (stage=5, waiting for 安神草药)"); return; }
                 if (st < 4) { L.LogInfo("[Teacher] teach blocked (stage=" + st + ")"); return; }
                 var beh = AlchemyBehaviour.Inst; var db = beh != null ? beh.Db : null;
                 if (beh == null || db == null || db.recipes == null) return;
+                int knownNow = 0;
+                for (int k = 0; k < db.recipes.Count; k++) if (beh.KnowsRecipe(db.recipes[k].result)) knownNow++;
+                if (st == 4 && knownNow == 3) { SetStage(5); L.LogInfo("[Teacher] stage 4 -> 5 (ask 1303 安神草药)"); return; }
                 for (int i = 0; i < db.recipes.Count; i++)
                 {
                     var rc = db.recipes[i];
                     if (!beh.KnowsRecipe(rc.result)) { beh.LearnRecipe(rc.result); L.LogInfo("[Teacher] taught recipe result=" + rc.result + " (" + rc.note + ")"); break; }
                 }
+            }
+            if (id == OptGiveCalm)
+            {
+                int cnt2 = 0; try { cnt2 = Character.Instance.GetCountOfItemFromInventory(CalmHerbId); } catch { }
+                if (cnt2 <= 0) { L.LogInfo("[Teacher] give calm: none"); return; }
+                try { bool del; Character.Instance.RemoveItem(CalmHerbId, 1, true, out del); } catch (Exception ee) { L.LogWarning("[Teacher] take calm: " + ee.Message); }
+                SetStage(6);
+                L.LogInfo("[Teacher] stage 5 -> 6 (calm " + cnt2 + "->" + (cnt2 - 1) + ")");
+                return;
             }
         }
         catch (Exception e) { L.LogWarning("[Teacher] OnSelect: " + e.Message); }
@@ -208,6 +273,7 @@ public static class PatchTeacherMap
     public static bool Prefix(NPCAttributes.Archetype archetype, ref FMC_Map __result)
     {
         if ((int)archetype != TeacherNpc.ArchId) return true;
+        try { var gm = UI.GUIManager.Instance; TeacherNpc.EnsureHead(gm != null ? gm.GUIInside : null); } catch { }
         __result = TeacherNpc.GetMap();
         return false;
     }
@@ -225,7 +291,13 @@ public static class PatchTeacherName
 [HarmonyPatch(typeof(UI.GUIInsideManager), "SetInside")]
 public static class PatchTeacherInside
 {
-    public static void Prefix(Game.Inside ins) { TeacherNpc.EnsureInjected(ins); }
+    public static void Prefix(UI.GUIInsideManager __instance, Game.Inside ins) { TeacherNpc.EnsureInjected(ins); TeacherNpc.EnsureHead(__instance); }
+}
+
+[HarmonyPatch(typeof(UI.GUIInsideManager), "OnAwake")]
+public static class PatchTeacherHead
+{
+    public static void Postfix(UI.GUIInsideManager __instance) { TeacherNpc.EnsureHead(__instance); }
 }
 
 [HarmonyPatch(typeof(ConversationActive), "SelectOption")]
