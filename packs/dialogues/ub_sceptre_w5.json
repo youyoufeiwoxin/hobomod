@@ -1,0 +1,374 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Zachy",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W4_Done",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W5_Started",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW5_Z_R1",
+              "text": "......你倒敢开口。\n\n妈的，权杖的事我还没跟你算完呢。行啊，那你说说，拿什么办？",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW5_Z_R2",
+                      "text": "终极全城酒锅......呵，你倒会挑。\n\n行啊。大厨那口锅，全城的酒一样一滴。弄得到吗？",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "StartQuest",
+                              "key": "UB_Sceptre_W5",
+                              "value": 0
+                            },
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_S_W5_Started",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_Sceptre_W5.Node_Zachy_0",
+                              "value": 0
+                            }
+                          ],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW5_Z_ACCEPT_R",
+                              "text": "行。弄到了就端来。别光说。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW5_Z_ACCEPT_E",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW5_Z_ACCEPT",
+                          "text": "我这就去弄。"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "StartQuest",
+                              "key": "UB_Sceptre_W5",
+                              "value": 0
+                            },
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_S_W5_Started",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_Sceptre_W5.Node_Zachy_0",
+                              "value": 0
+                            }
+                          ],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW5_Z_ACCEPT_R2",
+                              "text": "试什么试。弄得到就弄，弄不到就直说。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW5_Z_ACCEPT_E2",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW5_Z_ACCEPT_B",
+                          "text": "......我试试。"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_SW5_Z_R2_C",
+                          "text": "回头再说。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW5_Z_Q1",
+                  "text": "拿一锅终极全城酒锅。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SW5_Z_Q2",
+                  "text": "我还没想好。"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW5_Z_FIRST",
+          "text": "扎奇，下一场终极豪饮，我来办。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W5_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W5_Done",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW5_Z_R3",
+              "text": "锅呢？",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "GiveItem",
+                      "key": "1320",
+                      "value": -1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_S_W5_Done",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Sceptre_W5.Node_Done_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "GiveItem",
+                      "key": "1319",
+                      "value": 1
+                    },
+                    {
+                      "type": "GiveReputation",
+                      "key": "",
+                      "value": 10
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "type": "Item",
+                      "key": "1320",
+                      "value": 1
+                    }
+                  ],
+                  "reactions": [
+                    {
+                      "id": "UB_SW5_Z_HANDIN_R",
+                      "text": "......还真让你弄来了。\n\n我瞧瞧。......嗯，闻着不错。行，就它了。\n\n下一场终极豪饮，照老规矩，老地方。\n\n拿着。这杯子归你了。扎奇的东西，不白给。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_SW5_Z_HANDIN_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW5_Z_HANDIN",
+                  "text": "终极全城酒锅，端来了。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SW5_Z_R3_B",
+                  "text": "再等等。"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW5_Z_TURNIN",
+          "text": "扎奇，终极全城酒锅的事......"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W5_Done",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW5_Z_AFTER_R",
+              "text": "办完了咱俩就两清了。\n\n......行了，别来烦我。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SW5_Z_AFTER_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW5_Z_AFTER",
+          "text": "扎奇，仪式的事......"
+        }
+      ]
+    }
+  ]
+}

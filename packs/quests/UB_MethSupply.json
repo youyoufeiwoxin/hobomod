@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_MethSupply",
+      "questTitle": "冰毒供应商",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Leos",
+      "nodes": [
+        {
+          "id": "Node_Leos",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Leos",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "原版《Varna》之后，费伦茨的实验室开工了。莱奥什说他们收冰毒——一本 120 克朗。找他交货。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_MethSupply",
+            "isDiaryNote": true,
+            "note": "你成了费伦茨帮的低级冰毒供应商：一手交冰毒 557，一手拿钱（120 克朗/份）。"
+          }
+        }
+      ]
+    }
+  ]
+}

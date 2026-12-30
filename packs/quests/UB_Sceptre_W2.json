@@ -1,0 +1,51 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Sceptre_W2",
+      "questTitle": "一文不值的垃圾",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Vanga",
+      "nodes": [
+        {
+          "id": "Node_Vanga",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Vanga",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "扎奇要你给个交代：把下一场终极豪饮办成。可权杖的魔力没了，万加说她补不回来——去找她问清楚：当年那些黑暗碎片，到底是从谁手里来的。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Emil"
+          ]
+        },
+        {
+          "id": "Node_Emil",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Satanista",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "万加说那些黑暗碎片是城里那伙撒旦教徒淘来的——当年经手的是埃米尔。去找他问问：那股力量到底去了哪儿。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Sceptre_W2",
+            "isDiaryNote": true,
+            "note": "埃米尔说碎片早扔了——“不过我们扔的东西，有人捡。”城里最近冒出来的“新朋友”，也在捡那些“垃圾”。"
+          }
+        }
+      ]
+    }
+  ]
+}

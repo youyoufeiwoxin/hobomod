@@ -1,0 +1,13 @@
+{
+  "furniture": [
+    {
+      "id": 1400,
+      "templateId": 472,
+      "title": "炼药锅",
+      "description": "万加给的那口旧锅。把药材丢进去，添把火，架上熬。",
+      "bundle": "cauldron.bundle",
+      "prefab": "Cauldron",
+      "fix": "cauldron"
+    }
+  ]
+}

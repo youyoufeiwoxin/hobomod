@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_PimpDebt",
+      "questTitle": "皮条客 · 吃白食的",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Chicco",
+      "nodes": [
+        {
+          "id": "Node_Chicco",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Chicco",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "站街女来告状：基科睡完了说没钱。去找基科把账要回来——揍他一顿，还是让他欠着翻倍？",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_PimpDebt",
+            "isDiaryNote": true,
+            "note": "基科的事摆平了。回去跟站街女说一声。"
+          }
+        }
+      ]
+    }
+  ]
+}

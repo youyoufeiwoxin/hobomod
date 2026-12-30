@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Sceptre_W5",
+      "questTitle": "仪式之夜",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Zachy",
+      "nodes": [
+        {
+          "id": "Node_Zachy",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Zachy",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "扎奇要一锅「终极全城酒锅」才肯把下一场终极豪饮交给你办。先让大厨炖出轻量版（3 种酒），再把全城能弄到的酒凑齐（22 种，不消耗），请他炖终极版。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Sceptre_W5",
+            "isDiaryNote": true,
+            "note": "扎奇收下了终极全城酒锅。下一场终极豪饮定在老地方，权杖还在你手里。他把自己的银杯给了你。"
+          }
+        }
+      ]
+    }
+  ]
+}

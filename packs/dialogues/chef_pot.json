@@ -1,0 +1,4396 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Specific_Chef",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 0
+            },
+            {
+              "type": "Reputation",
+              "key": "Specific_Chef",
+              "value": 10
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "StartQuest",
+                      "key": "UB_ChefPot",
+                      "value": 0
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Chef_Started",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_ChefPot.Node_Talk_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_CHEF_EXIT_A",
+                          "text": "（走了）"
+                        }
+                      ],
+                      "id": "UB_CHEF_START_A_R",
+                      "text": "什么都行。别是汽油就行。"
+                    }
+                  ],
+                  "id": "UB_CHEF_START_A",
+                  "text": "什么酒都行？"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "StartQuest",
+                      "key": "UB_ChefPot",
+                      "value": 0
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Chef_Started",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_ChefPot.Node_Talk_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_CHEF_EXIT_B",
+                          "text": "（走了）"
+                        }
+                      ],
+                      "id": "UB_CHEF_START_B_R",
+                      "text": "去吧。别空着手回来。"
+                    }
+                  ],
+                  "id": "UB_CHEF_START_B",
+                  "text": "我这就去找。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_START_C",
+                  "text": "我回头再来。"
+                }
+              ],
+              "id": "UB_CHEF_START_R",
+              "text": "搬什么垃圾。今天有正事。\n\n上头要换什么新派菜单，还得用供货商那种现成的袋子。我在这后厨干了二十年，丢不起这个人。\n\n我那道拿手菜还差一样东西。伙计，你平时不是挺能弄到酒的吗？给我弄瓶酒来。不是料酒，也不是香精......是能喝的酒。"
+            }
+          ],
+          "id": "UB_CHEF_START",
+          "text": "大厨，今天不用我搬垃圾了？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_16",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasBeer",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_16",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "16",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_16_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_16_R",
+              "text": "罐装的？行吧。好歹是麦子味。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_16",
+          "text": "递上一瓶酒：罐装啤酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_17",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasBeer",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_17",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "17",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_17_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_17_R",
+              "text": "瓶装的还行。倒吧。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_17",
+          "text": "递上一瓶酒：瓶装啤酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_394",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasBeer",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_394",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "394",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_394_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_394_R",
+              "text": "生啤？行啊伙计，还挺会挑。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_394",
+          "text": "递上一瓶酒：生啤酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_490",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasBeer",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_490",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "490",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_490_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_490_R",
+              "text": "黑的？行，锅里的颜色能深点。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_490",
+          "text": "递上一瓶酒：黑啤酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_653",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasBeer",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_653",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "653",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_653_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_653_R",
+              "text": "爱尔兰的。行。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_653",
+          "text": "递上一瓶酒：爱尔兰啤酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_18",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasWine",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_18",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "18",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_18_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_18_R",
+              "text": "盒装的？......凑合吧。别是醋就行。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_18",
+          "text": "递上一瓶酒：盒装葡萄酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_102",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasWine",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_102",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "102",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_102_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_102_R",
+              "text": "剩下的？行，反正也不差这一口。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_102",
+          "text": "递上一瓶酒：剩下的盒装葡萄酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_206",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasWine",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_206",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "206",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_206_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_206_R",
+              "text": "红酒？行。这锅有救了。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_206",
+          "text": "递上一瓶酒：瓶装红酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_652",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasWine",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_652",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "652",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_652_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_652_R",
+              "text": "奢华红酒？......你舍得？行，倒一点。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_652",
+          "text": "递上一瓶酒：奢华红酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_19",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_19",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "19",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_19_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_19_R",
+              "text": "朗姆？甜的。炖出来香。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_19",
+          "text": "递上一瓶酒：朗姆酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_381",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_381",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "381",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_381_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_381_R",
+              "text": "白朗姆？......这瓶你自己留着吧。我可不敢动。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_381",
+          "text": "递上一瓶酒：白朗姆酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_108",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_108",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "108",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_108_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_108_R",
+              "text": "威士忌？......这瓶你留着吧。倒锅里可惜了。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_108",
+          "text": "递上一瓶酒：威士忌"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_101",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_101",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "101",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_101_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_101_R",
+              "text": "剩下的？行，别浪费。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_101",
+          "text": "递上一瓶酒：剩下的威士忌"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_651",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_651",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "651",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_651_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_651_R",
+              "text": "伏特加？行。实在东西。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_651",
+          "text": "递上一瓶酒：伏特加"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_106",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_106",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "106",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_106_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_106_R",
+              "text": "优质的？......这瓶你自己收着吧。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_106",
+          "text": "递上一瓶酒：优质伏特加"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_654",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_654",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "654",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_654_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_654_R",
+              "text": "波本？......你自己留着吧。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_654",
+          "text": "递上一瓶酒：波本威士忌"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_655",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_655",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "655",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_655_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_655_R",
+              "text": "杜松子？......他妈的，一股松树味儿。倒吧。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_655",
+          "text": "递上一瓶酒：杜松子酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_107",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_107",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "107",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_107_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_107_R",
+              "text": "苦艾？......这东西你自己留着吧。我可不敢往锅里倒。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_107",
+          "text": "递上一瓶酒：苦艾酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_650",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_650",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "650",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_650_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_650_R",
+              "text": "薄荷味的？......行吧，兴许能解腻。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_650",
+          "text": "递上一瓶酒：胡椒薄荷利口酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_581",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_581",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "581",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_581_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_581_R",
+              "text": "月光酒？......全城就这一瓶吧？你留着，我可不敢碰。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_581",
+          "text": "递上一瓶酒：谢尔盖的月光酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_361",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_361",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "361",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_361_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_361_R",
+              "text": "自酿的？好，有股野劲儿。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_361",
+          "text": "递上一瓶酒：自酿果酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_364",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_364",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "364",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_364_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_364_R",
+              "text": "高级自酿？哟，行家啊。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_364",
+          "text": "递上一瓶酒：高级自酿果酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_517",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_517",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "517",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_517_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_517_R",
+              "text": "哟。这瓶你留着。让我闻一下就行。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_517",
+          "text": "递上一瓶酒：传奇威士忌"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_550",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_550",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "550",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_550_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_550_R",
+              "text": "苏格兰的传奇？......你自己收着吧。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_550",
+          "text": "递上一瓶酒：传奇苏格兰威士忌"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_565",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_565",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "565",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_565_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_565_R",
+              "text": "爱尔兰传奇？......好家伙。留着，不能糟蹋。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_565",
+          "text": "递上一瓶酒：传奇爱尔兰威士忌"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_656",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_656",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "656",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_656_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_656_R",
+              "text": "干邑？......你留着吧。我闻闻就够。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_656",
+          "text": "递上一瓶酒：干邑白兰地"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GiveItem",
+              "key": "1300",
+              "value": 1
+            },
+            {
+              "type": "GiveRecipe",
+              "key": "",
+              "value": 201
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_HasBeer",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_HasWine",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_COOK_EX",
+                  "text": "端着锅走了。"
+                }
+              ],
+              "id": "UB_CHEF_COOK_R",
+              "text": "够了。......先给你炖个小的。\n\n来，酒都倒进去了。\n\n尝尝。这锅归你了，配方记好。\n\n想办终极豪饮？这点可不够。你得把全城能弄到的酒一样不落全凑齐。到时候我给你炖一锅真的。"
+            }
+          ],
+          "id": "UB_CHEF_COOK",
+          "text": "这些够炖一锅了吧？先来个小份的。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_16",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasBeer",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_16",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "16",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_16_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_16_R",
+              "text": "罐装的？行吧。好歹是麦子味。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_16",
+          "text": "递上一瓶酒：罐装啤酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_17",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasBeer",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_17",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "17",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_17_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_17_R",
+              "text": "瓶装的还行。倒吧。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_17",
+          "text": "递上一瓶酒：瓶装啤酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_394",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasBeer",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_394",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "394",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_394_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_394_R",
+              "text": "生啤？行啊伙计，还挺会挑。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_394",
+          "text": "递上一瓶酒：生啤酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_490",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasBeer",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_490",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "490",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_490_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_490_R",
+              "text": "黑的？行，锅里的颜色能深点。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_490",
+          "text": "递上一瓶酒：黑啤酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_653",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasBeer",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_653",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "653",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_653_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_653_R",
+              "text": "爱尔兰的。行。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_653",
+          "text": "递上一瓶酒：爱尔兰啤酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_18",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasWine",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_18",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "18",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_18_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_18_R",
+              "text": "盒装的？......凑合吧。别是醋就行。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_18",
+          "text": "递上一瓶酒：盒装葡萄酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_102",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasWine",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_102",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "102",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_102_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_102_R",
+              "text": "剩下的？行，反正也不差这一口。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_102",
+          "text": "递上一瓶酒：剩下的盒装葡萄酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_206",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasWine",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_206",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "206",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_206_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_206_R",
+              "text": "红酒？行。这锅有救了。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_206",
+          "text": "递上一瓶酒：瓶装红酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_652",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasWine",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_652",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "652",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_652_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_652_R",
+              "text": "奢华红酒？......你舍得？行，倒一点。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_652",
+          "text": "递上一瓶酒：奢华红酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_19",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_19",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "19",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_19_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_19_R",
+              "text": "朗姆？甜的。炖出来香。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_19",
+          "text": "递上一瓶酒：朗姆酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_381",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_381",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "381",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_381_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_381_R",
+              "text": "白朗姆？......这瓶你自己留着吧。我可不敢动。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_381",
+          "text": "递上一瓶酒：白朗姆酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_108",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_108",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "108",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_108_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_108_R",
+              "text": "威士忌？......这瓶你留着吧。倒锅里可惜了。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_108",
+          "text": "递上一瓶酒：威士忌"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_101",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_101",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "101",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_101_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_101_R",
+              "text": "剩下的？行，别浪费。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_101",
+          "text": "递上一瓶酒：剩下的威士忌"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_651",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_651",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "651",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_651_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_651_R",
+              "text": "伏特加？行。实在东西。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_651",
+          "text": "递上一瓶酒：伏特加"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_106",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_106",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "106",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_106_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_106_R",
+              "text": "优质的？......这瓶你自己收着吧。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_106",
+          "text": "递上一瓶酒：优质伏特加"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_654",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_654",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "654",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_654_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_654_R",
+              "text": "波本？......你自己留着吧。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_654",
+          "text": "递上一瓶酒：波本威士忌"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_655",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_655",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "655",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_655_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_655_R",
+              "text": "杜松子？......他妈的，一股松树味儿。倒吧。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_655",
+          "text": "递上一瓶酒：杜松子酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_107",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_107",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "107",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_107_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_107_R",
+              "text": "苦艾？......这东西你自己留着吧。我可不敢往锅里倒。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_107",
+          "text": "递上一瓶酒：苦艾酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_650",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_650",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "650",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_650_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_650_R",
+              "text": "薄荷味的？......行吧，兴许能解腻。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_650",
+          "text": "递上一瓶酒：胡椒薄荷利口酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_581",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_581",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "581",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_581_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_581_R",
+              "text": "月光酒？......全城就这一瓶吧？你留着，我可不敢碰。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_581",
+          "text": "递上一瓶酒：谢尔盖的月光酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_361",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_361",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "361",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_361_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_361_R",
+              "text": "自酿的？好，有股野劲儿。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_361",
+          "text": "递上一瓶酒：自酿果酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_364",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_364",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "364",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_364_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_364_R",
+              "text": "高级自酿？哟，行家啊。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_364",
+          "text": "递上一瓶酒：高级自酿果酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_517",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_517",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "517",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_517_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_517_R",
+              "text": "哟。这瓶你留着。让我闻一下就行。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_517",
+          "text": "递上一瓶酒：传奇威士忌"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_550",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_550",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "550",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_550_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_550_R",
+              "text": "苏格兰的传奇？......你自己收着吧。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_550",
+          "text": "递上一瓶酒：传奇苏格兰威士忌"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_565",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_565",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "565",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_565_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_565_R",
+              "text": "爱尔兰传奇？......好家伙。留着，不能糟蹋。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_565",
+          "text": "递上一瓶酒：传奇爱尔兰威士忌"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_656",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_656",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "656",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_656_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_656_R",
+              "text": "干邑？......你留着吧。我闻闻就够。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_656",
+          "text": "递上一瓶酒：干邑白兰地"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_DAILY_EX",
+                  "text": "（走了）"
+                }
+              ],
+              "id": "UB_CHEF_DAILY_R",
+              "text": "熬着呢，别催。"
+            }
+          ],
+          "id": "UB_CHEF_DAILY",
+          "text": "大厨，再露一手？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_AllWines",
+              "value": 1
+            },
+            {
+              "type": "GiveItem",
+              "key": "1320",
+              "value": 1
+            },
+            {
+              "type": "QuestDone",
+              "key": "UB_ChefPot.Node_Done_0",
+              "value": 0
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_AllWines",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_16",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_17",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_394",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_490",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_653",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_18",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_102",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_206",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_652",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_19",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_381",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_108",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_101",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_651",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_106",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_654",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_655",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_107",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_650",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_581",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_361",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_364",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_517",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_550",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_565",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_656",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_1321",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_ALL_EX",
+                  "text": "（走了）"
+                }
+              ],
+              "id": "UB_CHEF_ALL_R",
+              "text": "......还真让你凑齐了。\n\n来，一样滴一点，别多倒。\n\n......行了。这才是全城酒锅。拿好了，够格办终极豪饮了。"
+            }
+          ],
+          "id": "UB_CHEF_ALL",
+          "text": "大厨，全城的酒都凑齐了。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Trio_Job",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Job",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_CHEF_TRIOJOB_R",
+              "text": "洗碗的？让他来。别偷喝我的汤就行。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_TRIOJOB_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_CHEF_TRIOJOB",
+          "text": "后厨缺洗碗的吗？旧糖厂那边有个小伙子想找点活干，叫比格斯。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_1321",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_519",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "519",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE_1321_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE_1321_R",
+              "text": "蜂蜜酒？......你他妈从哪儿弄来的？倒一点，就一点。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE_1321",
+          "text": "递上一瓶酒：佩佩的蜂蜜酒"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_G_1321",
+              "value": 1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Chef_HasSpirit",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_Cooked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Chef_G_519",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "519",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CHEF_GIVE2_1321_EX",
+                  "text": "收好酒瓶。"
+                }
+              ],
+              "id": "UB_CHEF_GIVE2_1321_R",
+              "text": "蜂蜜酒？......你他妈从哪儿弄来的？倒一点，就一点。"
+            }
+          ],
+          "id": "UB_CHEF_GIVE2_1321",
+          "text": "递上一瓶酒：佩佩的蜂蜜酒"
+        }
+      ]
+    }
+  ]
+}

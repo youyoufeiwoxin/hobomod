@@ -1,0 +1,787 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Specific_PaterBurian",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W3_Done",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W4_Started",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW4_P_R1",
+              "text": "哦，圣母玛利亚......孩子，你怎么又把它带来了？\n\n别拿过来。上回我就跟你说过，这东西我弄不了。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW4_P_R2",
+                      "text": "什么？孩子，你恐怕不知道自己在说什么。\n\n那是撒旦的杰作！我隔着老远都能闻出来。上回它只是脏，现在......更糟了。\n\n你是不是又去找过那伙人了？",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW4_P_R3",
+                              "text": "这我帮不了你，孩子。整个教会都帮不了你。\n\n呃......不过......你要是真铁了心，我倒是可以帮你一把。只要你答应我两件事。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW4_P_R4",
+                                      "text": "那场酒神仪式，不能在城里办。\n\n权杖......我猜你也不会交出来。行吧。那你得答应我：别再让它沾血，也别让它再落到那伙人手里。\n\n你答应，我就把圣徽借给你，孩子。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": false,
+                                          "forceHide": true,
+                                          "actions": [
+                                            {
+                                              "type": "StartQuest",
+                                              "key": "UB_Sceptre_W4",
+                                              "value": 0
+                                            },
+                                            {
+                                              "type": "SetGlobalBool",
+                                              "key": "UB_S_W4_Started",
+                                              "value": 1
+                                            },
+                                            {
+                                              "type": "QuestDone",
+                                              "key": "UB_Sceptre_W4.Node_Burian_0",
+                                              "value": 0
+                                            },
+                                            {
+                                              "type": "GiveItem",
+                                              "key": "1318",
+                                              "value": 1
+                                            },
+                                            {
+                                              "type": "GiveReputation",
+                                              "key": "",
+                                              "value": 6
+                                            }
+                                          ],
+                                          "conditions": [],
+                                          "reactions": [
+                                            {
+                                              "id": "UB_SW4_P_ACCEPT_R",
+                                              "text": "给，请收下，孩子。圣·莫里斯的旧圣徽。\n\n可别弄丢了，将来是要还回来的。愿上帝保佑你，孩子！",
+                                              "showNativeExit": false,
+                                              "gameRes": 0,
+                                              "actions": [],
+                                              "conditions": [],
+                                              "options": [
+                                                {
+                                                  "color": "#FF9EC4",
+                                                  "gameType": 0,
+                                                  "difficulty": 0,
+                                                  "forceType": 0,
+                                                  "shopType": 0,
+                                                  "isExit": true,
+                                                  "forceHide": false,
+                                                  "actions": [],
+                                                  "conditions": [],
+                                                  "reactions": [],
+                                                  "id": "UB_SW4_P_ACCEPT_E",
+                                                  "text": "（走了）"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "id": "UB_SW4_P_ACCEPT",
+                                          "text": "我答应你。"
+                                        },
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": false,
+                                          "forceHide": true,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [
+                                            {
+                                              "id": "UB_SW4_P_REFUSE_R",
+                                              "text": "那就算了......\n\n你走吧，孩子。别把那东西带进教堂。",
+                                              "showNativeExit": false,
+                                              "gameRes": 0,
+                                              "actions": [],
+                                              "conditions": [],
+                                              "options": [
+                                                {
+                                                  "color": "#FF9EC4",
+                                                  "gameType": 0,
+                                                  "difficulty": 0,
+                                                  "forceType": 0,
+                                                  "shopType": 0,
+                                                  "isExit": true,
+                                                  "forceHide": false,
+                                                  "actions": [],
+                                                  "conditions": [],
+                                                  "reactions": [],
+                                                  "id": "UB_SW4_P_REFUSE_E",
+                                                  "text": "（走了）"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "id": "UB_SW4_P_R4_B",
+                                          "text": "这我不能答应。"
+                                        },
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW4_P_R4_C",
+                                          "text": "让我想想。"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW4_P_R3_A",
+                                  "text": "哪两件？"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW4_P_R2_A",
+                          "text": "......是。"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW4_P_R3_2",
+                              "text": "这我帮不了你，孩子。整个教会都帮不了你。\n\n呃......不过......你要是真铁了心，我倒是可以帮你一把。只要你答应我两件事。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW4_P_R4_2",
+                                      "text": "那场酒神仪式，不能在城里办。\n\n权杖......我猜你也不会交出来。行吧。那你得答应我：别再让它沾血，也别让它再落到那伙人手里。\n\n你答应，我就把圣徽借给你，孩子。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": false,
+                                          "forceHide": true,
+                                          "actions": [
+                                            {
+                                              "type": "StartQuest",
+                                              "key": "UB_Sceptre_W4",
+                                              "value": 0
+                                            },
+                                            {
+                                              "type": "SetGlobalBool",
+                                              "key": "UB_S_W4_Started",
+                                              "value": 1
+                                            },
+                                            {
+                                              "type": "QuestDone",
+                                              "key": "UB_Sceptre_W4.Node_Burian_0",
+                                              "value": 0
+                                            },
+                                            {
+                                              "type": "GiveItem",
+                                              "key": "1318",
+                                              "value": 1
+                                            },
+                                            {
+                                              "type": "GiveReputation",
+                                              "key": "",
+                                              "value": 6
+                                            }
+                                          ],
+                                          "conditions": [],
+                                          "reactions": [
+                                            {
+                                              "id": "UB_SW4_P_ACCEPT_R_2",
+                                              "text": "给，请收下，孩子。圣·莫里斯的旧圣徽。\n\n可别弄丢了，将来是要还回来的。愿上帝保佑你，孩子！",
+                                              "showNativeExit": false,
+                                              "gameRes": 0,
+                                              "actions": [],
+                                              "conditions": [],
+                                              "options": [
+                                                {
+                                                  "color": "#FF9EC4",
+                                                  "gameType": 0,
+                                                  "difficulty": 0,
+                                                  "forceType": 0,
+                                                  "shopType": 0,
+                                                  "isExit": true,
+                                                  "forceHide": false,
+                                                  "actions": [],
+                                                  "conditions": [],
+                                                  "reactions": [],
+                                                  "id": "UB_SW4_P_ACCEPT_E_2",
+                                                  "text": "（走了）"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "id": "UB_SW4_P_ACCEPT_2",
+                                          "text": "我答应你。"
+                                        },
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": false,
+                                          "forceHide": true,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [
+                                            {
+                                              "id": "UB_SW4_P_REFUSE_R_2",
+                                              "text": "那就算了......\n\n你走吧，孩子。别把那东西带进教堂。",
+                                              "showNativeExit": false,
+                                              "gameRes": 0,
+                                              "actions": [],
+                                              "conditions": [],
+                                              "options": [
+                                                {
+                                                  "color": "#FF9EC4",
+                                                  "gameType": 0,
+                                                  "difficulty": 0,
+                                                  "forceType": 0,
+                                                  "shopType": 0,
+                                                  "isExit": true,
+                                                  "forceHide": false,
+                                                  "actions": [],
+                                                  "conditions": [],
+                                                  "reactions": [],
+                                                  "id": "UB_SW4_P_REFUSE_E_2",
+                                                  "text": "（走了）"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "id": "UB_SW4_P_R4_B_2",
+                                          "text": "这我不能答应。"
+                                        },
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW4_P_R4_C_2",
+                                          "text": "让我想想。"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW4_P_R3_A_2",
+                                  "text": "哪两件？"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW4_P_R2_B",
+                          "text": "只是去问了几句话。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW4_P_Q1",
+                  "text": "得让它重新有力量。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW4_P_R3_3",
+                      "text": "这我帮不了你，孩子。整个教会都帮不了你。\n\n呃......不过......你要是真铁了心，我倒是可以帮你一把。只要你答应我两件事。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW4_P_R4_3",
+                              "text": "那场酒神仪式，不能在城里办。\n\n权杖......我猜你也不会交出来。行吧。那你得答应我：别再让它沾血，也别让它再落到那伙人手里。\n\n你答应，我就把圣徽借给你，孩子。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "StartQuest",
+                                      "key": "UB_Sceptre_W4",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W4_Started",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W4.Node_Burian_0",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "GiveItem",
+                                      "key": "1318",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "GiveReputation",
+                                      "key": "",
+                                      "value": 6
+                                    }
+                                  ],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW4_P_ACCEPT_R_3",
+                                      "text": "给，请收下，孩子。圣·莫里斯的旧圣徽。\n\n可别弄丢了，将来是要还回来的。愿上帝保佑你，孩子！",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW4_P_ACCEPT_E_3",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW4_P_ACCEPT_3",
+                                  "text": "我答应你。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW4_P_REFUSE_R_3",
+                                      "text": "那就算了......\n\n你走吧，孩子。别把那东西带进教堂。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW4_P_REFUSE_E_3",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW4_P_R4_B_3",
+                                  "text": "这我不能答应。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW4_P_R4_C_3",
+                                  "text": "让我想想。"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW4_P_R3_A_3",
+                          "text": "哪两件？"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW4_P_Q2",
+                  "text": "上次你说，只能以毒攻毒。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW4_P_R3_4",
+                      "text": "这我帮不了你，孩子。整个教会都帮不了你。\n\n呃......不过......你要是真铁了心，我倒是可以帮你一把。只要你答应我两件事。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW4_P_R4_4",
+                              "text": "那场酒神仪式，不能在城里办。\n\n权杖......我猜你也不会交出来。行吧。那你得答应我：别再让它沾血，也别让它再落到那伙人手里。\n\n你答应，我就把圣徽借给你，孩子。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "StartQuest",
+                                      "key": "UB_Sceptre_W4",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W4_Started",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W4.Node_Burian_0",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "GiveItem",
+                                      "key": "1318",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "GiveReputation",
+                                      "key": "",
+                                      "value": 6
+                                    }
+                                  ],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW4_P_ACCEPT_R_4",
+                                      "text": "给，请收下，孩子。圣·莫里斯的旧圣徽。\n\n可别弄丢了，将来是要还回来的。愿上帝保佑你，孩子！",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW4_P_ACCEPT_E_4",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW4_P_ACCEPT_4",
+                                  "text": "我答应你。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW4_P_REFUSE_R_4",
+                                      "text": "那就算了......\n\n你走吧，孩子。别把那东西带进教堂。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW4_P_REFUSE_E_4",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW4_P_R4_B_4",
+                                  "text": "这我不能答应。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW4_P_R4_C_4",
+                                  "text": "让我想想。"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW4_P_R3_A_4",
+                          "text": "哪两件？"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW4_P_Q3",
+                  "text": "我想请你帮个忙。"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW4_P_FIRST",
+          "text": "神父，那根权杖的事......"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W4_Started",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW4_P_AFTER_R",
+              "text": "嗯？你答应过我的事，别忘了就行。\n\n去吧，孩子。愿主与你同在。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SW4_P_AFTER_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW4_P_AFTER",
+          "text": "神父，那枚圣徽......"
+        }
+      ]
+    }
+  ]
+}

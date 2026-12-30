@@ -1,0 +1,373 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Bigas",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "GiveItem",
+              "key": "1300",
+              "value": -1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Bigas_Meal",
+              "value": 1
+            },
+            {
+              "type": "QuestDone",
+              "key": "Vortex.Ceka2_1",
+              "value": 0
+            },
+            {
+              "type": "GiveItem",
+              "key": "60",
+              "value": 1
+            },
+            {
+              "type": "GiveItem",
+              "key": "59",
+              "value": 1
+            },
+            {
+              "type": "GiveReputation",
+              "key": "",
+              "value": 10
+            }
+          ],
+          "conditions": [
+            {
+              "type": "QuestNode",
+              "key": "Vortex.Bigas4",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "1300",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Bigas_Meal",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Bigas_Herbal",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BIGAS4_MEAL_R",
+              "text": "唔？这汤......好烫，好香。\n\n我刚才在干什么来着？",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BIGAS4_MEAL_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BIGAS4_MEAL",
+          "text": "别抽了。先吃口热的，全城酒锅。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "GiveItem",
+              "key": "1303",
+              "value": -1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Bigas_Herbal",
+              "value": 1
+            },
+            {
+              "type": "QuestDone",
+              "key": "Vortex.Ceka2_1",
+              "value": 0
+            },
+            {
+              "type": "GiveItem",
+              "key": "60",
+              "value": 1
+            },
+            {
+              "type": "GiveItem",
+              "key": "59",
+              "value": 1
+            },
+            {
+              "type": "GiveReputation",
+              "key": "",
+              "value": 10
+            }
+          ],
+          "conditions": [
+            {
+              "type": "QuestNode",
+              "key": "Vortex.Bigas4",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "1303",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Bigas_Meal",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Bigas_Herbal",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BIGAS4_HERB_R",
+              "text": "草药？......唔，好苦。不过心里好像没那么痒了。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BIGAS4_HERB_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BIGAS4_HERB",
+          "text": "别抽了。试试这个，万加配的安神草药。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Home",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BIGAS_MOVED_R",
+              "text": "屋里空空的，就剩几件旧东西。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BIGAS_MOVED_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BIGAS_MOVED",
+          "text": "比格斯？......他们搬走了？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Trio_Recovered",
+              "value": 1
+            },
+            {
+              "type": "GiveItem",
+              "key": "1304",
+              "value": 1
+            },
+            {
+              "type": "GiveReputation",
+              "key": "",
+              "value": 10
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Home",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Job",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Johnny",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Vanga_Cut",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Recovered",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_REVISIT_PERFECT_R",
+              "text": "我们好多了，真的。谢谢你。\n\n这是我家传的银器，一直藏着。你拿着吧，比在我手里有用。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_REVISIT_PERFECT_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_REVISIT_PERFECT",
+          "text": "来看看你们。最近怎么样？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Trio_Visited",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Home",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Recovered",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_REVISIT_PART_R",
+              "text": "比之前强多了。不过......那个瘾还在，还得再想想办法。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_REVISIT_PART_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_REVISIT_PART",
+          "text": "来看看你们。最近怎么样？"
+        }
+      ]
+    }
+  ]
+}

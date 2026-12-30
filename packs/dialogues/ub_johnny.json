@@ -1,0 +1,65 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_HonzaKonecny",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Trio_Johnny",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Home",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Johnny",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_JOHNNY_TALK_R",
+              "text": "行啊，没问题。那条路我走过，我去跟他们聊聊。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_JOHNNY_TALK_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_JOHNNY_TALK",
+          "text": "你有空的话，能不能去旧糖厂那边看看？有几个人在戒毒，也许你能跟他们说得上话。"
+        }
+      ]
+    }
+  ]
+}

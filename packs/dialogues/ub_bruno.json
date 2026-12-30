@@ -1,0 +1,65 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Specific_Bruno",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Trio_Home",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "Reputation",
+              "key": "Specific_Bruno",
+              "value": 30
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Home",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BRUNO_HOME_R",
+              "text": "旧糖厂那三个？......行。收容所那边我认识人，我去打个招呼。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BRUNO_HOME_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BRUNO_HOME",
+          "text": "帮我三个朋友找个住处，旧糖厂那边的比格斯、利博尔和普林茨。"
+        }
+      ]
+    }
+  ]
+}

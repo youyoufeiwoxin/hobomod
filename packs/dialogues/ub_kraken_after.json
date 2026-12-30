@@ -1,0 +1,390 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Moiser",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_KK_MoiserOpen",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_KK_Deal",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_KK_MO_OPEN_R",
+              "text": "三天都没弄死你。……行。坐下说。\n\n货我要不回来了。你打算怎么还？",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "Pay",
+                      "key": "",
+                      "value": 2000
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_KK_Deal",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_KK_Bounty.Node_Moiser_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_KK_Bounty.Node_Done_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "StartQuest",
+                      "key": "UB_KK_Deal",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "type": "Cash",
+                      "key": "",
+                      "value": 2000
+                    }
+                  ],
+                  "reactions": [
+                    {
+                      "id": "UB_KK_MO_PAY_R",
+                      "text": "钱收下了。\n\n回去告诉费伦茨，让他来跟我谈。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_KK_MO_PAY_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_KK_MO_PAY",
+                  "text": "两千。我赔。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_KK_Deal",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_KK_Bounty.Node_Moiser_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_KK_Bounty.Node_Done_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "StartQuest",
+                      "key": "UB_KK_Deal",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_KK_MO_TALK_R",
+                      "text": "谈？……行。\n\n你让他来，地盘划清楚。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_KK_MO_TALK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_KK_MO_TALK",
+                  "text": "我把费伦茨拉到桌上，你们谈。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_KK_MO_OPEN_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_KK_MO_OPEN",
+          "text": "莫伊泽，三天了。"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Ferenz",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_KK_Deal",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_KK_Truce",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_KK_FZ_DEAL_R",
+              "text": "松口了？呵，行啊你。\n\n他想要什么？",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_KK_Truce",
+                      "value": 1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_KK_Done",
+                      "value": 1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "ZnepratelilMoisera",
+                      "value": 0
+                    },
+                    {
+                      "type": "Pay",
+                      "key": "",
+                      "value": -300
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_KK_Deal.Node_Ferenz_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_KK_Deal.Node_Done_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_KK_FZ_SPLIT_ZONE_R",
+                      "text": "……成。我只要没人来我的地盘捣乱。\n\n签了。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_KK_FZ_SPLIT_ZONE_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_KK_FZ_SPLIT_ZONE",
+                  "text": "划地盘：温塞斯拉斯街归他，车站和酒鬼这边归你。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_KK_Truce",
+                      "value": 1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_KK_Done",
+                      "value": 1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_KK_Share",
+                      "value": 1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "ZnepratelilMoisera",
+                      "value": 0
+                    },
+                    {
+                      "type": "Pay",
+                      "key": "",
+                      "value": -300
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_KK_Deal.Node_Ferenz_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_KK_Deal.Node_Done_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_KK_FZ_SPLIT_SHARE_R",
+                      "text": "……行。坐着分钱总比躺着流血强。\n\n签了。以后每天这个点，有人把你这份送过来。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_KK_FZ_SPLIT_SHARE_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_KK_FZ_SPLIT_SHARE",
+                  "text": "分账：他的货和你的货，一家一半。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_KK_FZ_DEAL_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_KK_FZ_DEAL_ENTRY",
+          "text": "莫伊泽那边松口了。"
+        }
+      ]
+    }
+  ]
+}

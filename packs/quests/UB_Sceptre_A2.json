@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Sceptre_A2",
+      "questTitle": "酒神权杖 · 试试它",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Zachy",
+      "nodes": [
+        {
+          "id": "Node_Zachy",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Zachy",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "给扎奇带一瓶伏特加 651，倒到权杖头上。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Sceptre_A2",
+            "isDiaryNote": true,
+            "note": "一瓶伏特加倒下去，一滴不剩。它喝得比人还快。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Sceptre_A1",
+      "questTitle": "酒神权杖 · 它吃了",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Vanga",
+      "nodes": [
+        {
+          "id": "Node_Vanga",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Vanga",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "万加：权杖把那晚酒里的东西喝进肚子了——现在它又满了。让你去问扎奇。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Zachy"
+          ]
+        },
+        {
+          "id": "Node_Zachy",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Zachy",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "扎奇：那晚它就摆在桌子正当中，跟着喝了一整晚。他说倒点酒给它看看——弄瓶烈的来。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Sceptre_A1",
+            "isDiaryNote": true,
+            "note": "扎奇让你弄瓶酒来，往权杖头上倒。"
+          }
+        }
+      ]
+    }
+  ]
+}

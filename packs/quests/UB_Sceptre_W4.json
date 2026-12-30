@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Sceptre_W4",
+      "questTitle": "神父的条件",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Burian",
+      "nodes": [
+        {
+          "id": "Node_Burian",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Specific_PaterBurian",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "问也问了。要让权杖重新有力量，还得去找布里安神父——当初是他说的，这东西只能以毒攻毒。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Sceptre_W4",
+            "isDiaryNote": true,
+            "note": "神父借了你一枚旧圣徽。条件：酒神仪式不能在城里办；权杖留在你手里，但不能再让它沾血。"
+          }
+        }
+      ]
+    }
+  ]
+}

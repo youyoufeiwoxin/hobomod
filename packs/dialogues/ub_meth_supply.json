@@ -1,0 +1,322 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Leos",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "QuestNode",
+              "key": "Varna.final",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_MS_Started",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_MS_START_R",
+              "text": "收。……你手里的货，我按份收。\\n\\n一份 120 克朗。有多少要多少。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "StartQuest",
+                      "key": "UB_MethSupply",
+                      "value": 0
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_MS_Started",
+                      "value": 1
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_MS_START_OK_R",
+                      "text": "拿来吧。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_MS_START_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_MS_START_OK",
+                  "text": "行。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_MS_START_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_MS_START",
+          "text": "莱奥什，冰毒你们收吗？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_MS_Started",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_MS_SELL_R",
+              "text": "拿来。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "GiveItem",
+                      "key": "557",
+                      "value": -1
+                    },
+                    {
+                      "type": "Pay",
+                      "key": "",
+                      "value": -120
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "type": "Item",
+                      "key": "557",
+                      "value": 1
+                    }
+                  ],
+                  "reactions": [
+                    {
+                      "id": "UB_MS_SELL_R_1",
+                      "text": "嗯。钱拿着。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_MS_SELL_E_1",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_MS_SELL_1",
+                  "text": "1 份"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "GiveItem",
+                      "key": "557",
+                      "value": -3
+                    },
+                    {
+                      "type": "Pay",
+                      "key": "",
+                      "value": -360
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "type": "Item",
+                      "key": "557",
+                      "value": 3
+                    }
+                  ],
+                  "reactions": [
+                    {
+                      "id": "UB_MS_SELL_R_3",
+                      "text": "嗯。钱拿着。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_MS_SELL_E_3",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_MS_SELL_3",
+                  "text": "3 份"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "GiveItem",
+                      "key": "557",
+                      "value": -5
+                    },
+                    {
+                      "type": "Pay",
+                      "key": "",
+                      "value": -600
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "type": "Item",
+                      "key": "557",
+                      "value": 5
+                    }
+                  ],
+                  "reactions": [
+                    {
+                      "id": "UB_MS_SELL_R_5",
+                      "text": "嗯。钱拿着。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_MS_SELL_E_5",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_MS_SELL_5",
+                  "text": "5 份"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_MS_SELL_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_MS_SELL_ENTRY",
+          "text": "交货。"
+        }
+      ]
+    }
+  ]
+}

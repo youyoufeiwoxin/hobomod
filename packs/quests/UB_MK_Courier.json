@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_MK_Courier",
+      "questTitle": "克拉肯之后 · 送货人",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Trip",
+      "nodes": [
+        {
+          "id": "Node_Trip",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Moiser",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "给莫伊泽当送货人：拿 590 莫伊泽的包裹送到老地方 → 回来「送到了」领 300 克朗（满 3 趟后 400）。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_MK_Courier",
+            "isDiaryNote": true,
+            "note": "跑了 3 趟：莫伊泽说以后每趟 400。"
+          }
+        }
+      ]
+    }
+  ]
+}

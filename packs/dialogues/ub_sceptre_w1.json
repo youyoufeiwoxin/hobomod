@@ -1,0 +1,1154 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Zachy",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "QuestNode",
+              "key": "ZleSily.KardinalEnd",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W1_Started",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW1_Z_R1",
+              "text": "操，你还有脸来？\n\n卡迪纳给你的钥匙，你还真敢用。\n\n那根权杖是我留着终极豪饮用的。你倒好，偷出去让那个吉普赛婆娘洗了个干净......现在就是根破棍子。\n\n说吧，这账怎么算？",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW1_Z_R2",
+                      "text": "卡迪纳？他就是心软，看谁都觉得可怜。\n\n可钥匙是他给的，手是你伸的。\n\n行啊，权杖倒是干净了。万加怎么说？",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW1_Z_R6",
+                              "text": "少废话。去找卡迪纳。权杖的事他比我清楚。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "StartQuest",
+                                      "key": "UB_Sceptre_W1",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W1_Started",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W1.Node_Zachy_0",
+                                      "value": 0
+                                    }
+                                  ],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW1_ACCEPT_R",
+                                      "text": "去吧。找卡迪纳问清楚。别在这儿杵着。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW1_ACCEPT_E",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW1_ACCEPT",
+                                  "text": "行，我去找卡迪纳。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW1_Z_NOTNOW",
+                                  "text": "（先缓缓）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW1_Z_R2_A",
+                          "text": "她说魔力全没了。"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW1_Z_R6_2",
+                              "text": "少废话。去找卡迪纳。权杖的事他比我清楚。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "StartQuest",
+                                      "key": "UB_Sceptre_W1",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W1_Started",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W1.Node_Zachy_0",
+                                      "value": 0
+                                    }
+                                  ],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW1_ACCEPT_R_2",
+                                      "text": "去吧。找卡迪纳问清楚。别在这儿杵着。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW1_ACCEPT_E_2",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW1_ACCEPT_2",
+                                  "text": "行，我去找卡迪纳。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW1_Z_NOTNOW_2",
+                                  "text": "（先缓缓）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW1_Z_R2_B",
+                          "text": "她说那是最后一次了。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW1_Z_Q1",
+                  "text": "是卡迪纳让我去的。他说那权杖让鼻涕虫发病。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW1_Z_R3",
+                      "text": "少来。疯子那帮人三天两头犯病，你也往权杖上赖？\n\n......行，就算你说得对。权杖倒是干净了，魔力也没了。\n\n干干净净一根烧火棍。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW1_Z_R6_3",
+                              "text": "少废话。去找卡迪纳。权杖的事他比我清楚。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "StartQuest",
+                                      "key": "UB_Sceptre_W1",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W1_Started",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W1.Node_Zachy_0",
+                                      "value": 0
+                                    }
+                                  ],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW1_ACCEPT_R_3",
+                                      "text": "去吧。找卡迪纳问清楚。别在这儿杵着。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW1_ACCEPT_E_3",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW1_ACCEPT_3",
+                                  "text": "行，我去找卡迪纳。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW1_Z_NOTNOW_3",
+                                  "text": "（先缓缓）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW1_Z_R3_A",
+                          "text": "......那现在怎么办？"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW1_Z_Q2",
+                  "text": "那东西让鼻涕虫发病。我只是想把它弄干净。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW1_Z_R4",
+                      "text": "对不起能当酒喝？\n\n下一场终极豪饮就在眼前。詹金斯的瓶子都攒一柜子了。到时候仪式上连根像样的权杖都没有，你让我怎么跟人交代？",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW1_Z_R5",
+                              "text": "简单。把权杖的魔力弄回来。\n\n弄不回来，下一场终极豪饮你自己给我办成。\n\n办不到，火车站这片你就别混了。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW1_Z_R6_4",
+                                      "text": "少废话。去找卡迪纳。权杖的事他比我清楚。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": false,
+                                          "forceHide": true,
+                                          "actions": [
+                                            {
+                                              "type": "StartQuest",
+                                              "key": "UB_Sceptre_W1",
+                                              "value": 0
+                                            },
+                                            {
+                                              "type": "SetGlobalBool",
+                                              "key": "UB_S_W1_Started",
+                                              "value": 1
+                                            },
+                                            {
+                                              "type": "QuestDone",
+                                              "key": "UB_Sceptre_W1.Node_Zachy_0",
+                                              "value": 0
+                                            }
+                                          ],
+                                          "conditions": [],
+                                          "reactions": [
+                                            {
+                                              "id": "UB_SW1_ACCEPT_R_4",
+                                              "text": "去吧。找卡迪纳问清楚。别在这儿杵着。",
+                                              "showNativeExit": false,
+                                              "gameRes": 0,
+                                              "actions": [],
+                                              "conditions": [],
+                                              "options": [
+                                                {
+                                                  "color": "#FF9EC4",
+                                                  "gameType": 0,
+                                                  "difficulty": 0,
+                                                  "forceType": 0,
+                                                  "shopType": 0,
+                                                  "isExit": true,
+                                                  "forceHide": false,
+                                                  "actions": [],
+                                                  "conditions": [],
+                                                  "reactions": [],
+                                                  "id": "UB_SW1_ACCEPT_E_4",
+                                                  "text": "（走了）"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "id": "UB_SW1_ACCEPT_4",
+                                          "text": "行，我去找卡迪纳。"
+                                        },
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW1_Z_NOTNOW_4",
+                                          "text": "（先缓缓）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW1_Z_R5_A",
+                                  "text": "我去办。"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW1_Z_R4_A",
+                          "text": "......那你想怎么样？"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW1_Z_Q3",
+                  "text": "......对不起。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW1_Z_R5_2",
+                      "text": "简单。把权杖的魔力弄回来。\n\n弄不回来，下一场终极豪饮你自己给我办成。\n\n办不到，火车站这片你就别混了。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW1_Z_R6_5",
+                              "text": "少废话。去找卡迪纳。权杖的事他比我清楚。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "StartQuest",
+                                      "key": "UB_Sceptre_W1",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W1_Started",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W1.Node_Zachy_0",
+                                      "value": 0
+                                    }
+                                  ],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW1_ACCEPT_R_5",
+                                      "text": "去吧。找卡迪纳问清楚。别在这儿杵着。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW1_ACCEPT_E_5",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW1_ACCEPT_5",
+                                  "text": "行，我去找卡迪纳。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW1_Z_NOTNOW_5",
+                                  "text": "（先缓缓）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW1_Z_R5_A_2",
+                          "text": "我去办。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW1_Z_Q4",
+                  "text": "你想怎么样？"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW1_Z_FIRST",
+          "text": "扎奇，那根权杖的事......"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W1_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W1_Done",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW1_Z_REMIND_R",
+              "text": "别光说。去找卡迪纳。下一场终极豪饮可等不起。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SW1_Z_REMIND_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW1_Z_REMIND",
+          "text": "扎奇，权杖的事我去办了。"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Kardinal",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W1_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W1_Kardinal",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW1_KD_R1",
+              "text": "操，扎奇找你了吧？隔着半条街我都听见他骂了。\n\n连我一起骂了。\n\n那根权杖现在就是根烧火棍。万加给它洗了个透，魔力一点不剩。\n\n下一场终极豪饮要用它。伙计，你得想办法把魔力弄回来。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW1_KD_R2",
+                      "text": "你问我，我问谁？我要是有办法，还用得着把钥匙给你？\n\n去问万加。权杖是她经手的，她总该知道怎么回事。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW1_KD_R4",
+                              "text": "去吧。扎奇要的是下一场终极豪饮，不是一句对不起。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W1_Kardinal",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W1.Node_Ask_0",
+                                      "value": 0
+                                    }
+                                  ],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW1_KD_DONE_R",
+                                      "text": "去吧。扎奇要的是下一场终极豪饮，不是一句对不起。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW1_KD_DONE_E",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW1_KD_DONE",
+                                  "text": "行，我去找万加。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW1_KD_LEAVE",
+                                  "text": "（先走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW1_KD_R2_A",
+                          "text": "我去找她。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW1_KD_Q1",
+                  "text": "怎么弄回来？"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW1_KD_R3",
+                      "text": "她说的？那你自己去问她。\n\n别跟扎奇说是我让你去的。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW1_KD_R4_2",
+                              "text": "去吧。扎奇要的是下一场终极豪饮，不是一句对不起。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W1_Kardinal",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W1.Node_Ask_0",
+                                      "value": 0
+                                    }
+                                  ],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW1_KD_DONE_R_2",
+                                      "text": "去吧。扎奇要的是下一场终极豪饮，不是一句对不起。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW1_KD_DONE_E_2",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW1_KD_DONE_2",
+                                  "text": "行，我去找万加。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW1_KD_LEAVE_2",
+                                  "text": "（先走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW1_KD_R3_A",
+                          "text": "我去找她。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW1_KD_Q2",
+                  "text": "万加当初说那是最后一次。"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW1_KD_FIRST",
+          "text": "卡迪纳，那根权杖的事......"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Crazy",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W1_Started",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW1_CR_R1",
+              "text": "好多了，这两天没犯病。\n\n就是老缩在墙角嘟囔，说什么“还有一点点”。\n\n你别去惹他。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SW1_CR_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW1_CR_FIRST",
+          "text": "疯子，鼻涕虫怎么样了？"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Vanga",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W1_Kardinal",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W1_Done",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW1_VG_R1",
+              "text": "又是你。我说过，别拿着这根棍子来找我。\n\n......怎么了，扎奇骂你了？\n\n权杖是干净了。鼻涕虫也说“还有一点点”了吧？\n\n那点东西不是权杖里的。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW1_VG_R2",
+                      "text": "......当年那十块黑暗碎片，你是跟谁换的？自己想想。\n\n那些石头早让我扔了。可那东西......扔了不等于就没了。\n\n去找埃米尔。他当年经手的。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_S_W1_Done",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_Sceptre_W1.Node_Vanga_0",
+                              "value": 0
+                            },
+                            {
+                              "type": "GiveItem",
+                              "key": "1303",
+                              "value": 2
+                            },
+                            {
+                              "type": "GiveItem",
+                              "key": "1315",
+                              "value": 1
+                            },
+                            {
+                              "type": "GiveReputation",
+                              "key": "",
+                              "value": 5
+                            }
+                          ],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW1_VG_FINISH_R",
+                              "text": "......小心点。那东西沾上容易，甩掉难。\n\n拿着。刻了符文的，“万加的符文木牌”。别弄丢了。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW1_VG_E",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW1_VG_FINISH",
+                          "text": "行，我去查。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW1_VG_Q1",
+                  "text": "那是从哪来的？"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SW1_VG_E2",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW1_VG_FIRST",
+          "text": "万加，那根权杖的事......"
+        }
+      ]
+    }
+  ]
+}

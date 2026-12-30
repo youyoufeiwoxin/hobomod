@@ -1,0 +1,1520 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Zachy",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W5_Done",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Started",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_Z_ENTRY_R",
+              "text": "急什么。\n\n酒还没着落。\n\n上一场喝死了人。这一场，酒从哪来、经谁的手，我都要过一遍。\n\n去找卡迪纳。营地里缺什么，他清楚。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "StartQuest",
+                      "key": "UB_Binge",
+                      "value": 0
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Binge_Started",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Binge.Node_Zachy_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_BG_Z_TAKE_R",
+                      "text": "去吧。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_BG_Z_TAKE_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_BG_Z_TAKE",
+                  "text": "行，我去问。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_Z_ENTRY_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_Z_ENTRY",
+          "text": "扎奇，下一场终极豪饮，什么时候开？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Pepic",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Sergej",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Jankins",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Ready",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_Z_READY_R",
+              "text": "全了？行。\n\n回去等着。天黑了就开席。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Binge_Ready",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Binge.Node_Done_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "StartQuest",
+                      "key": "UB_Binge_Night",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_BG_Z_READY_OK_R",
+                      "text": "别迟到。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_BG_Z_READY_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_BG_Z_READY_OK",
+                  "text": "嗯。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_Z_READY_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_Z_READY",
+          "text": "人都请到了。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Ready",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Drunk",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_N_ENTRY_R",
+              "text": "来了？坐。\n\n酒满上了。\n\n酒神在上。今晚喝死的，算他命好。\n\n喝。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Binge_Drunk",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Binge_Night.Node_Zachy_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Binge_Night.Node_Done_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "StartQuest",
+                      "key": "UB_Binge_Dawn",
+                      "value": 0
+                    },
+                    {
+                      "type": "SetTimer",
+                      "key": "UB_Binge_ZachyOut",
+                      "value": 100
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_BG_N_DRINK_R",
+                      "text": "好！哈哈哈！\n\n......喂？\n\n......这就倒了？\n\n行吧。今年头一个。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_BG_N_DRINK_E",
+                          "text": "（眼前一黑）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_BG_N_DRINK",
+                  "text": "（一口喝干）"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_N_ENTRY_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_N_ENTRY",
+          "text": "扎奇，开席吧。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": true,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnKard",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnStir",
+              "value": 0
+            },
+            {
+              "type": "Timer",
+              "key": "UB_Binge_ZachyOut",
+              "value": 0
+            }
+          ],
+          "reactions": [],
+          "id": "UB_BG_D_Z_SLEEP",
+          "text": "（扎奇还昏着，叫不醒。）"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnKard",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnStir",
+              "value": 0
+            },
+            {
+              "type": "Timer",
+              "key": "UB_Binge_ZachyOut",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_D_Z_STIR_R",
+              "text": "呃......\n\n......操。\n\n我这是......躺了多久？",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_BG_D_Z_STIR_R2",
+                      "text": "......\n\n昨晚那酒，不对劲。\n\n去......去找万加。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_Binge_DawnStir",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_Binge_Dawn.Node_Zachy_0",
+                              "value": 0
+                            }
+                          ],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_BG_D_Z_STIR_OK_R",
+                              "text": "......快。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_BG_D_Z_STIR_OK_E",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_BG_D_Z_STIR_OK",
+                          "text": "我这就去。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_BG_D_Z_STIR_1",
+                  "text": "一阵子了。你一直没醒。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_D_Z_STIR_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_D_Z_STIR",
+          "text": "扎奇？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnVanga",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Done",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_D_CURE_R",
+              "text": "......咳！咳咳！\n\n我操。这一觉，睡得跟死了一样。\n\n什么时辰了？",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_BG_D_CURE_R2",
+                      "text": "还用你说。第一口我就尝出来了。\n\n......可这年头，酒里有什么都不稀奇。\n\n行了。这一场，散了。拿着，酒钱。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_Binge_Done",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_Binge_Dawn.Node_Done_0",
+                              "value": 0
+                            },
+                            {
+                              "type": "Pay",
+                              "key": "",
+                              "value": -200
+                            },
+                            {
+                              "type": "GiveReputation",
+                              "key": "",
+                              "value": 10
+                            }
+                          ],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_BG_D_CURE_OK_R",
+                              "text": "别嫌少。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_BG_D_CURE_OK_E",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_BG_D_CURE_OK",
+                          "text": "（收下）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_BG_D_CURE_1",
+                  "text": "昨晚那酒，不对劲。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_D_CURE_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_D_CURE",
+          "text": "（手按在他心口，念净身咒）"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Done",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_Z_AFTER_R",
+              "text": "你当我是谁？万加？\n\n......去问她。别来烦我。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_Z_AFTER_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_Z_AFTER",
+          "text": "酒里那东西，到底是什么？"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Kardinal",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Kard",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_K_ENTRY_R",
+              "text": "他还惦记着这顿酒？......行。\n\n要开一桌，得有人。佩佩、谢尔盖、詹金斯，三个都请到。\n\n酒我来出。你去把人请来。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Binge_Kard",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Binge.Node_Kardinal_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_BG_K_OK_R",
+                      "text": "去吧。佩佩那份......你手里最好带点东西。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_BG_K_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_BG_K_OK",
+                  "text": "我去请。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_K_ENTRY_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_K_ENTRY",
+          "text": "卡迪纳，扎奇让我来问终极豪饮的事。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Drunk",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnKard",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_D_K_ENTRY_R",
+              "text": "醒了？\n\n你算好的。扎奇没醒。昨晚他那杯一口闷的，怎么叫都叫不醒。\n\n......先等着吧。兴许过一阵，他自己就醒了。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Binge_DawnKard",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Binge_Dawn.Node_Kardinal_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_BG_D_K_GO_R",
+                      "text": "嗯。他要是动了，就言语一声。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_BG_D_K_GO_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_BG_D_K_GO",
+                  "text": "行，我等。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_D_K_ENTRY_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_D_K_ENTRY",
+          "text": "卡迪纳，昨晚......"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Done",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_K_AFTER_R",
+              "text": "......行。这回多亏你了。\n\n下一场，总不能还这么喝。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_K_AFTER_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_K_AFTER",
+          "text": "扎奇缓过来了。"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Pepic",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Kard",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Pepic",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_P_ENTRY_R",
+              "text": "去！哈哈哈！\n\n......等等。我得带酒。\n\n我的酒早没了。你给我弄瓶伏特加来，我兑一坛好的！到时候喝死他们！",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "GiveItem",
+                      "key": "651",
+                      "value": -1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Binge_Pepic",
+                      "value": 1
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "type": "Item",
+                      "key": "651",
+                      "value": 1
+                    }
+                  ],
+                  "reactions": [
+                    {
+                      "id": "UB_BG_P_GIVE_R",
+                      "text": "哈哈哈！这才像话！\n\n到时候你就等着喝吧！",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_BG_P_GIVE_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_BG_P_GIVE",
+                  "text": "伏特加，给你。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_P_ENTRY_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_P_ENTRY",
+          "text": "佩佩，终极豪饮，去不去？"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Sergej",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Kard",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Sergej",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_S_ENTRY_R",
+              "text": "......又来。\n\n行。我去。\n\n酒别递到我手上。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Binge_Sergej",
+                      "value": 1
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_BG_S_OK_R",
+                      "text": "......嗯。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_BG_S_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_BG_S_OK",
+                  "text": "（点头）"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_S_ENTRY_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_S_ENTRY",
+          "text": "谢尔盖，终极豪饮，去不去？"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Jankins",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Kard",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Jankins",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_J_ENTRY_R",
+              "text": "不去。我戒了。\n\n......不过，一屋子人喝成那样，总得有人照应。\n\n碗我来洗，水我来烧。酒，别往我这儿递。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Binge_Jankins",
+                      "value": 1
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_BG_J_OK_R",
+                      "text": "......嗯。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_BG_J_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_BG_J_OK",
+                  "text": "行。就这么说。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_J_ENTRY_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_J_ENTRY",
+          "text": "詹金斯，终极豪饮，去不去？"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Vanga",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnKard",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnStir",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnVanga",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_D_V_EARLY_R",
+              "text": "还没醒？\n\n酒里那个东西赖得深。急不来。\n\n等他有了动静，你再来找我。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_D_V_EARLY_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_D_V_EARLY",
+          "text": "万加，扎奇还没醒。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnStir",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnVanga",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Spell_Pure",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_D_V_KNOWN_R",
+              "text": "动了？那就是东西还在，没走干净。\n\n我早说过，那酒不对劲。\n\n净身咒，你学过的。\n\n按在他心口上，往下推。嘴里别闲着：滚出去。\n\n叫得越难听，赶得越快。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Binge_DawnVanga",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Binge_Dawn.Node_Vanga_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_BG_D_V_KNOWN_OK_R",
+                      "text": "去吧。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_BG_D_V_KNOWN_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_BG_D_V_KNOWN_OK",
+                  "text": "（点头）"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_D_V_KNOWN_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_D_V_KNOWN",
+          "text": "万加，他动了，可人还是糊的。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnStir",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_DawnVanga",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Spell_Pure",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_BG_D_V_LEARN_R",
+              "text": "动了？那就是东西还在，没走干净。\n\n......把手伸出来。\n\n不是给你看手相，笨蛋。\n\n按在他心口上，往下推。嘴里别闲着：滚出去。\n\n叫得越难听，赶得越快。\n\n行了。去吧。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Spell_Pure",
+                      "value": 1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_Binge_DawnVanga",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Binge_Dawn.Node_Vanga_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_BG_D_V_LEARN_OK_R",
+                      "text": "去吧。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_BG_D_V_LEARN_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_BG_D_V_LEARN_OK",
+                  "text": "（记下）"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_BG_D_V_LEARN_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_BG_D_V_LEARN",
+          "text": "万加，他动了，可人还是糊的。"
+        }
+      ]
+    }
+  ]
+}

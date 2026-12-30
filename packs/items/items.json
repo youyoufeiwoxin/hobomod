@@ -1,0 +1,2900 @@
+{
+  "consumables": [
+    {
+      "id": 1300,
+      "customTitle": "全城酒锅（轻量版）",
+      "customDescription": "几样酒兑一块儿炖出来的小锅，尝个味儿够了；真要办大事，还差得远。\n\n【消耗品】饱食 +100\n【消耗品】士气 +50\n【消耗品】温暖 +60\n【消耗品】醉意 +15",
+      "price": 400,
+      "weight": 0.3,
+      "typeAddiction": 0,
+      "index": 20250,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 9,
+          "typeChange": 2,
+          "normalValue": 100,
+          "isAddictedValue": 100
+        },
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 50,
+          "isAddictedValue": 50
+        },
+        {
+          "influence": 12,
+          "typeChange": 2,
+          "normalValue": 60,
+          "isAddictedValue": 60
+        },
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/quancheng_jiuguo.png"
+    },
+    {
+      "id": 1303,
+      "customTitle": "安神草药",
+      "customDescription": "嚼起来又苦又涩的草药。心里那股痒劲儿会一点点退下去。\n\n【消耗品】士气 +50\n【消耗品】毒性 -40\n【消耗品】醉意 -40\n【消耗品】疾病 -10\n【消耗品】信念（短时）+2",
+      "iconPath": "assets/icons/ub_calming_herb.png",
+      "referenceItemId": 398,
+      "price": 200,
+      "weight": 0.05,
+      "typeAddiction": 0,
+      "index": 20253,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 50,
+          "isAddictedValue": 50
+        },
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": -40,
+          "isAddictedValue": -40
+        },
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": -40,
+          "isAddictedValue": -40
+        },
+        {
+          "influence": 14,
+          "typeChange": 3,
+          "normalValue": -10,
+          "isAddictedValue": -10
+        },
+        {
+          "influence": 2,
+          "typeChange": 1,
+          "normalValue": 2,
+          "isAddictedValue": 2
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ]
+    },
+    {
+      "id": 1307,
+      "customTitle": "醒神药",
+      "customDescription": "一口下去，脑子里的雾散了，酒也醒了。\n\n【消耗品】士气 +20\n【消耗品】清醒 +35\n【消耗品】醉意 -50",
+      "iconPath": "assets/icons/ub_wakeup_tea.png",
+      "referenceItemId": 398,
+      "price": 120,
+      "weight": 0.05,
+      "typeAddiction": 0,
+      "index": 20257,
+      "isStockable": true,
+      "rareColor": 1,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 20,
+          "isAddictedValue": 20
+        },
+        {
+          "influence": 11,
+          "typeChange": 2,
+          "normalValue": 35,
+          "isAddictedValue": 35
+        },
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": -50,
+          "isAddictedValue": -50
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ]
+    },
+    {
+      "id": 1308,
+      "customTitle": "暖身药汤",
+      "customDescription": "热气顺着喉咙一路往下，冻僵的手脚慢慢有了知觉。\n\n【消耗品】温暖 +90\n【消耗品】饱食 +30\n【消耗品】暖身（短时）+3",
+      "iconPath": "assets/icons/ub_warming_soup.png",
+      "referenceItemId": 303,
+      "price": 150,
+      "weight": 0.2,
+      "typeAddiction": 0,
+      "index": 20258,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 12,
+          "typeChange": 2,
+          "normalValue": 90,
+          "isAddictedValue": 90
+        },
+        {
+          "influence": 9,
+          "typeChange": 2,
+          "normalValue": 30,
+          "isAddictedValue": 30
+        },
+        {
+          "influence": 6,
+          "typeChange": 1,
+          "normalValue": 3,
+          "isAddictedValue": 3
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ]
+    },
+    {
+      "id": 1313,
+      "customTitle": "凝神药",
+      "customDescription": "草药泡出来的药汤。喝下去脑子里清清凉凉的。\n\n【消耗品】士气 +15\n【消耗品】清醒 +25\n【魔力】+50",
+      "iconPath": "assets/icons/ub_focus_potion.png",
+      "referenceItemId": 398,
+      "price": 90,
+      "weight": 0.05,
+      "typeAddiction": 0,
+      "index": 20262,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 11,
+          "typeChange": 2,
+          "normalValue": 25,
+          "isAddictedValue": 25
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ]
+    },
+    {
+      "id": 1320,
+      "customTitle": "终极全城酒锅",
+      "customDescription": "大厨的拿手菜。全城能弄到的酒，一样滴了一小杯进去。……这辈子大概就这一锅。\n\n【消耗品】饱食 +100\n【消耗品】士气 +100\n【消耗品】温暖 +100\n【消耗品】醉意 +30\n【消耗品】生命 +40\n【消耗品】疾病 -20\n【消耗品】暖身（短时）+3",
+      "price": 1200,
+      "weight": 0.3,
+      "typeAddiction": 0,
+      "index": 20268,
+      "isStockable": true,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 9,
+          "typeChange": 2,
+          "normalValue": 100,
+          "isAddictedValue": 100
+        },
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 100,
+          "isAddictedValue": 100
+        },
+        {
+          "influence": 12,
+          "typeChange": 2,
+          "normalValue": 100,
+          "isAddictedValue": 100
+        },
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": 30,
+          "isAddictedValue": 30
+        },
+        {
+          "influence": 8,
+          "typeChange": 2,
+          "normalValue": 40,
+          "isAddictedValue": 40
+        },
+        {
+          "influence": 14,
+          "typeChange": 3,
+          "normalValue": -20,
+          "isAddictedValue": -20
+        },
+        {
+          "influence": 6,
+          "typeChange": 1,
+          "normalValue": 3,
+          "isAddictedValue": 3
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_ultimate_pot.png"
+    },
+    {
+      "id": 1321,
+      "customTitle": "佩佩的蜂蜜酒",
+      "customDescription": "佩佩藏在床底下的最后一瓶蜂蜜酒。甜得齁嗓子，后劲儿不小。\n\n【消耗品】饱食 +30\n【消耗品】温暖 +70\n【消耗品】士气 +70\n【消耗品】醉意 +50\n【消耗品】疾病 -5",
+      "price": 350,
+      "weight": 0.3,
+      "typeAddiction": 0,
+      "index": 20269,
+      "isStockable": true,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 9,
+          "typeChange": 2,
+          "normalValue": 30,
+          "isAddictedValue": 30
+        },
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 70,
+          "isAddictedValue": 70
+        },
+        {
+          "influence": 12,
+          "typeChange": 2,
+          "normalValue": 70,
+          "isAddictedValue": 70
+        },
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": 50,
+          "isAddictedValue": 50
+        },
+        {
+          "influence": 14,
+          "typeChange": 3,
+          "normalValue": -5,
+          "isAddictedValue": -5
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_pepe_mead.png"
+    },
+    {
+      "id": 1323,
+      "customTitle": "蛋炒饭",
+      "customDescription": "小馆里炒出来的蛋炒饭。油放得足，米粒金黄金黄的，还冒着热气。\n\n【消耗品】饱食 +60\n【消耗品】毅力 +5\n【消耗品】信念（短时）+1\n【消耗品】便意 +15",
+      "price": 70,
+      "weight": 0.3,
+      "typeAddiction": 0,
+      "index": 20271,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 9,
+          "typeChange": 2,
+          "normalValue": 60,
+          "isAddictedValue": 60
+        },
+        {
+          "influence": 29,
+          "typeChange": 2,
+          "normalValue": 5,
+          "isAddictedValue": 5
+        },
+        {
+          "influence": 2,
+          "typeChange": 1,
+          "normalValue": 1,
+          "isAddictedValue": 1
+        },
+        {
+          "influence": 17,
+          "typeChange": 3,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_egg_fried_rice.png"
+    },
+    {
+      "id": 1324,
+      "customTitle": "牛肉拉面",
+      "customDescription": "一碗热腾腾的牛肉拉面。汤上飘着葱花，牛肉切得薄薄的。\n\n【消耗品】饱食 +60\n【消耗品】温暖 +40\n【消耗品】暖身（短时）+2\n【消耗品】醉意 -20\n【消耗品】便意 +20",
+      "price": 110,
+      "weight": 0.4,
+      "typeAddiction": 0,
+      "index": 20272,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 9,
+          "typeChange": 2,
+          "normalValue": 60,
+          "isAddictedValue": 60
+        },
+        {
+          "influence": 12,
+          "typeChange": 2,
+          "normalValue": 40,
+          "isAddictedValue": 40
+        },
+        {
+          "influence": 6,
+          "typeChange": 1,
+          "normalValue": 2,
+          "isAddictedValue": 2
+        },
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": -20,
+          "isAddictedValue": -20
+        },
+        {
+          "influence": 17,
+          "typeChange": 3,
+          "normalValue": 20,
+          "isAddictedValue": 20
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_beef_noodles.png"
+    },
+    {
+      "id": 1325,
+      "customTitle": "饺子",
+      "customDescription": "一盘刚出锅的饺子。皮薄馅大，蘸点醋更好吃。\n\n【消耗品】饱食 +50\n【消耗品】士气 +20\n【消耗品】信念（短时）+1\n【消耗品】便意 +15",
+      "price": 80,
+      "weight": 0.3,
+      "typeAddiction": 0,
+      "index": 20273,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 9,
+          "typeChange": 2,
+          "normalValue": 50,
+          "isAddictedValue": 50
+        },
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 20,
+          "isAddictedValue": 20
+        },
+        {
+          "influence": 2,
+          "typeChange": 1,
+          "normalValue": 1,
+          "isAddictedValue": 1
+        },
+        {
+          "influence": 17,
+          "typeChange": 3,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_dumplings.png"
+    },
+    {
+      "id": 1326,
+      "customTitle": "春卷",
+      "customDescription": "炸得金黄的春卷，咬开里头是菜丝。\n\n【消耗品】饱食 +25\n【消耗品】士气 +10\n【消耗品】毅力 +3\n【消耗品】便意 +10",
+      "price": 45,
+      "weight": 0.2,
+      "typeAddiction": 0,
+      "index": 20274,
+      "isStockable": true,
+      "rareColor": 1,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 9,
+          "typeChange": 2,
+          "normalValue": 25,
+          "isAddictedValue": 25
+        },
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 29,
+          "typeChange": 2,
+          "normalValue": 3,
+          "isAddictedValue": 3
+        },
+        {
+          "influence": 17,
+          "typeChange": 3,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_spring_rolls.png"
+    },
+    {
+      "id": 1327,
+      "customTitle": "止痛片",
+      "customDescription": "药店柜台上最便宜的那种止痛片。头疼、牙疼、浑身疼，来两片总能顶一阵。\n\n【消耗品】生命 +15\n【消耗品】士气 +10\n【消耗品】毒性 +5",
+      "price": 35,
+      "weight": 0.05,
+      "typeAddiction": 0,
+      "index": 20275,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 8,
+          "typeChange": 2,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 5,
+          "isAddictedValue": 5
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_painkillers.png"
+    },
+    {
+      "id": 1328,
+      "customTitle": "止咳糖浆",
+      "customDescription": "黏糊糊的止咳糖浆，甜得发腻。喉咙痒得受不了的时候来一勺。\n\n【消耗品】疾病 -30\n【消耗品】温暖 +30\n【消耗品】士气 +10\n【消耗品】毒性 +15",
+      "price": 45,
+      "weight": 0.3,
+      "typeAddiction": 0,
+      "index": 20276,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 14,
+          "typeChange": 3,
+          "normalValue": -30,
+          "isAddictedValue": -30
+        },
+        {
+          "influence": 12,
+          "typeChange": 2,
+          "normalValue": 30,
+          "isAddictedValue": 30
+        },
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_cough_syrup.png"
+    },
+    {
+      "id": 1329,
+      "customTitle": "维生素片",
+      "customDescription": "一小瓶维生素片。瓶子上写着一天一片，谁还真数着吃。\n\n【消耗品】生命 +5\n【消耗品】士气 +15\n【消耗品】疾病 -5\n【消耗品】毅力 +2",
+      "price": 25,
+      "weight": 0.05,
+      "typeAddiction": 0,
+      "index": 20277,
+      "isStockable": true,
+      "rareColor": 1,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 8,
+          "typeChange": 2,
+          "normalValue": 5,
+          "isAddictedValue": 5
+        },
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 14,
+          "typeChange": 3,
+          "normalValue": -5,
+          "isAddictedValue": -5
+        },
+        {
+          "influence": 29,
+          "typeChange": 2,
+          "normalValue": 2,
+          "isAddictedValue": 2
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_vitamins.png"
+    },
+    {
+      "id": 1330,
+      "customTitle": "浓缩咖啡",
+      "customDescription": "一小杯浓缩咖啡，苦得能把瞌睡虫直接吓跑。喝完心跳都快了半拍。\n\n【消耗品】清醒 +20\n【消耗品】醉意 -10\n【消耗品】抗臭 +20\n【消耗品】狂暴（短时）+1\n【消耗品】毒性 +8",
+      "price": 70,
+      "weight": 0.2,
+      "typeAddiction": 0,
+      "index": 20278,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 11,
+          "typeChange": 2,
+          "normalValue": 20,
+          "isAddictedValue": 20
+        },
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": -10,
+          "isAddictedValue": -10
+        },
+        {
+          "influence": 20,
+          "typeChange": 2,
+          "normalValue": 20,
+          "isAddictedValue": 20
+        },
+        {
+          "influence": 7,
+          "typeChange": 1,
+          "normalValue": 1,
+          "isAddictedValue": 1
+        },
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 8,
+          "isAddictedValue": 8
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_espresso.png"
+    },
+    {
+      "id": 1331,
+      "customTitle": "热可可",
+      "customDescription": "一大杯热可可，上面还漂着化了一半的棉花糖。\n\n【消耗品】温暖 +40\n【消耗品】士气 +25\n【消耗品】饱食 +15\n【消耗品】便意 +5",
+      "price": 55,
+      "weight": 0.3,
+      "typeAddiction": 0,
+      "index": 20279,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 12,
+          "typeChange": 2,
+          "normalValue": 40,
+          "isAddictedValue": 40
+        },
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 25,
+          "isAddictedValue": 25
+        },
+        {
+          "influence": 9,
+          "typeChange": 2,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 17,
+          "typeChange": 3,
+          "normalValue": 5,
+          "isAddictedValue": 5
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_hot_cocoa.png"
+    },
+    {
+      "id": 1332,
+      "customTitle": "拿铁",
+      "customDescription": "咖啡店新出的拿铁。奶泡打得不怎么样，好歹是热的。\n\n【消耗品】清醒 +15\n【消耗品】温暖 +15\n【消耗品】士气 +5\n【消耗品】饱食 +10\n【消耗品】毒性 +5",
+      "price": 50,
+      "weight": 0.3,
+      "typeAddiction": 0,
+      "index": 20280,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 11,
+          "typeChange": 2,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 12,
+          "typeChange": 2,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 5,
+          "isAddictedValue": 5
+        },
+        {
+          "influence": 9,
+          "typeChange": 2,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 5,
+          "isAddictedValue": 5
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_latte.png"
+    },
+    {
+      "id": 1339,
+      "customTitle": "大蒜",
+      "customDescription": "一头紫皮大蒜。剥起来费劲，味儿冲，但听说能防病。吃完最好别凑人太近。\n\n【消耗品】生命 +5\n【消耗品】疾病 -10\n【消耗品】毒性 -5\n【消耗品】便意 +5\n【消耗品】士气 -5",
+      "price": 15,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20287,
+      "isStockable": true,
+      "rareColor": 1,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 8,
+          "typeChange": 2,
+          "normalValue": 5,
+          "isAddictedValue": 5
+        },
+        {
+          "influence": 14,
+          "typeChange": 3,
+          "normalValue": -10,
+          "isAddictedValue": -10
+        },
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": -5,
+          "isAddictedValue": -5
+        },
+        {
+          "influence": 17,
+          "typeChange": 3,
+          "normalValue": 5,
+          "isAddictedValue": 5
+        },
+        {
+          "influence": 10,
+          "typeChange": 3,
+          "normalValue": -5,
+          "isAddictedValue": -5
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_garlic.png"
+    },
+    {
+      "id": 1340,
+      "customTitle": "蘑菇",
+      "customDescription": "一小堆刚从林子里采来的蘑菇，还带着土。得做熟了才能吃。\n\n【消耗品】饱食 +15\n【消耗品】温暖 +8\n【消耗品】便意 +10",
+      "price": 30,
+      "weight": 0.2,
+      "typeAddiction": 0,
+      "index": 20288,
+      "isStockable": true,
+      "rareColor": 1,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 9,
+          "typeChange": 2,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 12,
+          "typeChange": 2,
+          "normalValue": 8,
+          "isAddictedValue": 8
+        },
+        {
+          "influence": 17,
+          "typeChange": 3,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_mushrooms.png"
+    },
+    {
+      "id": 1333,
+      "customTitle": "热红酒",
+      "customDescription": "煮过的红酒，里面扔了橙片和肉桂。冬天在酒保这儿来一杯，从嗓子一路暖到脚底。\n\n【消耗品】醉意 +30\n【消耗品】温暖 +45\n【消耗品】士气 +35\n【消耗品】疾病 -3\n【消耗品】暖身（短时）+1\n【消耗品】毒性 +4",
+      "price": 65,
+      "weight": 0.3,
+      "typeAddiction": 0,
+      "index": 20281,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": 30,
+          "isAddictedValue": 30
+        },
+        {
+          "influence": 12,
+          "typeChange": 2,
+          "normalValue": 45,
+          "isAddictedValue": 45
+        },
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 35,
+          "isAddictedValue": 35
+        },
+        {
+          "influence": 14,
+          "typeChange": 3,
+          "normalValue": -3,
+          "isAddictedValue": -3
+        },
+        {
+          "influence": 6,
+          "typeChange": 1,
+          "normalValue": 1,
+          "isAddictedValue": 1
+        },
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 4,
+          "isAddictedValue": 4
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_mulled_wine.png"
+    },
+    {
+      "id": 1334,
+      "customTitle": "格罗格",
+      "customDescription": "朗姆兑热水，再加一勺糖和柠檬。水手的老方子。\n\n【消耗品】醉意 +40\n【消耗品】温暖 +50\n【消耗品】士气 +35\n【消耗品】饱食 +15\n【消耗品】疾病 -5\n【消耗品】暖身（短时）+2\n【消耗品】毅力 +4\n【消耗品】毒性 +5",
+      "price": 80,
+      "weight": 0.3,
+      "typeAddiction": 0,
+      "index": 20282,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": 40,
+          "isAddictedValue": 40
+        },
+        {
+          "influence": 12,
+          "typeChange": 2,
+          "normalValue": 50,
+          "isAddictedValue": 50
+        },
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 35,
+          "isAddictedValue": 35
+        },
+        {
+          "influence": 9,
+          "typeChange": 2,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 14,
+          "typeChange": 3,
+          "normalValue": -5,
+          "isAddictedValue": -5
+        },
+        {
+          "influence": 6,
+          "typeChange": 1,
+          "normalValue": 2,
+          "isAddictedValue": 2
+        },
+        {
+          "influence": 29,
+          "typeChange": 2,
+          "normalValue": 4,
+          "isAddictedValue": 4
+        },
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 5,
+          "isAddictedValue": 5
+        }
+      ],
+      "iconPath": "assets/icons/ub_grog.png"
+    },
+    {
+      "id": 1341,
+      "customTitle": "没味的药水",
+      "customDescription": "喝下去身上那股味儿就淡了，街上没人多看你一眼。偷东西失手，也没人把你当贼。",
+      "price": 120,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20289,
+      "isStockable": true,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 8,
+          "isAddictedValue": 8
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_potion_stealth.png"
+    },
+    {
+      "id": 1342,
+      "customTitle": "千杯不醉",
+      "customDescription": "苦得发涩。喝完再灌伏特加，跟喝水差不多。",
+      "price": 120,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20290,
+      "isStockable": true,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 11,
+          "typeChange": 2,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_potion_sober.png"
+    },
+    {
+      "id": 1343,
+      "customTitle": "铁胃药",
+      "customDescription": "胃里像糊了一层老茧。馊的、过期的、滤过的酒精，随便往嘴里倒。",
+      "price": 100,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20291,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 5,
+          "isAddictedValue": 5
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_potion_ironstomach.png"
+    },
+    {
+      "id": 1344,
+      "customTitle": "回光返照",
+      "customDescription": "只救命，不治病。真到了那口气上，它能替你挡一下。",
+      "price": 200,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20292,
+      "isStockable": true,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 8,
+          "typeChange": 2,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_potion_lastbreath.png"
+    },
+    {
+      "id": 1345,
+      "customTitle": "猫眼药",
+      "customDescription": "喝完夜里看东西亮堂。别的没什么变化。",
+      "price": 90,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20293,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 11,
+          "typeChange": 2,
+          "normalValue": 5,
+          "isAddictedValue": 5
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_potion_cateye.png"
+    },
+    {
+      "id": 1346,
+      "customTitle": "疾风药",
+      "customDescription": "腿像被谁推着走。跑起来比平时快一截，也更省劲。",
+      "price": 110,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20294,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 5,
+          "isAddictedValue": 5
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_potion_gale.png"
+    },
+    {
+      "id": 1347,
+      "customTitle": "力大无穷",
+      "customDescription": "喝完浑身发硬。能多背点东西，别的没指望。",
+      "price": 100,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20295,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 8,
+          "isAddictedValue": 8
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_potion_mighty.png"
+    },
+    {
+      "id": 1348,
+      "customTitle": "幸运星",
+      "customDescription": "金黄色的，闻着像蜂蜜。翻垃圾箱的时候手气会好一点。",
+      "price": 150,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20296,
+      "isStockable": true,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_potion_lucky.png"
+    },
+    {
+      "id": 1349,
+      "customTitle": "醒酒灵",
+      "customDescription": "苦得舌头发麻。酒全醒了，人也精神了，就是胃里不太舒服。",
+      "price": 60,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20297,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": 100,
+          "isAddictedValue": 100
+        },
+        {
+          "influence": 11,
+          "typeChange": 2,
+          "normalValue": 20,
+          "isAddictedValue": 20
+        },
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_potion_antidrunk.png"
+    },
+    {
+      "id": 1350,
+      "customTitle": "不明药水",
+      "customDescription": "一锅没熬好的东西，颜色说不清。喝一口，今天算是交代了。",
+      "price": 5,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20298,
+      "isStockable": true,
+      "rareColor": 1,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 30,
+          "isAddictedValue": 30
+        },
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": 20,
+          "isAddictedValue": 20
+        },
+        {
+          "influence": 14,
+          "typeChange": 3,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 10,
+          "typeChange": 3,
+          "normalValue": -10,
+          "isAddictedValue": -10
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_potion_unknown.png"
+    },
+    {
+      "id": 1351,
+      "customTitle": "降灵药",
+      "customDescription": "喝完手不抖了，翻垃圾箱那种细活也能一次做好。",
+      "price": 180,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20299,
+      "isStockable": true,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_potion_spirit.png"
+    },
+    {
+      "id": 1352,
+      "customTitle": "隐身药水",
+      "customDescription": "喝下去没人理你。伸手就拿，拿多久都行。",
+      "price": 260,
+      "weight": 0.1,
+      "typeAddiction": 0,
+      "index": 20300,
+      "isStockable": true,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 12,
+          "isAddictedValue": 12
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ],
+      "iconPath": "assets/icons/ub_potion_invis.png"
+    },
+    {
+      "id": 1322,
+      "customTitle": "变了味的威士忌",
+      "customDescription": "酒色清亮，挂杯也对——可味道不对。\n\n【消耗品】醉意 +30\n【消耗品】温暖 +15\n【消耗品】士气 +10\n【消耗品】毒性 +50",
+      "iconPath": "assets/icons/ub_whisky_odd.png",
+      "price": 300,
+      "weight": 0.3,
+      "typeAddiction": 0,
+      "index": 20270,
+      "isStockable": true,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 8,
+      "notForFire": true,
+      "isModify": false,
+      "changes": [
+        {
+          "influence": 10,
+          "typeChange": 2,
+          "normalValue": 15,
+          "isAddictedValue": 15
+        },
+        {
+          "influence": 12,
+          "typeChange": 2,
+          "normalValue": 10,
+          "isAddictedValue": 10
+        },
+        {
+          "influence": 16,
+          "typeChange": 3,
+          "normalValue": 30,
+          "isAddictedValue": 30
+        },
+        {
+          "influence": 15,
+          "typeChange": 3,
+          "normalValue": 50,
+          "isAddictedValue": 50
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        },
+        {
+          "influence": 0,
+          "typeChange": 0,
+          "normalValue": 0,
+          "isAddictedValue": 0
+        }
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "id": 201,
+      "type": 1,
+      "notActive": false,
+      "index": 200,
+      "requireSkillLvl": 0,
+      "requireSK": 29,
+      "resultItemId": 1300,
+      "myBench": 2,
+      "myAsociatedBench": 2,
+      "craftingDifficulty": 1,
+      "requireItemsPrimary": [],
+      "requireItemsSecondary": [
+        {
+          "itemID": 17,
+          "itemCount": 1
+        },
+        {
+          "itemID": 18,
+          "itemCount": 1
+        },
+        {
+          "itemID": 651,
+          "itemCount": 1
+        },
+        {
+          "itemID": 636,
+          "itemCount": 1
+        }
+      ],
+      "autoUnlockByItem": false
+    },
+    {
+      "id": 202,
+      "type": 1,
+      "notActive": false,
+      "index": 201,
+      "requireSkillLvl": 0,
+      "requireSK": 29,
+      "resultItemId": 1303,
+      "myBench": 2,
+      "myAsociatedBench": 2,
+      "craftingDifficulty": 1,
+      "requireItemsPrimary": [],
+      "requireItemsSecondary": [
+        {
+          "itemID": 383,
+          "itemCount": 3
+        },
+        {
+          "itemID": 651,
+          "itemCount": 1
+        }
+      ],
+      "autoUnlockByItem": false
+    },
+    {
+      "id": 203,
+      "type": 1,
+      "notActive": false,
+      "index": 203,
+      "requireSkillLvl": 0,
+      "requireSK": 29,
+      "resultItemId": 1307,
+      "myBench": 2,
+      "myAsociatedBench": 2,
+      "craftingDifficulty": 1,
+      "requireItemsPrimary": [],
+      "requireItemsSecondary": [
+        {
+          "itemID": 383,
+          "itemCount": 2
+        },
+        {
+          "itemID": 398,
+          "itemCount": 1
+        }
+      ],
+      "autoUnlockByItem": false
+    },
+    {
+      "id": 204,
+      "type": 1,
+      "notActive": false,
+      "index": 204,
+      "requireSkillLvl": 0,
+      "requireSK": 29,
+      "resultItemId": 1308,
+      "myBench": 2,
+      "myAsociatedBench": 2,
+      "craftingDifficulty": 1,
+      "requireItemsPrimary": [],
+      "requireItemsSecondary": [
+        {
+          "itemID": 383,
+          "itemCount": 2
+        },
+        {
+          "itemID": 19,
+          "itemCount": 1
+        }
+      ],
+      "autoUnlockByItem": false
+    },
+    {
+      "id": 205,
+      "type": 1,
+      "notActive": false,
+      "index": 205,
+      "requireSkillLvl": 0,
+      "requireSK": 29,
+      "resultItemId": 1313,
+      "myBench": 2,
+      "myAsociatedBench": 2,
+      "craftingDifficulty": 1,
+      "requireItemsPrimary": [],
+      "requireItemsSecondary": [
+        {
+          "itemID": 383,
+          "itemCount": 1
+        },
+        {
+          "itemID": 398,
+          "itemCount": 1
+        }
+      ],
+      "autoUnlockByItem": false
+    }
+  ],
+  "scraps": [
+    {
+      "id": 1301,
+      "customTitle": "旧项链",
+      "customDescription": "不知道是谁留下的旧项链，坠子上的红石擦一擦还亮。\n\n【饰品】魅力 +6",
+      "iconPath": "assets/icons/ub_copper_ring.png",
+      "price": 150,
+      "weight": 0.05,
+      "index": 20251,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1302,
+      "customTitle": "偷来的自行车",
+      "customDescription": "一辆来路不明的蓝色自行车。骑着它，能多带点东西，也跑得快一点。\n\n【载具】负重 +6\n【载具】移速 +15%",
+      "iconPath": "assets/icons/ub_stolen_bike.png",
+      "price": 800,
+      "weight": 0.05,
+      "index": 20252,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1304,
+      "customTitle": "家传银器",
+      "customDescription": "比格斯家传的银器。做工讲究，就是样式老了点。\n\n【饰品】魅力 +10\n【饰品】防御 +8",
+      "iconPath": "assets/icons/ub_family_silver.png",
+      "price": 2000,
+      "weight": 0.05,
+      "index": 20254,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1305,
+      "customTitle": "银戒指",
+      "customDescription": "万加铺子里的旧银戒指，内圈磨得发亮。\n\n【饰品】魅力 +5\n【饰品】抗寒 +6",
+      "iconPath": "assets/icons/ub_silver_ring.png",
+      "price": 300,
+      "weight": 0.05,
+      "index": 20255,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1306,
+      "customTitle": "金十字架",
+      "customDescription": "一枚金十字架。信不信由你。\n\n【饰品】防御 +6\n【饰品】抗毒 +9",
+      "iconPath": "assets/icons/ub_gold_cross.png",
+      "price": 500,
+      "weight": 0.05,
+      "index": 20256,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1309,
+      "customTitle": "木雕护身符",
+      "customDescription": "万加亲手刻的木雕护身符，背面有看不清的符文。\n\n【饰品】防御 +4\n【饰品】抗毒 +4",
+      "iconPath": "assets/icons/ub_amulet_wood.png",
+      "price": 120,
+      "weight": 0.05,
+      "index": 20259,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1310,
+      "customTitle": "骨制护身符",
+      "customDescription": "不知道是什么骨头的，摸上去温温的。\n\n【饰品】攻击 +4\n【饰品】魅力 +3",
+      "iconPath": "assets/icons/ub_amulet_bone.png",
+      "price": 180,
+      "weight": 0.05,
+      "index": 20260,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1311,
+      "customTitle": "琥珀戒指",
+      "customDescription": "万加从旧货堆里翻出来的琥珀戒指，戒面里像封着一小团火。\n\n【饰品】魅力 +9",
+      "iconPath": "assets/icons/ub_amber_ring.png",
+      "price": 400,
+      "weight": 0.02,
+      "index": 20261,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1314,
+      "customTitle": "黑暗碎片",
+      "customDescription": "一块黑得发亮的小石头，摸上去冰凉。当年万加就是用这种东西把酒神权杖上的漏洞补上的。\n\n【道具】据说里面还留着一点什么。",
+      "iconPath": "assets/icons/ub_dark_shard.png",
+      "price": 0,
+      "weight": 0.05,
+      "index": 20262,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1315,
+      "customTitle": "万加的符文木牌",
+      "customDescription": "木牌上刻着一道看不清的符文。不算护身符，是张「借条」——借了什么，迟早要还。\n\n【饰品】防御 +5\n【饰品】抗毒 +4",
+      "iconPath": "assets/icons/ub_vanga_rune_plaque.png",
+      "price": 0,
+      "weight": 0.05,
+      "index": 20263,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1316,
+      "customTitle": "埃米尔的骨符",
+      "customDescription": "不知什么骨头磨成的骨环，摸上去阴冷。戴上就欠了一笔。\n\n【饰品】攻击 +6\n【饰品】魅力 +3",
+      "iconPath": "assets/icons/ub_emil_bone_charm.png",
+      "price": 0,
+      "weight": 0.05,
+      "index": 20264,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1317,
+      "customTitle": "新家庭的念珠",
+      "customDescription": "一串黑木念珠，坠子是一枚小小的倒十字。戴上它的人都是“家人”——家人之间不讲名字。\n\n【饰品】魅力 +7\n【饰品】防御 +4",
+      "iconPath": "assets/icons/ub_newfamily_rosary.png",
+      "price": 0,
+      "weight": 0.05,
+      "index": 20265,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1318,
+      "customTitle": "圣·莫里斯的旧圣徽",
+      "customDescription": "一枚磨得发亮的旧银牌，正面刻着十字。原来挂在圣像上，现在归你了。\n\n【饰品】防御 +9\n【饰品】抗毒 +7",
+      "iconPath": "assets/icons/ub_burian_medal.png",
+      "price": 0,
+      "weight": 0.05,
+      "index": 20266,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1319,
+      "customTitle": "终极豪饮的银杯",
+      "customDescription": "压箱底的银酒杯。杯口磕了几处，杯底还留着酒渍。\n\n【饰品】魅力 +10\n【饰品】防御 +6",
+      "iconPath": "assets/icons/ub_zachy_silver_cup.png",
+      "price": 0,
+      "weight": 0.05,
+      "index": 20267,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1335,
+      "customTitle": "旧怀表",
+      "customDescription": "铜壳的旧怀表，表盖上有几道划痕。上了弦还能走，就是慢几分钟。",
+      "iconPath": "assets/icons/ub_pocket_watch.png",
+      "price": 480,
+      "weight": 0.2,
+      "index": 20283,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1336,
+      "customTitle": "铜烛台",
+      "customDescription": "黄铜烛台，擦一擦还挺亮。底上压着一圈花纹。",
+      "iconPath": "assets/icons/ub_candlestick.png",
+      "price": 260,
+      "weight": 0.8,
+      "index": 20284,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1337,
+      "customTitle": "老照片",
+      "customDescription": "一张泛黄的合影。上面的人穿得挺体面，看着挺高兴。",
+      "iconPath": "assets/icons/ub_old_photo.png",
+      "price": 180,
+      "weight": 0.05,
+      "index": 20285,
+      "rareColor": 2,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    },
+    {
+      "id": 1338,
+      "customTitle": "青花瓷茶壶",
+      "customDescription": "蓝白瓷的茶壶，壶嘴有个小缺口。摆在架子上挺像那么回事。",
+      "iconPath": "assets/icons/ub_teapot.png",
+      "price": 520,
+      "weight": 0.6,
+      "index": 20286,
+      "rareColor": 3,
+      "sellable": false,
+      "soundType": 1,
+      "notForFire": true,
+      "isModify": false,
+      "improRecipes": []
+    }
+  ],
+  "shops": [
+    {
+      "title": "Vanga",
+      "items": [
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1303,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1305,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1306,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1307,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1308,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1309,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1310,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1311,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1312,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1313,
+          "pricePercent": 100
+        }
+      ]
+    },
+    {
+      "title": "Bistro",
+      "items": [
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1323,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1324,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1325,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1326,
+          "pricePercent": 100
+        }
+      ]
+    },
+    {
+      "title": "Lekarna",
+      "items": [
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1327,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1328,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1329,
+          "pricePercent": 100
+        }
+      ]
+    },
+    {
+      "title": "Kavarna",
+      "items": [
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1330,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1331,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1332,
+          "pricePercent": 100
+        }
+      ]
+    },
+    {
+      "title": "Barman",
+      "items": [
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1333,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1334,
+          "pricePercent": 100
+        }
+      ]
+    },
+    {
+      "title": "Antik",
+      "items": [
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1335,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1336,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1337,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1338,
+          "pricePercent": 100
+        }
+      ]
+    },
+    {
+      "title": "Zelenina",
+      "items": [
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1339,
+          "pricePercent": 100
+        },
+        {
+          "isStealable": false,
+          "countItems": 1,
+          "itemID": 1340,
+          "pricePercent": 100
+        }
+      ]
+    }
+  ],
+  "gears": [
+    {
+      "id": 1312,
+      "customTitle": "万加的披肩",
+      "customDescription": "一条旧披肩，边角磨得起了毛。\n\n【上衣】魅力 +12\n【上衣】防御 +15\n【上衣】抗寒 +18\n【上衣】抗湿 +20",
+      "iconPath": "assets/icons/ub_vanga_shawl.png",
+      "price": 1500,
+      "weight": 0.5,
+      "firerate": 50,
+      "rareColor": 3,
+      "soundType": 15,
+      "notForFire": true,
+      "category": 1,
+      "durabilityResistance": 40,
+      "warmResistance": 15,
+      "wetResistance": 10,
+      "repairRecipe": 132,
+      "repairCash": 50,
+      "parameterChanges": [
+        {
+          "influencedParameterType": 18,
+          "value": 12
+        },
+        {
+          "influencedParameterType": 17,
+          "value": 15
+        },
+        {
+          "influencedParameterType": 13,
+          "value": 18
+        },
+        {
+          "influencedParameterType": 12,
+          "value": 20
+        }
+      ],
+      "isModify": false,
+      "improRecipes": [],
+      "salvageTableID": 12
+    }
+  ]
+}

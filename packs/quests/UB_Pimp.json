@@ -1,0 +1,51 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Pimp",
+      "questTitle": "皮条客",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Ferenz",
+      "nodes": [
+        {
+          "id": "Node_Ferenz",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Ferenz",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "费伦茨听说了你给坑道那帮人找姑娘的事。他要见你——打算把姑娘的生意做大。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Leos"
+          ]
+        },
+        {
+          "id": "Node_Leos",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Leos",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "莱奥什交代头一单：去找个姑娘（站街女要一包烟），送到德拉克斯那去，价钱你自己跟他谈。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Pimp",
+            "isDiaryNote": true,
+            "note": "德拉克斯那单结了，回去跟莱奥什说一声。"
+          }
+        }
+      ]
+    }
+  ]
+}

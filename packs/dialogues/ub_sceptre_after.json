@@ -1,0 +1,777 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Vanga",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Binge_Done",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_ScepA_Started",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SA1_VG_LOOK_R",
+              "text": "放桌上。......嗯？\n\n它吃东西了。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SA1_VG_R2",
+                      "text": "那晚的酒。\n\n你们喝下去的那个东西，全叫它收进肚子里了。\n\n怪不得那老头一杯就没动静。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SA1_VG_R3",
+                              "text": "有劲儿？比当年还足。\n\n......可惜这股劲儿我没法碰。要问，去问扎奇。酒神的东西，归酒鬼管。\n\n别把它搁我这儿。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "StartQuest",
+                                      "key": "UB_Sceptre_A1",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_ScepA_Started",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_A1.Node_Vanga_0",
+                                      "value": 0
+                                    }
+                                  ],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SA1_VG_OK_R",
+                                      "text": "去吧。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SA1_VG_OK_E",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SA1_VG_OK",
+                                  "text": "行，我去找他。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SA1_VG_R3_E",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SA1_VG_Q2",
+                          "text": "它现在算有劲儿了？"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SA1_VG_Q1",
+                  "text": "吃什么了？"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SA1_VG_R4",
+                      "text": "棍子？\n\n你把一根棍子搁桌上，它能把一桌子人的酒喝光？\n\n去问扎奇。别在这儿烦我。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "StartQuest",
+                              "key": "UB_Sceptre_A1",
+                              "value": 0
+                            },
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_ScepA_Started",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_Sceptre_A1.Node_Vanga_0",
+                              "value": 0
+                            }
+                          ],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SA1_VG_OK2_R",
+                              "text": "去吧。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SA1_VG_OK2_E",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SA1_VG_OK2",
+                          "text": "行，我去找他。"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_SA1_VG_R4_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SA1_VG_Q3",
+                  "text": "它不就是根棍子？"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SA1_VG_LOOK_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SA1_VG_LOOK",
+          "text": "万加，你瞧瞧这根权杖。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_ScepA_Poured",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_ScepA_Done",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SA3_VG_STOP_R",
+              "text": "我早说了，别喂。\n\n喂一口，它肚子里那东西就大一圈。\n\n再喂下去，这棍子就不是棍子了。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SA3_VG_R2",
+                      "text": "净身咒你不是学过吗？\n\n按上去。往下推。\n\n嘴里还骂那句。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "GiveItem",
+                              "key": "1314",
+                              "value": 1
+                            },
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_ScepA_Done",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_Sceptre_A3.Node_Vanga_0",
+                              "value": 0
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_Sceptre_A3.Node_Done_0",
+                              "value": 0
+                            },
+                            {
+                              "type": "GiveReputation",
+                              "key": "",
+                              "value": 10
+                            }
+                          ],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SA3_VG_PURGE_R",
+                              "text": "吐出来了吧。\n\n瞧这块黑的。拿去，别搁我这儿。\n\n......那个收「种子」的修士，不是管这叫「种子」吗？拿去给他瞧瞧。\n\n别的事我不管。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SA3_VG_PURGE_E",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SA3_VG_PURGE",
+                          "text": "（把手按在权杖上，念净身咒）"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_SA3_VG_R2_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SA3_VG_Q1",
+                  "text": "那怎么办？"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SA3_VG_STOP_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SA3_VG_STOP",
+          "text": "万加，它喝了酒就没够。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_ScepA_Done",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SA3_VG_AFTER_R",
+              "text": "我说了，别的事我不管。\n\n拿去给收种子的人看。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SA3_VG_AFTER_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SA3_VG_AFTER",
+          "text": "万加，那块石头......"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Zachy",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_ScepA_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_ScepA_Zachy",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SA1_Z_TELL_R",
+              "text": "喝饱了？......那晚它就摆在桌子正当中。\n\n一桌子人喝，它也跟着喝了整整一晚。\n\n以前它喝血。现在倒好，酒也行了。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SA1_Z_R2",
+                      "text": "......真的？\n\n行啊。那倒点酒给它看。\n\n弄瓶烈点的来。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_ScepA_Zachy",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_Sceptre_A1.Node_Zachy_0",
+                              "value": 0
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_Sceptre_A1.Node_Done_0",
+                              "value": 0
+                            },
+                            {
+                              "type": "StartQuest",
+                              "key": "UB_Sceptre_A2",
+                              "value": 0
+                            }
+                          ],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SA1_Z_OK_R",
+                              "text": "别磨蹭。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SA1_Z_OK_E",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SA1_Z_OK",
+                          "text": "我去弄。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SA1_Z_Q1",
+                  "text": "万加说它现在比当年还足。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SA1_Z_TELL_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SA1_Z_TELL",
+          "text": "扎奇，权杖喝饱了。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_ScepA_Zachy",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_ScepA_Poured",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SA2_Z_POUR_R",
+              "text": "倒。往它头上倒。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "GiveItem",
+                      "key": "651",
+                      "value": -1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_ScepA_Poured",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Sceptre_A2.Node_Zachy_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Sceptre_A2.Node_Done_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "StartQuest",
+                      "key": "UB_Sceptre_A3",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "type": "Item",
+                      "key": "651",
+                      "value": 1
+                    }
+                  ],
+                  "reactions": [
+                    {
+                      "id": "UB_SA2_Z_POUR_R2",
+                      "text": "......看见没有？\n\n一滴不剩。\n\n它喝得比我还快。\n\n再去弄几瓶来。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_SA2_Z_POUR_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SA2_Z_POUR_OK",
+                  "text": "（拔开瓶塞，往骷髅头上倒）"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SA2_Z_POUR_CANCEL",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SA2_Z_POUR",
+          "text": "酒拿来了。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_ScepA_Done",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SA3_Z_AFTER_R",
+              "text": "吐了？......行啊，清干净了。\n\n下回有酒，还叫它。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SA3_Z_AFTER_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SA3_Z_AFTER",
+          "text": "权杖吐了块石头出来。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Specific_BratrMarek",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W2_Done",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W3_Started",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW3_M_R1",
+              "text": "嗯，你来了。埃米尔那张嘴，我就知道他憋不住。\n\n“垃圾”是他们叫的。我们叫“种子”。\n\n马蒂那帮人啊......躲在地下室里，几个人自己哄自己玩。小打小闹。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW3_M_R2",
+                      "text": "做仪式。嗯......做大的，让全城都看着那种。\n\n你手里就有吧？",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW3_M_R4",
+                              "text": "你手里那块石头，给我。\n\n你不是想帮扎奇吗？那就得学点“正派”人不会教的东西。\n\n......拿来吧。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "GiveItem",
+                                      "key": "1314",
+                                      "value": -1
+                                    },
+                                    {
+                                      "type": "StartQuest",
+                                      "key": "UB_Sceptre_W3",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W3_Started",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W3.Node_Mark_0",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "GiveItem",
+                                      "key": "1317",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "GiveReputation",
+                                      "key": "",
+                                      "value": 6
+                                    }
+                                  ],
+                                  "conditions": [
+                                    {
+                                      "type": "Item",
+                                      "key": "1314",
+                                      "value": 1
+                                    }
+                                  ],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW3_M_PAY_R",
+                                      "text": "嗯......行。\n\n这串黑木念珠你戴上，坠子是个小倒十字。\n\n家里人不用讲名字。行了，回去吧。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW3_M_PAY_E",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW3_M_PAY",
+                                  "text": "（交出一块黑暗碎片）"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW3_M_R4_B",
+                                  "text": "我没带......回头再说。"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW3_M_R2_A",
+                          "text": "有一块。"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW3_M_R3",
+                              "text": "信不信随你。我又不是来传教的。\n\n不过......扎奇那场终极豪饮，你想办成吧？有些东西，神父可不会教你。\n\n怎么样？",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW3_M_R4_2",
+                                      "text": "你手里那块石头，给我。\n\n你不是想帮扎奇吗？那就得学点“正派”人不会教的东西。\n\n......拿来吧。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": false,
+                                          "forceHide": true,
+                                          "actions": [
+                                            {
+                                              "type": "GiveItem",
+                                              "key": "1314",
+                                              "value": -1
+                                            },
+                                            {
+                                              "type": "StartQuest",
+                                              "key": "UB_Sceptre_W3",
+                                              "value": 0
+                                            },
+                                            {
+                                              "type": "SetGlobalBool",
+                                              "key": "UB_S_W3_Started",
+                                              "value": 1
+                                            },
+                                            {
+                                              "type": "QuestDone",
+                                              "key": "UB_Sceptre_W3.Node_Mark_0",
+                                              "value": 0
+                                            },
+                                            {
+                                              "type": "GiveItem",
+                                              "key": "1317",
+                                              "value": 1
+                                            },
+                                            {
+                                              "type": "GiveReputation",
+                                              "key": "",
+                                              "value": 6
+                                            }
+                                          ],
+                                          "conditions": [
+                                            {
+                                              "type": "Item",
+                                              "key": "1314",
+                                              "value": 1
+                                            }
+                                          ],
+                                          "reactions": [
+                                            {
+                                              "id": "UB_SW3_M_PAY_R_2",
+                                              "text": "嗯......行。\n\n这串黑木念珠你戴上，坠子是个小倒十字。\n\n家里人不用讲名字。行了，回去吧。",
+                                              "showNativeExit": false,
+                                              "gameRes": 0,
+                                              "actions": [],
+                                              "conditions": [],
+                                              "options": [
+                                                {
+                                                  "color": "#FF9EC4",
+                                                  "gameType": 0,
+                                                  "difficulty": 0,
+                                                  "forceType": 0,
+                                                  "shopType": 0,
+                                                  "isExit": true,
+                                                  "forceHide": false,
+                                                  "actions": [],
+                                                  "conditions": [],
+                                                  "reactions": [],
+                                                  "id": "UB_SW3_M_PAY_E_2",
+                                                  "text": "（走了）"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "id": "UB_SW3_M_PAY_2",
+                                          "text": "（交出一块黑暗碎片）"
+                                        },
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW3_M_R4_B_2",
+                                          "text": "我没带......回头再说。"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW3_M_R3_A",
+                                  "text": "......你想从我这儿得到什么？"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW3_M_R2_B",
+                          "text": "......没有。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW3_M_Q1",
+                  "text": "那些碎片能做什么？"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW3_M_R3_2",
+                      "text": "信不信随你。我又不是来传教的。\n\n不过......扎奇那场终极豪饮，你想办成吧？有些东西，神父可不会教你。\n\n怎么样？",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW3_M_R4_3",
+                              "text": "你手里那块石头，给我。\n\n你不是想帮扎奇吗？那就得学点“正派”人不会教的东西。\n\n......拿来吧。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "GiveItem",
+                                      "key": "1314",
+                                      "value": -1
+                                    },
+                                    {
+                                      "type": "StartQuest",
+                                      "key": "UB_Sceptre_W3",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W3_Started",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W3.Node_Mark_0",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "GiveItem",
+                                      "key": "1317",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "GiveReputation",
+                                      "key": "",
+                                      "value": 6
+                                    }
+                                  ],
+                                  "conditions": [
+                                    {
+                                      "type": "Item",
+                                      "key": "1314",
+                                      "value": 1
+                                    }
+                                  ],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW3_M_PAY_R_3",
+                                      "text": "嗯......行。\n\n这串黑木念珠你戴上，坠子是个小倒十字。\n\n家里人不用讲名字。行了，回去吧。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW3_M_PAY_E_3",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW3_M_PAY_3",
+                                  "text": "（交出一块黑暗碎片）"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW3_M_R4_B_3",
+                                  "text": "我没带......回头再说。"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW3_M_R3_A_2",
+                          "text": "......你想从我这儿得到什么？"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW3_M_Q2",
+                  "text": "我没兴趣信你们的教。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW3_M_R4_4",
+                      "text": "你手里那块石头，给我。\n\n你不是想帮扎奇吗？那就得学点“正派”人不会教的东西。\n\n......拿来吧。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "GiveItem",
+                              "key": "1314",
+                              "value": -1
+                            },
+                            {
+                              "type": "StartQuest",
+                              "key": "UB_Sceptre_W3",
+                              "value": 0
+                            },
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_S_W3_Started",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_Sceptre_W3.Node_Mark_0",
+                              "value": 0
+                            },
+                            {
+                              "type": "GiveItem",
+                              "key": "1317",
+                              "value": 1
+                            },
+                            {
+                              "type": "GiveReputation",
+                              "key": "",
+                              "value": 6
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "type": "Item",
+                              "key": "1314",
+                              "value": 1
+                            }
+                          ],
+                          "reactions": [
+                            {
+                              "id": "UB_SW3_M_PAY_R_4",
+                              "text": "嗯......行。\n\n这串黑木念珠你戴上，坠子是个小倒十字。\n\n家里人不用讲名字。行了，回去吧。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW3_M_PAY_E_4",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW3_M_PAY_4",
+                          "text": "（交出一块黑暗碎片）"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_SW3_M_R4_B_4",
+                          "text": "我没带......回头再说。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW3_M_Q3",
+                  "text": "你想从我这儿得到什么？"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW3_M_FIRST",
+          "text": "马克修士，你也在找那些“垃圾”？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W3_Started",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW3_M_AFTER_R",
+              "text": "戴都戴上了，还问什么。\n\n去问埃米尔......他知道接下来该干什么。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SW3_M_AFTER_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW3_M_AFTER",
+          "text": "马克修士，那串念珠......"
+        }
+      ]
+    }
+  ]
+}

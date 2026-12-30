@@ -1,0 +1,65 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Binge_Dawn",
+      "questTitle": "终极豪饮 · 醒酒",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Kardinal",
+      "nodes": [
+        {
+          "id": "Node_Kardinal",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Kardinal",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "第二天。扎奇还没醒。卡迪纳说先等着，兴许过一阵他自己就醒了。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Zachy"
+          ]
+        },
+        {
+          "id": "Node_Zachy",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Zachy",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "扎奇动了动，可人还是糊的。他说酒里有东西，让你去找万加。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Vanga"
+          ]
+        },
+        {
+          "id": "Node_Vanga",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Vanga",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "万加：按在他心口上，往下推，嘴里骂着滚出去。没学过净身咒的她现场教。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Binge_Dawn",
+            "isDiaryNote": true,
+            "note": "净身咒把扎奇救回来了。这一场终极豪饮，散了。"
+          }
+        }
+      ]
+    }
+  ]
+}

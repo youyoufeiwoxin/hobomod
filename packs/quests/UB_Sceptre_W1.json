@@ -1,0 +1,77 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Sceptre_W1",
+      "questTitle": "一根棍子",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Zachy",
+      "nodes": [
+        {
+          "id": "Node_Zachy",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Zachy",
+            "isDiaryNote": true,
+            "wantLocation": true,
+            "note": "扎奇知道了：酒神权杖是你从地窖里拿走的，还让万加把它洗干净了。去酒鬼们的大厅找他，把话说清楚。",
+            "locations": [
+              {
+                "x": -625.0,
+                "y": 355.0,
+                "type": 0
+              }
+            ]
+          },
+          "nextNodeIDs": [
+            "Node_Ask"
+          ]
+        },
+        {
+          "id": "Node_Ask",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Kardinal",
+            "isDiaryNote": true,
+            "wantLocation": true,
+            "note": "扎奇要你给个交代：把下一场终极豪饮办成。可权杖没了魔力——去找卡迪纳，问他怎么办。",
+            "locations": [
+              {
+                "x": -617.0,
+                "y": 307.0,
+                "type": 0
+              }
+            ]
+          },
+          "nextNodeIDs": [
+            "Node_Vanga"
+          ]
+        },
+        {
+          "id": "Node_Vanga",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Vanga",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "卡迪纳说，得把权杖的魔力弄回来。去找万加，问清楚那根权杖到底怎么回事。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Sceptre_W1",
+            "isDiaryNote": true,
+            "note": "万加说，那点东西不是权杖里的——“当年那十块黑暗碎片，你是跟谁换的？自己想想。扔了不等于就没了。”去找埃米尔，他当年经手的。"
+          }
+        }
+      ]
+    }
+  ]
+}

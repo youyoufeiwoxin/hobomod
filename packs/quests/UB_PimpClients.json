@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_PimpClients",
+      "questTitle": "皮条客 · 扎奇的大厅",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Zachy",
+      "nodes": [
+        {
+          "id": "Node_Zachy",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Zachy",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "扎奇的大厅也想要个姑娘。他让你开价——150 / 200 / 300 克朗，看他答不答应。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_PimpClients",
+            "isDiaryNote": true,
+            "note": "价钱谈成了，给扎奇的大厅安排了个姑娘。"
+          }
+        }
+      ]
+    }
+  ]
+}

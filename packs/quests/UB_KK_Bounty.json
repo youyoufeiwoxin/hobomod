@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_KK_Bounty",
+      "questTitle": "克拉肯之后 · 三天",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Moiser",
+      "nodes": [
+        {
+          "id": "Node_Moiser",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Moiser",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "把克拉肯给了费伦茨之后：Day1-3 街上被警察看见就逮、每天被莫伊泽的打手揍。三天后莫伊泽同意见你。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_KK_Bounty",
+            "isDiaryNote": true,
+            "note": "三天过去了。莫伊泽愿意见你——「莫伊泽，三天了。」"
+          }
+        }
+      ]
+    }
+  ]
+}

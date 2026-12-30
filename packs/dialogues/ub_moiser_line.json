@@ -1,0 +1,668 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Moiser",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Open",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Done",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_MK_OPEN_R",
+              "text": "成了。凯蒂把最后一步迈过去了。\\n\\n现在的克拉肯，成色稳了——比之前那批强得多。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_MK_OPEN_REWARD_R",
+                      "text": "拿着。……以后我这边的货，你也搭把手。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [
+                        {
+                          "type": "GiveItem",
+                          "key": "611",
+                          "value": 1
+                        },
+                        {
+                          "type": "SetGlobalBool",
+                          "key": "UB_MK_Done",
+                          "value": 1
+                        },
+                        {
+                          "type": "SetGlobalBool",
+                          "key": "UB_MK_Courier",
+                          "value": 1
+                        },
+                        {
+                          "type": "QuestDone",
+                          "key": "UB_MK_Goods.Node_Moiser_0",
+                          "value": 0
+                        },
+                        {
+                          "type": "QuestDone",
+                          "key": "UB_MK_Goods.Node_Done_0",
+                          "value": 0
+                        },
+                        {
+                          "type": "StartQuest",
+                          "key": "UB_MK_Courier",
+                          "value": 0
+                        }
+                      ],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_MK_OPEN_REWARD_E",
+                          "text": "（收下）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_MK_OPEN_REWARD",
+                  "text": "那我的那份呢？"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_MK_OPEN_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_MK_OPEN_ENTRY",
+          "text": "莫伊泽，那批货怎么样？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Courier",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Pkg",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_MK_COURIER_ASK_R",
+              "text": "有。把这个送到老地方。\\n\\n放那儿就回来。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "GiveItem",
+                      "key": "590",
+                      "value": 1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_MK_Pkg",
+                      "value": 1
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_MK_COURIER_TAKE_R",
+                      "text": "去吧。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_MK_COURIER_TAKE_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_MK_COURIER_TAKE",
+                  "text": "行。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_MK_COURIER_ASK_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_MK_COURIER_ASK",
+          "text": "莫伊泽，还有活吗？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "GiveItem",
+              "key": "590",
+              "value": -1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_MK_Pkg",
+              "value": 0
+            },
+            {
+              "type": "Pay",
+              "key": "",
+              "value": -300
+            },
+            {
+              "type": "SetGlobalNums",
+              "key": "UB_MK_Trip",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Courier",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Pkg",
+              "value": 1
+            },
+            {
+              "type": "Item",
+              "key": "590",
+              "value": 1
+            },
+            {
+              "type": "GlobalNums",
+              "key": "UB_MK_Trip",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_MK_DELIVER_R_T0",
+              "text": "嗯。钱拿着。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_MK_DELIVER_E_T0",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_MK_DELIVER_T0",
+          "text": "送到了。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "GiveItem",
+              "key": "590",
+              "value": -1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_MK_Pkg",
+              "value": 0
+            },
+            {
+              "type": "Pay",
+              "key": "",
+              "value": -300
+            },
+            {
+              "type": "SetGlobalNums",
+              "key": "UB_MK_Trip",
+              "value": 2
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Courier",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Pkg",
+              "value": 1
+            },
+            {
+              "type": "Item",
+              "key": "590",
+              "value": 1
+            },
+            {
+              "type": "GlobalNums",
+              "key": "UB_MK_Trip",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_MK_DELIVER_R_T1",
+              "text": "嗯。钱拿着。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_MK_DELIVER_E_T1",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_MK_DELIVER_T1",
+          "text": "送到了。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "GiveItem",
+              "key": "590",
+              "value": -1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_MK_Pkg",
+              "value": 0
+            },
+            {
+              "type": "Pay",
+              "key": "",
+              "value": -300
+            },
+            {
+              "type": "SetGlobalNums",
+              "key": "UB_MK_Trip",
+              "value": 3
+            },
+            {
+              "type": "QuestDone",
+              "key": "UB_MK_Courier.Node_Trip_0",
+              "value": 0
+            },
+            {
+              "type": "QuestDone",
+              "key": "UB_MK_Courier.Node_Done_0",
+              "value": 0
+            },
+            {
+              "type": "StartQuest",
+              "key": "UB_MK_Above",
+              "value": 0
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Courier",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Pkg",
+              "value": 1
+            },
+            {
+              "type": "Item",
+              "key": "590",
+              "value": 1
+            },
+            {
+              "type": "GlobalNums",
+              "key": "UB_MK_Trip",
+              "value": 2
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_MK_DELIVER_R_T2",
+              "text": "嗯。……不错。以后每趟给你 400。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_MK_DELIVER_E_T2",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_MK_DELIVER_T2",
+          "text": "送到了。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "GiveItem",
+              "key": "590",
+              "value": -1
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_MK_Pkg",
+              "value": 0
+            },
+            {
+              "type": "Pay",
+              "key": "",
+              "value": -400
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Courier",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Pkg",
+              "value": 1
+            },
+            {
+              "type": "Item",
+              "key": "590",
+              "value": 1
+            },
+            {
+              "type": "GlobalNums",
+              "key": "UB_MK_Trip",
+              "value": 3
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_MK_DELIVER_R_T3",
+              "text": "嗯。钱拿着。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_MK_DELIVER_E_T3",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_MK_DELIVER_T3",
+          "text": "送到了。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalNums",
+              "key": "UB_MK_Trip",
+              "value": 3
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_MK_Above",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_MK_ABOVE_R",
+              "text": "好得过头了。\\n\\n上面有人来打过招呼——要抽成。……这事你别管，好好送你的货。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_MK_Above",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_MK_Above.Node_Moiser_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_MK_Above.Node_Done_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_MK_ABOVE_OK_R",
+                      "text": "嗯。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_MK_ABOVE_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_MK_ABOVE_OK",
+                  "text": "（记下了）"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_MK_ABOVE_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_MK_ABOVE_ENTRY",
+          "text": "莫伊泽，最近生意怎么样？"
+        }
+      ]
+    }
+  ]
+}

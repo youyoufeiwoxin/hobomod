@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_KK_Deal",
+      "questTitle": "克拉肯之后 · 谈条件",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Ferenz",
+      "nodes": [
+        {
+          "id": "Node_Ferenz",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Ferenz",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "莫伊泽松口了：赔 2000 克朗或把费伦茨拉到桌上。去跟费伦茨谈协议（划地盘 / 分账）。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_KK_Deal",
+            "isDiaryNote": true,
+            "note": "费伦茨签了协议：停火（划地盘 / 分账）。"
+          }
+        }
+      ]
+    }
+  ]
+}

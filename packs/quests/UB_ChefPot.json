@@ -1,0 +1,51 @@
+{
+  "quests": [
+    {
+      "questID": "UB_ChefPot",
+      "questTitle": "全城酒锅",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Talk",
+      "nodes": [
+        {
+          "id": "Node_Talk",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Specific_Chef",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "去总统酒店后厨找大厨。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Wine"
+          ]
+        },
+        {
+          "id": "Node_Wine",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Specific_Chef",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "给大厨带些酒来——啤酒、葡萄酒、烈酒各来一样，他先给你炖一锅轻量版的「全城酒锅」，再给你配方。想让他炖出能办终极豪饮的「终极全城酒锅」，得把全城能弄到的酒一样不落全凑齐（22 种，不消耗，每样只滴一小杯）。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_ChefPot",
+            "isDiaryNote": true,
+            "note": "终极全城酒锅炖好了。端去给扎奇——下一场终极豪饮就靠它了。"
+          }
+        }
+      ]
+    }
+  ]
+}

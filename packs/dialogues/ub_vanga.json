@@ -1,0 +1,238 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Vanga",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Vanga_HerbIntro",
+              "value": 1
+            },
+            {
+              "type": "GiveRecipe",
+              "key": "",
+              "value": 202
+            },
+            {
+              "type": "GiveItem",
+              "key": "1303",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Vanga_HerbIntro",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_VANGA_HERB_INTRO_R",
+              "text": "睡不着？呵呵......我这儿有个方子，安神草药。不是那口烟，是正经药草。\n\n方子拿去，草药你自己配。配坏了可别回头赖我。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_VANGA_HERB_INTRO_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_VANGA_HERB_INTRO",
+          "text": "万加，有没有能让人睡个安稳觉的东西？不是那口烟，是正经的。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Vanga_Cut",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Libor_Herbal",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Vanga_Cut",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_VANGA_CUT_LIBOR_R",
+              "text": "唉，行吧行吧。看在你给他找了别的路子的份上。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_VANGA_CUT_LIBOR_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_VANGA_CUT_LIBOR",
+          "text": "别再卖 Vortex 给利博尔了。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Vanga_Cut",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Bigas_Meal",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Vanga_Cut",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_VANGA_CUT_BIGAS_M_R",
+              "text": "唉，行吧行吧。看在你给他找了别的路子的份上。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_VANGA_CUT_BIGAS_M_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_VANGA_CUT_BIGAS_M",
+          "text": "别再卖 Vortex 给比格斯了。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Vanga_Cut",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Bigas_Herbal",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_Vanga_Cut",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_VANGA_CUT_BIGAS_H_R",
+              "text": "唉，行吧行吧。看在你给他找了别的路子的份上。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_VANGA_CUT_BIGAS_H_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_VANGA_CUT_BIGAS_H",
+          "text": "别再卖 Vortex 给比格斯了。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "_note": "神秘页左页分区（HoboSpellbook 读）。source: spells=法术库 | recipes=药水配方(只列已学会的) | entries=静态条目（图鉴/手册：entries 里给 icon/name/line1/text）。layout: grid(库存格) | list(制作清单)。",
+ "sections": [
+  {
+   "id": "spells",
+   "title": "法术库",
+   "layout": "grid",
+   "source": "spells"
+  },
+  {
+   "id": "recipes",
+   "title": "药水配方",
+   "layout": "list",
+   "source": "recipes"
+  }
+ ]
+}

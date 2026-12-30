@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_MK_Above",
+      "questTitle": "克拉肯之后 · 上面的人",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Moiser",
+      "nodes": [
+        {
+          "id": "Node_Moiser",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Moiser",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "送满 3 趟后：莫伊泽——「莫伊泽，最近生意怎么样？」-> 上面有人来打过招呼要抽成。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_MK_Above",
+            "isDiaryNote": true,
+            "note": "上面的人露面了：要抽成。这事还没完（UB_MK_Above=1 钩子）。"
+          }
+        }
+      ]
+    }
+  ]
+}

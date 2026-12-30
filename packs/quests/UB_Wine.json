@@ -1,0 +1,93 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Wine",
+      "questTitle": "变了味的酒",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Kardinal",
+      "nodes": [
+        {
+          "id": "Node_Kardinal",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Kardinal",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "卡迪纳要你盯住下一场终极豪饮，不能再死人。上一场是巴祖卡带进去的毒酒。可酒是谁做的，没人问过。疯子那三瓶是找费伦茨做的——去找他。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Ferenz"
+          ]
+        },
+        {
+          "id": "Node_Ferenz",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Ferenz",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "费伦茨说他早就不做了，方子也烧了。他让你先去替他办件事——那件事以后再说。酒里要是没毒，酒鬼们喝的是怎么回事？去问问别的酒鬼。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Drunks"
+          ]
+        },
+        {
+          "id": "Node_Drunks",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Sergej",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "酒鬼们都说不上来。酒还是那个酒，可喝完不解渴。城里最懂酒的是布里安神父。去问问他。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Priest"
+          ]
+        },
+        {
+          "id": "Node_Priest",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Specific_PaterBurian",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "神父说他藏了多年的苏格兰变了味，弥撒的酒也是。他把那瓶酒给了你，让你找个懂行的人看看。去找万加。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Vanga"
+          ]
+        },
+        {
+          "id": "Node_Vanga",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Vanga",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "万加说那酒里多了个东西，喝得越多，根扎得越深。她教净身咒，学费五百克朗，或者把酒留下。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Wine",
+            "isDiaryNote": true,
+            "note": "万加收了学费，把净身咒教给了你。按在心口往下推，嘴里别闲着——滚出去。"
+          }
+        }
+      ]
+    }
+  ]
+}

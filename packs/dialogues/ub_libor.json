@@ -1,0 +1,125 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_LiborPanika",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "GiveItem",
+              "key": "1303",
+              "value": -1
+            },
+            {
+              "type": "QuestDone",
+              "key": "TotalniTrauma2.Libor2_1",
+              "value": 0
+            },
+            {
+              "type": "SetTimer",
+              "key": "LiborVyhulilVortex",
+              "value": 200
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_Libor_Herbal",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "QuestNode",
+              "key": "TotalniTrauma2.Libor2",
+              "value": 0
+            },
+            {
+              "type": "Item",
+              "key": "1303",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_LIBOR2_HERB_R",
+              "text": "草药？......行吧。总比那口烟强。拿来。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_LIBOR2_HERB_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_LIBOR2_HERB",
+          "text": "别抽那个了。试试这个，万加配的安神草药。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Home",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_LIBOR_MOVED_R",
+              "text": "屋里空空的，就剩几件旧东西。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_LIBOR_MOVED_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_LIBOR_MOVED",
+          "text": "利博尔？......屋里没人了。"
+        }
+      ]
+    }
+  ]
+}

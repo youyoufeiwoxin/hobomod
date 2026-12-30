@@ -1,0 +1,1986 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Leos",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalNums",
+              "key": "UB_PG_SlapkyDone",
+              "value": 3
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Summoned",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_SUMMON_R",
+              "text": "……正好。费伦茨要找你。\n\n他在大厅等你。别让他等。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_Summoned",
+                      "value": 1
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_SUMMON_OK_R",
+                      "text": "去吧。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_SUMMON_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_SUMMON_OK",
+                  "text": "知道，我这就去。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_SUMMON_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_SUMMON",
+          "text": "莱奥什，最近怎么样？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Briefed",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_START_R",
+              "text": "嗯。他说了。\n\n保护费里现在包了姑娘的钱。坑道那帮交了钱的——德拉克斯、兰戈斯、迈斯纳他们——也得给点甜头。\n\n头一单你自己跑。去找个姑娘，送到德拉克斯那去。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_Briefed",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Pimp.Node_Leos_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_START_OK_R",
+                      "text": "去吧。别到处说。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_START_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_START_OK",
+                  "text": "行，我去找。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_START_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_START",
+          "text": "费伦茨让我来找你。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Drax",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_FirstDone",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_REPORT_R",
+              "text": "嗯。钱你留着，算你的头一单。\n\n坑道里还有两家在问——兰戈斯、迈斯纳。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_FirstDone",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Pimp.Node_Done_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "StartQuest",
+                      "key": "UB_PimpRoster",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_REPORT_OK_R",
+                      "text": "去吧。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_REPORT_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_REPORT_OK",
+                  "text": "行，我去找他们。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_REPORT_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_REPORT",
+          "text": "德拉克斯那单结了。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Langos",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Majsner",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Boss",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_ALL_R",
+              "text": "……行啊你。\n\n以后这片的姑娘，你说了算。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_Boss",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_PimpRoster.Node_Boss_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_PimpRoster.Node_Done_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_ALL_OK_R",
+                      "text": "……",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_ALL_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_ALL_OK",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_ALL",
+          "text": "三家都安排过了。"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Ferenz",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Summoned",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Started",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_FZ_R",
+              "text": "找你。\n\n莱奥什跟我说了——你给坑道那帮人找姑娘的事，干得不错。\n\n不过光靠他掏钱叫几个站街的，能挣几个钱？营地这么大，想找姑娘的又不止他们几个。这买卖得做大。\n\n往后姑娘你去找，价钱你来谈，收的钱过莱奥什的手。\n\n去找他，头一单他跟你交代。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_Started",
+                      "value": 1
+                    },
+                    {
+                      "type": "StartQuest",
+                      "key": "UB_Pimp",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_Pimp.Node_Ferenz_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_FZ_OK_R",
+                      "text": "哈哈，好。别让我听见这买卖赔钱。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_FZ_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_FZ_OK",
+                  "text": "行。这事我干。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_FZ_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_FZ_ENTRY",
+          "text": "费伦茨，你找我？"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Specific_SlapkaNormal",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Briefed",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_N",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_N_R",
+              "text": "又是坑道那帮？……行。\n\n给我点路上抽的。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "GiveItem",
+                      "key": "211",
+                      "value": -1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_N",
+                      "value": 1
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "type": "Item",
+                      "key": "211",
+                      "value": 1
+                    }
+                  ],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_N_TAKE_R",
+                      "text": "行。这就走。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_N_TAKE_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_N_TAKE",
+                  "text": "（把烟递给她）"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_N_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_N_ENTRY",
+          "text": "费伦茨给坑道那帮人叫的。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Boss",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_FreeAsked",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_FreeDone",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_FREE_R",
+              "text": "……有个叫基科的，睡完了说没钱。\n\n你不是我的皮条客吗？这事你管不管？",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_FreeAsked",
+                      "value": 1
+                    },
+                    {
+                      "type": "StartQuest",
+                      "key": "UB_PimpDebt",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_FREE_OK_R",
+                      "text": "……那我等着。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_FREE_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_FREE_OK",
+                  "text": "行，我去找他。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_FREE_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_FREE_ENTRY",
+          "text": "最近怎么样？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_FreeDone",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_FreeReported",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_FREE_REPORT_R",
+              "text": "……还行。没白跟你。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_FreeReported",
+                      "value": 1
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_FREE_REPORT_OK_R",
+                      "text": "下次那人再来，先收钱。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_FREE_REPORT_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_FREE_REPORT_OK",
+                  "text": "嗯。"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_FREE_REPORT",
+          "text": "钱要回来了。"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Drax",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_N",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Drax",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_DRAX_R",
+              "text": "……哦？费伦茨还真没忘了我们。\n\n多少钱？",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "Pay",
+                      "key": "",
+                      "value": -200
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_Drax",
+                      "value": 1
+                    },
+                    {
+                      "type": "SetGlobalNums",
+                      "key": "UB_PG_DraxPrice",
+                      "value": 200
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_DRAX_200_R",
+                      "text": "行吧。……贵是贵了点。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_DRAX_200_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_DRAX_200",
+                  "text": "200 克朗。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "Pay",
+                      "key": "",
+                      "value": -100
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_Drax",
+                      "value": 1
+                    },
+                    {
+                      "type": "SetGlobalNums",
+                      "key": "UB_PG_DraxPrice",
+                      "value": 100
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_DRAX_100_R",
+                      "text": "……嘿。还是你小子懂事。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_DRAX_100_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_DRAX_100",
+                  "text": "100，算你便宜。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_DRAX_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_DRAX_ENTRY",
+          "text": "德拉克斯，费伦茨给你叫的姑娘到了。"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Langos",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_FirstDone",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Langos",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_LangosAsked",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_LG_R",
+              "text": "要。不过我就出 100。\n\n便宜点的就行。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_LangosAsked",
+                      "value": 1
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_LG_OK_R",
+                      "text": "人到了再说。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_LG_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_LG_OK",
+                  "text": "行，100。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_LG_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_LG_ENTRY",
+          "text": "兰戈斯，要个姑娘吗？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "Pay",
+              "key": "",
+              "value": -100
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_PG_Langos",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Levna",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Langos",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_LG_PAY_R",
+              "text": "嗯。……行。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_LG_PAY_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_LG_PAY",
+          "text": "人到了。"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Specific_SlapkaLevna",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_LangosAsked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Levna",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_LEV_R",
+              "text": "跟我？呃……好吧。\n\n你有避孕套吗？我可不想中招。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "GiveItem",
+                      "key": "49",
+                      "value": -1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_Levna",
+                      "value": 1
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "type": "Item",
+                      "key": "49",
+                      "value": 1
+                    }
+                  ],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_LEV_TAKE_R",
+                      "text": "行。那走吧。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_LEV_TAKE_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_LEV_TAKE",
+                  "text": "（递给她一个）"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_LEV_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_LEV_ENTRY",
+          "text": "费伦茨给坑道那帮人叫的。"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Majsner",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_FirstDone",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Majsner",
+              "value": 0
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_MajsnerAsked",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_MJ_R",
+              "text": "要。要好的。\n\n……多少钱？",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_MajsnerAsked",
+                      "value": 1
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_MJ_OK_R",
+                      "text": "400 就 400。人到了再说。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_MJ_OK_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_MJ_OK",
+                  "text": "400。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_MJ_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_MJ_ENTRY",
+          "text": "迈斯纳，要个姑娘吗？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "Pay",
+              "key": "",
+              "value": -400
+            },
+            {
+              "type": "SetGlobalBool",
+              "key": "UB_PG_Majsner",
+              "value": 1
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Fancy",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Majsner",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_MJ_PAY_R",
+              "text": "嗯。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_MJ_PAY_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_MJ_PAY",
+          "text": "人到了。"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Specific_SlapkaFancy",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_MajsnerAsked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Fancy",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PG_FC_R",
+              "text": "你玩不起的。\n\n……要我去也行。我要货。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "GiveItem",
+                      "key": "557",
+                      "value": -1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_Fancy",
+                      "value": 1
+                    }
+                  ],
+                  "conditions": [
+                    {
+                      "type": "Item",
+                      "key": "557",
+                      "value": 1
+                    }
+                  ],
+                  "reactions": [
+                    {
+                      "id": "UB_PG_FC_TAKE_R",
+                      "text": "行。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_PG_FC_TAKE_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_PG_FC_TAKE",
+                  "text": "（给她一份冰毒）"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PG_FC_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PG_FC_ENTRY",
+          "text": "费伦茨给坑道那帮人叫的。"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Zachy",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [
+            {
+              "type": "StartQuest",
+              "key": "UB_PimpClients",
+              "value": 0
+            }
+          ],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_Boss",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PimpClients_Done",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_ZQ_R",
+              "text": "最近你的生意风生水起啊。……行，我们大厅也想要个姑娘。\n\n钱我们几个凑。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "Pay",
+                      "key": "",
+                      "value": -150
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PimpClients_Done",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_PimpClients.Node_Zachy_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_PimpClients.Node_Done_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_ZQ_P150_R",
+                      "text": "150？……行。就这么说定了。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_ZQ_P150_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_ZQ_P150",
+                  "text": "150 克朗。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "Pay",
+                      "key": "",
+                      "value": -200
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PimpClients_Done",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_PimpClients.Node_Zachy_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_PimpClients.Node_Done_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_ZQ_P200_R",
+                      "text": "200。……行吧。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_ZQ_P200_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_ZQ_P200",
+                  "text": "200 克朗。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_ZQ_P300_R",
+                      "text": "300？你他妈当我们大厅是什么？\n\n200，爱要不要。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "Pay",
+                              "key": "",
+                              "value": -200
+                            },
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_PimpClients_Done",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_PimpClients.Node_Zachy_0",
+                              "value": 0
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_PimpClients.Node_Done_0",
+                              "value": 0
+                            }
+                          ],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_ZQ_P300_OK_R",
+                              "text": "嗯。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_ZQ_P300_OK_E",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_ZQ_P300_OK",
+                          "text": "200 就 200。"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_ZQ_P300_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_ZQ_P300",
+                  "text": "300 克朗。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_ZQ_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_ZQ_ENTRY",
+          "text": "扎奇，最近怎么样？"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Chicco",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_FreeAsked",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_PG_FreeDone",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_CH_R",
+              "text": "……什么钱？\n\n……行行行，下周，下周一定。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "Pay",
+                      "key": "",
+                      "value": -200
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_FreeDone",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_PimpDebt.Node_Chicco_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_PimpDebt.Node_Done_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_CH_BEAT_R",
+                      "text": "拿去拿去！……疯狗。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_CH_BEAT_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_CH_BEAT",
+                  "text": "（揍他一顿）"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_FreeDone",
+                      "value": 1
+                    },
+                    {
+                      "type": "SetGlobalBool",
+                      "key": "UB_PG_FreeDouble",
+                      "value": 1
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_PimpDebt.Node_Chicco_0",
+                      "value": 0
+                    },
+                    {
+                      "type": "QuestDone",
+                      "key": "UB_PimpDebt.Node_Done_0",
+                      "value": 0
+                    }
+                  ],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_CH_WAIT_R",
+                      "text": "……你倒好说话。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_CH_WAIT_E",
+                          "text": "（走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_CH_WAIT",
+                  "text": "行。下周翻倍。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_CH_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_CH_ENTRY",
+          "text": "基科，姑娘的钱。"
+        }
+      ]
+    }
+  ]
+}

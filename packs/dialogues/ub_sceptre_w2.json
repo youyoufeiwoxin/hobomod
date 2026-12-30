@@ -1,0 +1,735 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Vanga",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W1_Done",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W2_Started",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW2_V_R1",
+              "text": "呵，你还真回来了。我还以为扎奇先把你腿打断了。\n\n我说过，别又拿它来让我补魔力。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW2_V_R2",
+                      "text": "扎奇......呵呵。\n\n他要是知道你把那点东西洗得这么干净，怕是哭都哭不出来。\n\n行，我告诉你。我洗的是权杖。可当年补权杖的那些碎片，里头的东西也跟着一起没了。\n\n权杖干净了，那股东西也就没地方待了。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW2_V_R3",
+                              "text": "问我？当年是你自己跑去求来的。\n\n那伙人里有个叫埃米尔的，当年就是他经手的。马蒂那帮人，到现在也没散干净。\n\n那些碎片我早扔了，一堆一文不值的垃圾。不过，有人可不这么想。\n\n......鼻涕虫说的那点邪气，不是权杖里的。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW2_V_R4",
+                                      "text": "你要找的人叫埃米尔，城里那伙撒旦教徒里的一个。\n\n去吧。别跟他说是我让你去的。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": false,
+                                          "forceHide": true,
+                                          "actions": [
+                                            {
+                                              "type": "StartQuest",
+                                              "key": "UB_Sceptre_W2",
+                                              "value": 0
+                                            },
+                                            {
+                                              "type": "SetGlobalBool",
+                                              "key": "UB_S_W2_Started",
+                                              "value": 1
+                                            },
+                                            {
+                                              "type": "QuestDone",
+                                              "key": "UB_Sceptre_W2.Node_Vanga_0",
+                                              "value": 0
+                                            }
+                                          ],
+                                          "conditions": [],
+                                          "reactions": [
+                                            {
+                                              "id": "UB_SW2_V_ACCEPT_R",
+                                              "text": "去吧。别跟他说是我让你去的。\n\n那东西沾上就甩不掉。自己当心。",
+                                              "showNativeExit": false,
+                                              "gameRes": 0,
+                                              "actions": [],
+                                              "conditions": [],
+                                              "options": [
+                                                {
+                                                  "color": "#FF9EC4",
+                                                  "gameType": 0,
+                                                  "difficulty": 0,
+                                                  "forceType": 0,
+                                                  "shopType": 0,
+                                                  "isExit": true,
+                                                  "forceHide": false,
+                                                  "actions": [],
+                                                  "conditions": [],
+                                                  "reactions": [],
+                                                  "id": "UB_SW2_V_ACCEPT_E",
+                                                  "text": "（走了）"
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "id": "UB_SW2_V_ACCEPT",
+                                          "text": "行，我去找埃米尔。"
+                                        },
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW2_V_NOTNOW",
+                                          "text": "（回头再说）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW2_V_R3_A",
+                                  "text": "我去找埃米尔。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW2_V_R3_B",
+                                  "text": "（先走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW2_V_R2_A",
+                          "text": "那当初是谁给你的碎片？"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW2_V_Q1",
+                  "text": "扎奇要我把下一场终极豪饮办成。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW2_V_R3_2",
+                      "text": "问我？当年是你自己跑去求来的。\n\n那伙人里有个叫埃米尔的，当年就是他经手的。马蒂那帮人，到现在也没散干净。\n\n那些碎片我早扔了，一堆一文不值的垃圾。不过，有人可不这么想。\n\n......鼻涕虫说的那点邪气，不是权杖里的。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW2_V_R4_2",
+                              "text": "你要找的人叫埃米尔，城里那伙撒旦教徒里的一个。\n\n去吧。别跟他说是我让你去的。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "StartQuest",
+                                      "key": "UB_Sceptre_W2",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W2_Started",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W2.Node_Vanga_0",
+                                      "value": 0
+                                    }
+                                  ],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW2_V_ACCEPT_R_2",
+                                      "text": "去吧。别跟他说是我让你去的。\n\n那东西沾上就甩不掉。自己当心。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW2_V_ACCEPT_E_2",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW2_V_ACCEPT_2",
+                                  "text": "行，我去找埃米尔。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW2_V_NOTNOW_2",
+                                  "text": "（回头再说）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW2_V_R3_A_2",
+                          "text": "我去找埃米尔。"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_SW2_V_R3_B_2",
+                          "text": "（先走了）"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW2_V_Q2",
+                  "text": "那些黑暗碎片......还能找回来吗？"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW2_V_FIRST",
+          "text": "万加，我想把权杖的魔力弄回来。"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W2_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W2_Done",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW2_V_REMIND_R",
+              "text": "别光说。去找埃米尔。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SW2_V_REMIND_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW2_V_REMIND",
+          "text": "万加，埃米尔那边我会去的。"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Satanista",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W2_Started",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W2_Done",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW2_E_R1",
+              "text": "哦......是你啊。给万加修权杖的那位。\n\n怎么，那根棍子不灵了？还是洗得太干净了？\n\n呵呵呵。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW2_E_R2",
+                      "text": "我这儿？早没了。\n\n那十块里头的东西全让万加拿走了，剩下的就是几块破石头。我扔了。\n\n......不过我们扔的东西，有人捡。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW2_E_R3",
+                              "text": "那套把戏，现在换了一拨人在玩。\n\n城里最近冒出几个“新朋友”，捡了不少我们的“垃圾”。\n\n这事儿你弄明白了，再回来跟我说话。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W2_Done",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W2.Node_Emil_0",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "GiveItem",
+                                      "key": "1314",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "GiveItem",
+                                      "key": "1316",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "GiveReputation",
+                                      "key": "",
+                                      "value": 8
+                                    }
+                                  ],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW2_E_DONE_R",
+                                      "text": "查吧。等你查明白了，就知道该来求谁了。\n\n......等等。\n\n拿去。一块「黑暗碎片」。反正我这儿也用不上了。\n\n还有这个，「埃米尔的骨符」。上头沾过谁的血，我可不记得了。\n\n呵呵呵。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW2_E_DONE_E",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW2_E_DONE",
+                                  "text": "我会去查的。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW2_E_LEAVE2",
+                                  "text": "（先走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW2_E_Q2",
+                          "text": "谁没扔？"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW2_E_Q1",
+                  "text": "当年的黑暗碎片还在你这儿吗？"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_SW2_E_R2_2",
+                      "text": "我这儿？早没了。\n\n那十块里头的东西全让万加拿走了，剩下的就是几块破石头。我扔了。\n\n......不过我们扔的东西，有人捡。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [
+                            {
+                              "id": "UB_SW2_E_R3_2",
+                              "text": "那套把戏，现在换了一拨人在玩。\n\n城里最近冒出几个“新朋友”，捡了不少我们的“垃圾”。\n\n这事儿你弄明白了，再回来跟我说话。",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": false,
+                                  "forceHide": true,
+                                  "actions": [
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W2_Done",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "QuestDone",
+                                      "key": "UB_Sceptre_W2.Node_Emil_0",
+                                      "value": 0
+                                    },
+                                    {
+                                      "type": "GiveItem",
+                                      "key": "1314",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "GiveItem",
+                                      "key": "1316",
+                                      "value": 1
+                                    },
+                                    {
+                                      "type": "GiveReputation",
+                                      "key": "",
+                                      "value": 8
+                                    }
+                                  ],
+                                  "conditions": [],
+                                  "reactions": [
+                                    {
+                                      "id": "UB_SW2_E_DONE_R_2",
+                                      "text": "查吧。等你查明白了，就知道该来求谁了。\n\n......等等。\n\n拿去。一块「黑暗碎片」。反正我这儿也用不上了。\n\n还有这个，「埃米尔的骨符」。上头沾过谁的血，我可不记得了。\n\n呵呵呵。",
+                                      "showNativeExit": false,
+                                      "gameRes": 0,
+                                      "actions": [],
+                                      "conditions": [],
+                                      "options": [
+                                        {
+                                          "color": "#FF9EC4",
+                                          "gameType": 0,
+                                          "difficulty": 0,
+                                          "forceType": 0,
+                                          "shopType": 0,
+                                          "isExit": true,
+                                          "forceHide": false,
+                                          "actions": [],
+                                          "conditions": [],
+                                          "reactions": [],
+                                          "id": "UB_SW2_E_DONE_E_2",
+                                          "text": "（走了）"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "id": "UB_SW2_E_DONE_2",
+                                  "text": "我会去查的。"
+                                },
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_SW2_E_LEAVE2_2",
+                                  "text": "（先走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_SW2_E_Q2_2",
+                          "text": "谁没扔？"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_SW2_E_Q3",
+                  "text": "我想知道那股力量去了哪儿。"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW2_E_FIRST",
+          "text": "埃米尔，当年那些黑暗碎片的事......"
+        }
+      ]
+    },
+    {
+      "npcArchetype": "Hobo_Crazy",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_S_W2_Started",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_SW2_C_R1",
+              "text": "白天还行。夜里也不怎么犯了。\n\n就是老盯着那根棍子看......哦，棍子早不在咱这儿了。\n\n他说那点邪气“在城里转悠呢”。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_SW2_C_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_SW2_C_FIRST",
+          "text": "疯子，鼻涕虫这两天怎么样？"
+        }
+      ]
+    }
+  ]
+}

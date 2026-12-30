@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_MK_Goods",
+      "questTitle": "克拉肯之后 · 那批货成了",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Moiser",
+      "nodes": [
+        {
+          "id": "Node_Moiser",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Moiser",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "货送到两天后：莫伊泽叫你——「莫伊泽，那批货怎么样？」-> 那批货成了（611 克拉肯 2.0 + 开送货人的活）",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_MK_Goods",
+            "isDiaryNote": true,
+            "note": "那批货成了：凯蒂把最后一步迈过去了。你成了莫伊泽的送货人。"
+          }
+        }
+      ]
+    }
+  ]
+}

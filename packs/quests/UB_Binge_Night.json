@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Binge_Night",
+      "questTitle": "终极豪饮 · 开席",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Zachy",
+      "nodes": [
+        {
+          "id": "Node_Zachy",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Zachy",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "终极豪饮开席了。扎奇把酒倒满——喝了这杯。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Binge_Night",
+            "isDiaryNote": true,
+            "note": "第一杯下了肚。后面的事，你不记得了。"
+          }
+        }
+      ]
+    }
+  ]
+}

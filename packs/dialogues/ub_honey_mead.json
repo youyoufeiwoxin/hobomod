@@ -1,0 +1,435 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Pepic",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "QuestNode",
+              "key": "ZpetVeSluzbe.Final",
+              "value": 1
+            },
+            {
+              "type": "GlobalBool",
+              "key": "UB_HoneyMead_Started",
+              "value": 0
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_HM_P_R1",
+              "text": "哈！你还敢来问我？\n\n那几瓶全让卡迪纳的人收走了！连个瓶底都没给我剩！",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_HM_P_R2",
+                      "text": "嘿嘿......我床底下还压着一瓶！本来留着自己过冬的。\n\n想要？拿瓶伏特加来换！要正经的那种。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "GiveItem",
+                              "key": "651",
+                              "value": -1
+                            },
+                            {
+                              "type": "StartQuest",
+                              "key": "UB_HoneyMead",
+                              "value": 0
+                            },
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_HoneyMead_Started",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_HoneyMead.Node_Pepic_0",
+                              "value": 0
+                            },
+                            {
+                              "type": "GiveItem",
+                              "key": "1321",
+                              "value": 1
+                            },
+                            {
+                              "type": "GiveReputation",
+                              "key": "",
+                              "value": 5
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "type": "Item",
+                              "key": "651",
+                              "value": 1
+                            }
+                          ],
+                          "reactions": [
+                            {
+                              "id": "UB_HM_P_PAY_R",
+                              "text": "好嘞！说话算话。\n\n就这一瓶！喝完可别再来找我要。哈哈！",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_HM_P_PAY_E",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_HM_P_PAY",
+                          "text": "伏特加，给你。"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_HM_P_R2_B",
+                          "text": "我回头再来。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_HM_P_Q1",
+                  "text": "那酒太烈了，詹金斯差点喝出毛病。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_HM_P_R2_2",
+                      "text": "嘿嘿......我床底下还压着一瓶！本来留着自己过冬的。\n\n想要？拿瓶伏特加来换！要正经的那种。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "GiveItem",
+                              "key": "651",
+                              "value": -1
+                            },
+                            {
+                              "type": "StartQuest",
+                              "key": "UB_HoneyMead",
+                              "value": 0
+                            },
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_HoneyMead_Started",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_HoneyMead.Node_Pepic_0",
+                              "value": 0
+                            },
+                            {
+                              "type": "GiveItem",
+                              "key": "1321",
+                              "value": 1
+                            },
+                            {
+                              "type": "GiveReputation",
+                              "key": "",
+                              "value": 5
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "type": "Item",
+                              "key": "651",
+                              "value": 1
+                            }
+                          ],
+                          "reactions": [
+                            {
+                              "id": "UB_HM_P_PAY_R_2",
+                              "text": "好嘞！说话算话。\n\n就这一瓶！喝完可别再来找我要。哈哈！",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_HM_P_PAY_E_2",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_HM_P_PAY_2",
+                          "text": "伏特加，给你。"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_HM_P_R2_B_2",
+                          "text": "我回头再来。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_HM_P_Q2",
+                  "text": "可惜了，挺好喝的。"
+                },
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": false,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [
+                    {
+                      "id": "UB_HM_P_R2_3",
+                      "text": "嘿嘿......我床底下还压着一瓶！本来留着自己过冬的。\n\n想要？拿瓶伏特加来换！要正经的那种。",
+                      "showNativeExit": false,
+                      "gameRes": 0,
+                      "actions": [],
+                      "conditions": [],
+                      "options": [
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": false,
+                          "forceHide": true,
+                          "actions": [
+                            {
+                              "type": "GiveItem",
+                              "key": "651",
+                              "value": -1
+                            },
+                            {
+                              "type": "StartQuest",
+                              "key": "UB_HoneyMead",
+                              "value": 0
+                            },
+                            {
+                              "type": "SetGlobalBool",
+                              "key": "UB_HoneyMead_Started",
+                              "value": 1
+                            },
+                            {
+                              "type": "QuestDone",
+                              "key": "UB_HoneyMead.Node_Pepic_0",
+                              "value": 0
+                            },
+                            {
+                              "type": "GiveItem",
+                              "key": "1321",
+                              "value": 1
+                            },
+                            {
+                              "type": "GiveReputation",
+                              "key": "",
+                              "value": 5
+                            }
+                          ],
+                          "conditions": [
+                            {
+                              "type": "Item",
+                              "key": "651",
+                              "value": 1
+                            }
+                          ],
+                          "reactions": [
+                            {
+                              "id": "UB_HM_P_PAY_R_3",
+                              "text": "好嘞！说话算话。\n\n就这一瓶！喝完可别再来找我要。哈哈！",
+                              "showNativeExit": false,
+                              "gameRes": 0,
+                              "actions": [],
+                              "conditions": [],
+                              "options": [
+                                {
+                                  "color": "#FF9EC4",
+                                  "gameType": 0,
+                                  "difficulty": 0,
+                                  "forceType": 0,
+                                  "shopType": 0,
+                                  "isExit": true,
+                                  "forceHide": false,
+                                  "actions": [],
+                                  "conditions": [],
+                                  "reactions": [],
+                                  "id": "UB_HM_P_PAY_E_3",
+                                  "text": "（走了）"
+                                }
+                              ]
+                            }
+                          ],
+                          "id": "UB_HM_P_PAY_3",
+                          "text": "伏特加，给你。"
+                        },
+                        {
+                          "color": "#FF9EC4",
+                          "gameType": 0,
+                          "difficulty": 0,
+                          "forceType": 0,
+                          "shopType": 0,
+                          "isExit": true,
+                          "forceHide": false,
+                          "actions": [],
+                          "conditions": [],
+                          "reactions": [],
+                          "id": "UB_HM_P_R2_B_3",
+                          "text": "我回头再来。"
+                        }
+                      ]
+                    }
+                  ],
+                  "id": "UB_HM_P_Q3",
+                  "text": "我拿东西换。"
+                }
+              ]
+            }
+          ],
+          "id": "UB_HM_P_FIRST",
+          "text": "佩佩，还有蜂蜜酒吗？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_HoneyMead_Started",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_HM_P_AFTER_R",
+              "text": "没了！真没了！\n\n以后别跟卡迪纳的人提我这儿还有酒啊。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": false,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_HM_P_AFTER_E",
+                  "text": "（走了）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_HM_P_AFTER",
+          "text": "佩佩，蜂蜜酒的事......"
+        }
+      ]
+    }
+  ]
+}

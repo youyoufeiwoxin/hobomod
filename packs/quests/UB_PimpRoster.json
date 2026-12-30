@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_PimpRoster",
+      "questTitle": "皮条客 · 三家人",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Boss",
+      "nodes": [
+        {
+          "id": "Node_Boss",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Leos",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "坑道里还有两家要姑娘：兰戈斯只出 100（找廉价妓女，她要素避孕套）；迈斯纳出 400（找高级那位，她要冰毒）。两家都安排过了，回去找莱奥什。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_PimpRoster",
+            "isDiaryNote": true,
+            "note": "三家都安排过了：以后这片的姑娘，你说了算（UB_PG_Boss=1）。"
+          }
+        }
+      ]
+    }
+  ]
+}

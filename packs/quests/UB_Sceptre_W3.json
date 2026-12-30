@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Sceptre_W3",
+      "questTitle": "新朋友",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Mark",
+      "nodes": [
+        {
+          "id": "Node_Mark",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Specific_BratrMarek",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "埃米尔说，马蒂倒台后城里多了些“新朋友”，他们也在找那些“垃圾”。去找那个收人的修士——马克修士。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Sceptre_W3",
+            "isDiaryNote": true,
+            "note": "马克修士收下了那一块黑暗碎片：“他们叫它垃圾，我们叫它种子。”他给了你一串「新家庭的念珠」——“家人之间，不讲名字。”"
+          }
+        }
+      ]
+    }
+  ]
+}

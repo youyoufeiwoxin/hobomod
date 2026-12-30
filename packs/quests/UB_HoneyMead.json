@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_HoneyMead",
+      "questTitle": "最后一瓶蜂蜜酒",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Pepic",
+      "nodes": [
+        {
+          "id": "Node_Pepic",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Pepic",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "詹金斯的蜂蜜酒全让卡迪纳的人收走了。佩佩说不定还藏着——去问问她。记得带上一瓶伏特加。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_HoneyMead",
+            "isDiaryNote": true,
+            "note": "佩佩收了你的伏特加，把床底下藏的最后一瓶蜂蜜酒给了你。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Sceptre_A3",
+      "questTitle": "酒神权杖 · 别喂它",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Vanga",
+      "nodes": [
+        {
+          "id": "Node_Vanga",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Vanga",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "万加：喂一口，它肚子里那东西就大一圈。用净身咒从它肚子里逼出来。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Sceptre_A3",
+            "isDiaryNote": true,
+            "note": "权杖吐出一块黑暗碎片 1314。万加让你拿给收「种子」的修士看。"
+          }
+        }
+      ]
+    }
+  ]
+}

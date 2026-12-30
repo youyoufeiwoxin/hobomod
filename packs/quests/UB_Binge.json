@@ -1,0 +1,51 @@
+{
+  "quests": [
+    {
+      "questID": "UB_Binge",
+      "questTitle": "终极豪饮 · 张罗",
+      "isAutoStart": false,
+      "isPermanent": false,
+      "firstNodeID": "Node_Zachy",
+      "nodes": [
+        {
+          "id": "Node_Zachy",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Zachy",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "扎奇：下一场终极豪饮还缺东西。去找卡迪纳，问他还差什么。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Kardinal"
+          ]
+        },
+        {
+          "id": "Node_Kardinal",
+          "typeAction": "ActionConv",
+          "actionConv": {
+            "npcArchetype": "Hobo_Kardinal",
+            "isDiaryNote": true,
+            "wantLocation": false,
+            "note": "卡迪纳：要开席，得先把三个人请到——佩佩（带一瓶伏特加去）、谢尔盖、詹金斯。请齐了回去找扎奇。",
+            "locations": []
+          },
+          "nextNodeIDs": [
+            "Node_Done"
+          ]
+        },
+        {
+          "id": "Node_Done",
+          "typeAction": "ActionNow",
+          "actionNow": {
+            "typeOfAction": "QuestDone",
+            "key": "UB_Binge",
+            "isDiaryNote": true,
+            "note": "人都请到了。回去找扎奇，他说天黑就开席。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "dialogues": [
+    {
+      "npcArchetype": "Hobo_Princ",
+      "entryOptions": [
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Home",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PRINC_MOVED_R",
+              "text": "搬走了......去旧糖厂那边了。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PRINC_MOVED_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PRINC_MOVED",
+          "text": "普林茨，他们人呢？"
+        },
+        {
+          "color": "#FF9EC4",
+          "gameType": 0,
+          "difficulty": 0,
+          "forceType": 0,
+          "shopType": 0,
+          "isExit": false,
+          "forceHide": true,
+          "actions": [],
+          "conditions": [
+            {
+              "type": "GlobalBool",
+              "key": "UB_Trio_Home",
+              "value": 1
+            }
+          ],
+          "reactions": [
+            {
+              "id": "UB_PRINC_SMALLTALK_R",
+              "text": "还......还行。给，这半块面包你拿着。",
+              "showNativeExit": false,
+              "gameRes": 0,
+              "actions": [],
+              "conditions": [],
+              "options": [
+                {
+                  "color": "#FF9EC4",
+                  "gameType": 0,
+                  "difficulty": 0,
+                  "forceType": 0,
+                  "shopType": 0,
+                  "isExit": true,
+                  "forceHide": true,
+                  "actions": [],
+                  "conditions": [],
+                  "reactions": [],
+                  "id": "UB_PRINC_SMALLTALK_E",
+                  "text": "（好）"
+                }
+              ]
+            }
+          ],
+          "id": "UB_PRINC_SMALLTALK",
+          "text": "最近还撑得住吗？"
+        }
+      ]
+    }
+  ]
+}

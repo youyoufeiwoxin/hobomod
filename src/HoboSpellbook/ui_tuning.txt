@@ -1,0 +1,12 @@
+# HoboSpellbook hot tuning (plugin re-reads every 0.4s)
+arc.size=200
+arc.rotz=22
+arc.ox=0
+arc.oy=0
+arc.show=1
+arc.span=108
+wheel.radius=205
+wheel.slot=104
+wheel.icon=76
+wheel.center=150
+wheel.dim=0.42

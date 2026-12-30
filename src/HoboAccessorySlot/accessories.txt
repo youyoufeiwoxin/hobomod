@@ -1,0 +1,15 @@
+# 饰品/载具 定义表（改完无需重启）
+# 格式:  物品id;槽位(accessory / vehicle);参数:数值;...;speed:百分比
+1301;accessory;Charism:6
+1302;vehicle;Capacity:6;speed:15
+1304;accessory;Charism:10;Defense:8
+1305;accessory;Charism:5;WarmResistance:6
+1306;accessory;Defense:6;ToxicityResistance:9
+1309;accessory;Defense:4;ToxicityResistance:4
+1310;accessory;Attack:4;Charism:3
+1311;accessory;Charism:9
+1315;accessory;Defense:5;ToxicityResistance:4
+1316;accessory;Attack:6;Charism:3
+1317;accessory;Charism:7;Defense:4
+1318;accessory;Defense:9;ToxicityResistance:7
+1319;accessory;Charism:10;Defense:6
