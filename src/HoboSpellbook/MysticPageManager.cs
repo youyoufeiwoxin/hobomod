@@ -82,3 +82,25 @@ static class PatchSlotClickLog
         try { SpellbookPlugin.L.LogInfo("[Spell] tab click cat=" + (int)__instance.primaryCategory); } catch { }
     }
 }
+
+// 二级页签/副标题文案（v2.83 小 RE）：原版查 StringsManager.Get_GUISheetSecMenu(SubCategory) 拿子类目名，
+// 由 GUISheet.OnSetSecondaryCategory 写进标题牌下的 tmp_SubcategoryDescrTxt（"· 名字 ·"）。
+// 我们的页借的是占位子类目 Shop_DeathItems（只有它的槽位一定在 NormalSecondaryMenu 字典里）——
+// 现在神秘页把 NormalSecondaryMenu 整块藏了，单子类目时原版也不显示副标题，所以这名平时看不到；
+// 仍然兜个后置补丁：当当前页是我们的神秘页时，把它换成我们自己的文案，任何路径都不会露馅。
+[HarmonyPatch(typeof(Core.Strings.StringsManager), "Get_GUISheetSecMenu")]
+public static class PatchSecMenuName
+{
+    public const string MysticSubLabel = "法术";
+    public static void Postfix(GUISheetBasePrimaryManager.SubCategory subCategory, ref string __result)
+    {
+        if (subCategory != GUISheetBasePrimaryManager.SubCategory.Shop_DeathItems) return;
+        try
+        {
+            var gm = GUIManager.Instance; var sheet = gm != null ? gm.gUISheet : null;
+            var am = sheet != null ? sheet.actualManager : null;
+            if (am != null && (int)am.GetPrimaryCategory() == MysticPageManager.MysticCategory) __result = MysticSubLabel;
+        }
+        catch { }
+    }
+}
