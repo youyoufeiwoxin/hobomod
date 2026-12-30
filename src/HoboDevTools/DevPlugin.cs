@@ -290,6 +290,7 @@ public class DevBehaviour : MonoBehaviour
                 case "tp": if (p.Length >= 4) { Teleport(new Vector3(float.Parse(p[1]), float.Parse(p[2]), float.Parse(p[3]))); return "tp ok"; } break;
                 case "area": return AreaProbe();
                 case "npcprobe": return NpcProbe.Open();
+                case "inside": return NpcInside.Cmd(p);
                 case "areafront": return AreaFront();
                 case "cubefront": return CubeFront();
                 case "probestate": return ProbeState();
