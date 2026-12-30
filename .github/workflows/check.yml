@@ -1,0 +1,19 @@
+name: check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  content-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: modkit check（packs 全量校验）
+        run: python tools/modkit.py check
+      - name: hobojson validate（对话/任务字段）
+        run: python tools/hobojson.py validate packs
