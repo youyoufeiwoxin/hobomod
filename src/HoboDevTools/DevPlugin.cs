@@ -342,7 +342,9 @@ public class DevBehaviour : MonoBehaviour
                 case "save": { try { var gm = Game.GameManager.Instance; var ss = gm != null ? gm.saveSystem : null; if (ss == null) return "saveERR no saveSystem"; var wid = ss.backupTarget; ss.SaveAll(wid); return "save requested wid=" + wid.ToString(); } catch (Exception e) { return "saveERR " + e.GetType().Name + " " + e.Message; } }
                 case "heal": LockStats(); return "healed";
                 case "take": if (p.Length >= 2) { uint id = uint.Parse(p[1]); int n = p.Length > 2 ? int.Parse(p[2]) : 1; for (int i = 0; i < n; i++) { bool del; Character.Instance.RemoveItem(id, 1, true, out del); } return "take " + id + " x" + n; } break;
-                case "sheet": GUIManager.Instance.CreateGUISheet(GUISheetBasePrimaryManager.Category.Inv, 0); return "sheet Inv opened";
+                case "sheet":
+                    if (p.Length > 1 && (p[1] == "off" || p[1] == "close")) { GUIManager.Instance.CloseGUISheet(); return "sheet closed"; }
+                    GUIManager.Instance.CreateGUISheet(GUISheetBasePrimaryManager.Category.Inv, 0); return "sheet Inv opened";
                 case "rep": if (p.Length >= 3) { var arch = (NPCAttributes.Archetype)Enum.Parse(typeof(NPCAttributes.Archetype), p[1], true); Character.reputations[arch] = int.Parse(p[2]); return "rep " + p[1] + "=" + p[2]; } break;
                 case "continue":
                     {
