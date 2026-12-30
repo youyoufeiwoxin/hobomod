@@ -20,8 +20,8 @@ public static class TeacherNpc
     public const string NpcName = "卡雷尔";
     public const uint HerbId = 383;
     public const string OptWho = "TCH_WHO", OptMutter = "TCH_MUTTER", OptMagic = "TCH_MAGIC", OptAskHerb = "TCH_ASKHERB", OptGiveHerb = "TCH_HERB", OptTeach = "UB_TCH_TEACH", OptDone = "TCH_DONE", OptBye = "TCH_BYE";
-    public const string OptAskCalm = "TCH_ASKCALM", OptGiveCalm = "TCH_CALM", OptWhy = "TCH_WHY";
-    public const uint CalmHerbId = 1303;   // 安神草药（第二道门槛）
+    public const string OptAskBrew = "TCH_ASKBREW", OptGiveBrew = "TCH_BREW", OptWhy = "TCH_WHY";
+    public const uint BrewPotionId = 1343;   // 铁胃药（第二道门槛：学徒试炼——自己熬一瓶来）
     static ManualLogSource L => AlchemyPlugin.L;
 
     static string StageFile() { return "teacher_stage_" + HoboCore.SaveScope.WorldKey() + ".json"; }
@@ -105,8 +105,8 @@ public static class TeacherNpc
             int stage = Stage(); if (stage < 0) stage = 0; if (stage > 6) stage = 6;
             bool hasHerb = false;
             try { hasHerb = Character.Instance.GetCountOfItemFromInventory(HerbId) > 0; } catch { }
-            bool hasCalm = false;
-            try { hasCalm = Character.Instance.GetCountOfItemFromInventory(CalmHerbId) > 0; } catch { }
+            bool hasBrew = false;
+            try { hasBrew = Character.Instance.GetCountOfItemFromInventory(BrewPotionId) > 0; } catch { }
 
             var map = new FMC_Map();
             map.isHobo = false; map.archetype = (NPCAttributes.Archetype)ArchId; map.title = NpcName;
@@ -151,26 +151,26 @@ public static class TeacherNpc
                     }
                     break;
                 case 5:
-                    if (hasCalm)
+                    if (hasBrew)
                     {
-                        rootText = "……安神草药呢？";
-                        optId = OptGiveCalm; optText = "安神草药，带来了。";
-                        reactId = "TCH_R_CALM"; reactText = "……嗯。成色不错。……行了，接着学吧。";
+                        rootText = "……熬出来了？";
+                        optId = OptGiveBrew; optText = "铁胃药，熬好了。";
+                        reactId = "TCH_R_BREW"; reactText = "……嗯。手没抖。……行了，接着学吧。";
                     }
                     else
                     {
-                        rootText = "……还没弄来？";
-                        optId = OptAskCalm; optText = "安神草药去哪儿找？";
-                        reactId = "TCH_R_ASKCALM"; reactText = "草药铺子，垃圾堆，随你翻。……别声张。";
+                        rootText = "……药呢？";
+                        optId = OptAskBrew; optText = "怎么熬？";
+                        reactId = "TCH_R_ASKBREW"; reactText = "两株草药，一味调料。……三样丢进锅，火候自己看。……别熬糊了。";
                     }
                     break;
                 default:
                     rootText = "……坐下吧。";
                     if (stage == 4 && known == 3)
                     {
-                        // 教完两方（1342/1343）后，第三次“教我炼药”改成要安神草药（门槛），给完才继续教
+                        // 教完两方（1342/1343）后，第三次“教我炼药”改成学徒试炼：自己熬一瓶铁胃药来，拿来才继续教
                         optId = OptTeach; optText = "教我炼药。";
-                        reactId = "TCH_R_GATE"; reactText = "……停。……先别急着学下一个。……我这儿的安神草药快见底了。去弄一株【安神草药】来。……让我看看你是不是真打算走这条路。";
+                        reactId = "TCH_R_GATE"; reactText = "……停。……方子记在脑子里，手不动，等于没学。……把我教你的那一方熬出来——一瓶【铁胃药】，熬好了拿来。……别拿半吊子糊弄我。";
                     }
                     else if (hasNext)
                     {
@@ -240,26 +240,26 @@ public static class TeacherNpc
             }
             if (id == OptTeach)
             {
-                if (st == 5) { L.LogInfo("[Teacher] teach blocked (stage=5, waiting for 安神草药)"); return; }
+                if (st == 5) { L.LogInfo("[Teacher] teach blocked (stage=5, waiting for 铁胃药)"); return; }
                 if (st < 4) { L.LogInfo("[Teacher] teach blocked (stage=" + st + ")"); return; }
                 var beh = AlchemyBehaviour.Inst; var db = beh != null ? beh.Db : null;
                 if (beh == null || db == null || db.recipes == null) return;
                 int knownNow = 0;
                 for (int k = 0; k < db.recipes.Count; k++) if (beh.KnowsRecipe(db.recipes[k].result)) knownNow++;
-                if (st == 4 && knownNow == 3) { SetStage(5); L.LogInfo("[Teacher] stage 4 -> 5 (ask 1303 安神草药)"); return; }
+                if (st == 4 && knownNow == 3) { SetStage(5); L.LogInfo("[Teacher] stage 4 -> 5 (brew trial: 铁胃药 1343)"); return; }
                 for (int i = 0; i < db.recipes.Count; i++)
                 {
                     var rc = db.recipes[i];
                     if (!beh.KnowsRecipe(rc.result)) { beh.LearnRecipe(rc.result); L.LogInfo("[Teacher] taught recipe result=" + rc.result + " (" + rc.note + ")"); break; }
                 }
             }
-            if (id == OptGiveCalm)
+            if (id == OptGiveBrew)
             {
-                int cnt2 = 0; try { cnt2 = Character.Instance.GetCountOfItemFromInventory(CalmHerbId); } catch { }
-                if (cnt2 <= 0) { L.LogInfo("[Teacher] give calm: none"); return; }
-                try { bool del; Character.Instance.RemoveItem(CalmHerbId, 1, true, out del); } catch (Exception ee) { L.LogWarning("[Teacher] take calm: " + ee.Message); }
+                int cnt2 = 0; try { cnt2 = Character.Instance.GetCountOfItemFromInventory(BrewPotionId); } catch { }
+                if (cnt2 <= 0) { L.LogInfo("[Teacher] give brew: none"); return; }
+                try { bool del; Character.Instance.RemoveItem(BrewPotionId, 1, true, out del); } catch (Exception ee) { L.LogWarning("[Teacher] take brew: " + ee.Message); }
                 SetStage(6);
-                L.LogInfo("[Teacher] stage 5 -> 6 (calm " + cnt2 + "->" + (cnt2 - 1) + ")");
+                L.LogInfo("[Teacher] stage 5 -> 6 (铁胃药 " + cnt2 + "->" + (cnt2 - 1) + ")");
                 return;
             }
         }
