@@ -1,114 +1,114 @@
 {
- "_note": "法术表（HoboSpellbook 读，按 mtime 热重载）。Effect.type: tempstat(stat/amount/seconds) | addstat(stat/amount) | zero(stats[]) | teleportanchor。Hint 按 · 拆段显示在详情右侧（士气/抗寒/生命/饱食/防御/攻击/持续 自动配图标）。LearnFlag = Character.GetGlobalBool(flag)!=0 才学会，null=默认会。",
- "spells": [
-  {
-   "Id": "calm",
-   "Name": "安神咒",
-   "IconFile": "spell_calm.png",
-   "Cost": 30,
-   "Cooldown": 8,
-   "Hint": "士气 +20 · 持续 2 分钟",
-   "Effect": {
-    "type": "tempstat",
-    "stat": "Morale",
-    "amount": 20,
-    "seconds": 120
-   }
-  },
-  {
-   "Id": "warm",
-   "Name": "避寒咒",
-   "IconFile": "spell_warm.png",
-   "Cost": 25,
-   "Cooldown": 8,
-   "Hint": "抗寒 +5 · 持续 3 分钟",
-   "Effect": {
-    "type": "tempstat",
-    "stat": "WarmResistance",
-    "amount": 5,
-    "seconds": 180
-   }
-  },
-  {
-   "Id": "way",
-   "Name": "开路咒",
-   "IconFile": "spell_way.png",
-   "Cost": 40,
-   "Cooldown": 15,
-   "Hint": "回到记下的归处（再放一次互换）",
-   "Effect": {
-    "type": "teleportanchor"
-   }
-  },
-  {
-   "Id": "pure",
-   "Name": "净身咒",
-   "IconFile": "spell_pure.png",
-   "Cost": 35,
-   "Cooldown": 10,
-   "Hint": "解醉 · 清毒",
-   "LearnFlag": "UB_Spell_Pure",
-   "Effect": {
-    "type": "zero",
-    "stats": [
-     "Alcohol",
-     "Toxicity"
-    ]
-   }
-  },
-  {
-   "Id": "restore",
-   "Name": "回春咒",
-   "IconFile": "spell_restore.png",
-   "Cost": 45,
-   "Cooldown": 30,
-   "Hint": "生命 +30",
-   "Effect": {
-    "type": "addstat",
-    "stat": "Health",
-    "amount": 30
-   }
-  },
-  {
-   "Id": "feast",
-   "Name": "充饥咒",
-   "IconFile": "spell_feast.png",
-   "Cost": 30,
-   "Cooldown": 20,
-   "Hint": "饱食 +35",
-   "Effect": {
-    "type": "addstat",
-    "stat": "Food",
-    "amount": 35
-   }
-  },
-  {
-   "Id": "ward",
-   "Name": "铁壁咒",
-   "IconFile": "spell_ward.png",
-   "Cost": 35,
-   "Cooldown": 20,
-   "Hint": "防御 +6 · 持续 3 分钟",
-   "Effect": {
-    "type": "tempstat",
-    "stat": "Defense",
-    "amount": 6,
-    "seconds": 180
-   }
-  },
-  {
-   "Id": "might",
-   "Name": "神力咒",
-   "IconFile": "spell_might.png",
-   "Cost": 35,
-   "Cooldown": 20,
-   "Hint": "攻击 +6 · 持续 3 分钟",
-   "Effect": {
-    "type": "tempstat",
-    "stat": "Attack",
-    "amount": 6,
-    "seconds": 180
-   }
-  }
- ]
+  "_note": "法术表（HoboSpellbook 读，按 mtime 热重载）。Effect.type: tempstat(stat/amount/seconds) | addstat(stat/amount) | zero(stats[]) | teleportanchor。Hint 按 · 拆段显示在详情右侧（士气/抗寒/生命/饱食/防御/攻击/持续 自动配图标）。LearnFlag = Character.GetGlobalBool(flag)!=0 才学会，null=默认会。",
+  "spells": [
+    {
+      "Id": "calm",
+      "Name": "安神咒",
+      "IconFile": "spell_calm.png",
+      "Cost": 30,
+      "Cooldown": 8,
+      "Hint": "士气 +20 · 持续 2 分钟",
+      "Effect": {
+        "type": "tempstat",
+        "stat": "Morale",
+        "amount": 20,
+        "seconds": 120
+      }
+    },
+    {
+      "Id": "warm",
+      "Name": "避寒咒",
+      "IconFile": "spell_warm.png",
+      "Cost": 25,
+      "Cooldown": 8,
+      "Hint": "抗寒 +5 · 持续 3 分钟",
+      "Effect": {
+        "type": "tempstat",
+        "stat": "WarmResistance",
+        "amount": 5,
+        "seconds": 180
+      }
+    },
+    {
+      "Id": "way",
+      "Name": "开路咒",
+      "IconFile": "spell_way.png",
+      "Cost": 40,
+      "Cooldown": 15,
+      "Hint": "脚下留印记 · 再放一次回到印记处",
+      "Effect": {
+        "type": "teleportanchor"
+      }
+    },
+    {
+      "Id": "pure",
+      "Name": "净身咒",
+      "IconFile": "spell_pure.png",
+      "Cost": 35,
+      "Cooldown": 10,
+      "Hint": "解酒 · 解毒",
+      "LearnFlag": "UB_Spell_Pure",
+      "Effect": {
+        "type": "zero",
+        "stats": [
+          "Alcohol",
+          "Toxicity"
+        ]
+      }
+    },
+    {
+      "Id": "restore",
+      "Name": "回春咒",
+      "IconFile": "spell_restore.png",
+      "Cost": 45,
+      "Cooldown": 30,
+      "Hint": "生命 +30",
+      "Effect": {
+        "type": "addstat",
+        "stat": "Health",
+        "amount": 30
+      }
+    },
+    {
+      "Id": "feast",
+      "Name": "充饥咒",
+      "IconFile": "spell_feast.png",
+      "Cost": 30,
+      "Cooldown": 20,
+      "Hint": "饱食 +35",
+      "Effect": {
+        "type": "addstat",
+        "stat": "Food",
+        "amount": 35
+      }
+    },
+    {
+      "Id": "ward",
+      "Name": "铁壁咒",
+      "IconFile": "spell_ward.png",
+      "Cost": 35,
+      "Cooldown": 20,
+      "Hint": "防御 +6 · 持续 3 分钟",
+      "Effect": {
+        "type": "tempstat",
+        "stat": "Defense",
+        "amount": 6,
+        "seconds": 180
+      }
+    },
+    {
+      "Id": "might",
+      "Name": "神力咒",
+      "IconFile": "spell_might.png",
+      "Cost": 35,
+      "Cooldown": 20,
+      "Hint": "攻击 +6 · 持续 3 分钟",
+      "Effect": {
+        "type": "tempstat",
+        "stat": "Attack",
+        "amount": 6,
+        "seconds": 180
+      }
+    }
+  ]
 }

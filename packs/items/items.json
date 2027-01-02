@@ -3,7 +3,7 @@
     {
       "id": 1300,
       "customTitle": "全城酒锅（轻量版）",
-      "customDescription": "几样酒兑一块儿炖出来的小锅，尝个味儿够了；真要办大事，还差得远。\n\n【消耗品】饱食 +100\n【消耗品】士气 +50\n【消耗品】温暖 +60\n【消耗品】醉意 +15",
+      "customDescription": "几种酒兑在一起炖出来的小锅菜。\n\n【消耗品】饱食 +100\n【消耗品】士气 +50\n【消耗品】温暖 +60\n【消耗品】醉意 +15",
       "price": 400,
       "weight": 0.3,
       "typeAddiction": 0,
@@ -69,7 +69,7 @@
     {
       "id": 1303,
       "customTitle": "安神草药",
-      "customDescription": "嚼起来又苦又涩的草药。心里那股痒劲儿会一点点退下去。\n\n【消耗品】士气 +50\n【消耗品】毒性 -40\n【消耗品】醉意 -40\n【消耗品】疾病 -10\n【消耗品】信念（短时）+2",
+      "customDescription": "晒干的草药。嚼起来发苦，吃下去心里能静一些。\n\n【消耗品】士气 +50\n【消耗品】毒性 -40\n【消耗品】醉意 -40\n【消耗品】疾病 -10\n【消耗品】信念（短时）+2",
       "iconPath": "assets/icons/ub_calming_herb.png",
       "referenceItemId": 398,
       "price": 200,
@@ -136,7 +136,7 @@
     {
       "id": 1307,
       "customTitle": "醒神药",
-      "customDescription": "一口下去，脑子里的雾散了，酒也醒了。\n\n【消耗品】士气 +20\n【消耗品】清醒 +35\n【消耗品】醉意 -50",
+      "customDescription": "解酒的药水。\n\n【消耗品】士气 +20\n【消耗品】清醒 +35\n【消耗品】醉意 -50",
       "iconPath": "assets/icons/ub_wakeup_tea.png",
       "referenceItemId": 398,
       "price": 120,
@@ -203,7 +203,7 @@
     {
       "id": 1308,
       "customTitle": "暖身药汤",
-      "customDescription": "热气顺着喉咙一路往下，冻僵的手脚慢慢有了知觉。\n\n【消耗品】温暖 +90\n【消耗品】饱食 +30\n【消耗品】暖身（短时）+3",
+      "customDescription": "热药汤。喝下去身上发暖。\n\n【消耗品】温暖 +90\n【消耗品】饱食 +30\n【消耗品】暖身（短时）+3",
       "iconPath": "assets/icons/ub_warming_soup.png",
       "referenceItemId": 303,
       "price": 150,
@@ -270,7 +270,7 @@
     {
       "id": 1313,
       "customTitle": "凝神药",
-      "customDescription": "草药泡出来的药汤。喝下去脑子里清清凉凉的。\n\n【消耗品】士气 +15\n【消耗品】清醒 +25\n【魔力】+50",
+      "customDescription": "草药泡出来的汤。喝了提神。\n\n【消耗品】士气 +15\n【消耗品】清醒 +25\n【魔力】+50",
       "iconPath": "assets/icons/ub_focus_potion.png",
       "referenceItemId": 398,
       "price": 90,
@@ -337,7 +337,7 @@
     {
       "id": 1320,
       "customTitle": "终极全城酒锅",
-      "customDescription": "大厨的拿手菜。全城能弄到的酒，一样滴了一小杯进去。……这辈子大概就这一锅。\n\n【消耗品】饱食 +100\n【消耗品】士气 +100\n【消耗品】温暖 +100\n【消耗品】醉意 +30\n【消耗品】生命 +40\n【消耗品】疾病 -20\n【消耗品】暖身（短时）+3",
+      "customDescription": "大厨用全城凑来的酒炖的一锅。\n\n【消耗品】饱食 +100\n【消耗品】士气 +100\n【消耗品】温暖 +100\n【消耗品】醉意 +30\n【消耗品】生命 +40\n【消耗品】疾病 -20\n【消耗品】暖身（短时）+3",
       "price": 1200,
       "weight": 0.3,
       "typeAddiction": 0,
@@ -469,7 +469,7 @@
     {
       "id": 1323,
       "customTitle": "蛋炒饭",
-      "customDescription": "小馆里炒出来的蛋炒饭。油放得足，米粒金黄金黄的，还冒着热气。\n\n【消耗品】饱食 +60\n【消耗品】毅力 +5\n【消耗品】信念（短时）+1\n【消耗品】便意 +15",
+      "customDescription": "小馆里的蛋炒饭。\n\n【消耗品】饱食 +60\n【消耗品】毅力 +5\n【消耗品】信念（短时）+1\n【消耗品】便意 +15",
       "price": 70,
       "weight": 0.3,
       "typeAddiction": 0,
@@ -535,7 +535,7 @@
     {
       "id": 1324,
       "customTitle": "牛肉拉面",
-      "customDescription": "一碗热腾腾的牛肉拉面。汤上飘着葱花，牛肉切得薄薄的。\n\n【消耗品】饱食 +60\n【消耗品】温暖 +40\n【消耗品】暖身（短时）+2\n【消耗品】醉意 -20\n【消耗品】便意 +20",
+      "customDescription": "一碗牛肉拉面。\n\n【消耗品】饱食 +60\n【消耗品】温暖 +40\n【消耗品】暖身（短时）+2\n【消耗品】醉意 -20\n【消耗品】便意 +20",
       "price": 110,
       "weight": 0.4,
       "typeAddiction": 0,
@@ -601,7 +601,7 @@
     {
       "id": 1325,
       "customTitle": "饺子",
-      "customDescription": "一盘刚出锅的饺子。皮薄馅大，蘸点醋更好吃。\n\n【消耗品】饱食 +50\n【消耗品】士气 +20\n【消耗品】信念（短时）+1\n【消耗品】便意 +15",
+      "customDescription": "一盘饺子。\n\n【消耗品】饱食 +50\n【消耗品】士气 +20\n【消耗品】信念（短时）+1\n【消耗品】便意 +15",
       "price": 80,
       "weight": 0.3,
       "typeAddiction": 0,
@@ -667,7 +667,7 @@
     {
       "id": 1326,
       "customTitle": "春卷",
-      "customDescription": "炸得金黄的春卷，咬开里头是菜丝。\n\n【消耗品】饱食 +25\n【消耗品】士气 +10\n【消耗品】毅力 +3\n【消耗品】便意 +10",
+      "customDescription": "炸春卷。\n\n【消耗品】饱食 +25\n【消耗品】士气 +10\n【消耗品】毅力 +3\n【消耗品】便意 +10",
       "price": 45,
       "weight": 0.2,
       "typeAddiction": 0,
@@ -733,7 +733,7 @@
     {
       "id": 1327,
       "customTitle": "止痛片",
-      "customDescription": "药店柜台上最便宜的那种止痛片。头疼、牙疼、浑身疼，来两片总能顶一阵。\n\n【消耗品】生命 +15\n【消耗品】士气 +10\n【消耗品】毒性 +5",
+      "customDescription": "药店卖的止痛片。\n\n【消耗品】生命 +15\n【消耗品】士气 +10\n【消耗品】毒性 +5",
       "price": 35,
       "weight": 0.05,
       "typeAddiction": 0,
@@ -799,7 +799,7 @@
     {
       "id": 1328,
       "customTitle": "止咳糖浆",
-      "customDescription": "黏糊糊的止咳糖浆，甜得发腻。喉咙痒得受不了的时候来一勺。\n\n【消耗品】疾病 -30\n【消耗品】温暖 +30\n【消耗品】士气 +10\n【消耗品】毒性 +15",
+      "customDescription": "止咳糖浆。\n\n【消耗品】疾病 -30\n【消耗品】温暖 +30\n【消耗品】士气 +10\n【消耗品】毒性 +15",
       "price": 45,
       "weight": 0.3,
       "typeAddiction": 0,
@@ -865,7 +865,7 @@
     {
       "id": 1329,
       "customTitle": "维生素片",
-      "customDescription": "一小瓶维生素片。瓶子上写着一天一片，谁还真数着吃。\n\n【消耗品】生命 +5\n【消耗品】士气 +15\n【消耗品】疾病 -5\n【消耗品】毅力 +2",
+      "customDescription": "一瓶维生素片。\n\n【消耗品】生命 +5\n【消耗品】士气 +15\n【消耗品】疾病 -5\n【消耗品】毅力 +2",
       "price": 25,
       "weight": 0.05,
       "typeAddiction": 0,
@@ -931,7 +931,7 @@
     {
       "id": 1330,
       "customTitle": "浓缩咖啡",
-      "customDescription": "一小杯浓缩咖啡，苦得能把瞌睡虫直接吓跑。喝完心跳都快了半拍。\n\n【消耗品】清醒 +20\n【消耗品】醉意 -10\n【消耗品】抗臭 +20\n【消耗品】狂暴（短时）+1\n【消耗品】毒性 +8",
+      "customDescription": "一小杯浓缩咖啡。\n\n【消耗品】清醒 +20\n【消耗品】醉意 -10\n【消耗品】抗臭 +20\n【消耗品】狂暴（短时）+1\n【消耗品】毒性 +8",
       "price": 70,
       "weight": 0.2,
       "typeAddiction": 0,
@@ -997,7 +997,7 @@
     {
       "id": 1331,
       "customTitle": "热可可",
-      "customDescription": "一大杯热可可，上面还漂着化了一半的棉花糖。\n\n【消耗品】温暖 +40\n【消耗品】士气 +25\n【消耗品】饱食 +15\n【消耗品】便意 +5",
+      "customDescription": "一大杯热可可。\n\n【消耗品】温暖 +40\n【消耗品】士气 +25\n【消耗品】饱食 +15\n【消耗品】便意 +5",
       "price": 55,
       "weight": 0.3,
       "typeAddiction": 0,
@@ -1063,7 +1063,7 @@
     {
       "id": 1332,
       "customTitle": "拿铁",
-      "customDescription": "咖啡店新出的拿铁。奶泡打得不怎么样，好歹是热的。\n\n【消耗品】清醒 +15\n【消耗品】温暖 +15\n【消耗品】士气 +5\n【消耗品】饱食 +10\n【消耗品】毒性 +5",
+      "customDescription": "一杯拿铁。\n\n【消耗品】清醒 +15\n【消耗品】温暖 +15\n【消耗品】士气 +5\n【消耗品】饱食 +10\n【消耗品】毒性 +5",
       "price": 50,
       "weight": 0.3,
       "typeAddiction": 0,
@@ -1129,7 +1129,7 @@
     {
       "id": 1339,
       "customTitle": "大蒜",
-      "customDescription": "一头紫皮大蒜。剥起来费劲，味儿冲，但听说能防病。吃完最好别凑人太近。\n\n【消耗品】生命 +5\n【消耗品】疾病 -10\n【消耗品】毒性 -5\n【消耗品】便意 +5\n【消耗品】士气 -5",
+      "customDescription": "一头大蒜。\n\n【消耗品】生命 +5\n【消耗品】疾病 -10\n【消耗品】毒性 -5\n【消耗品】便意 +5\n【消耗品】士气 -5",
       "price": 15,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -1195,7 +1195,7 @@
     {
       "id": 1340,
       "customTitle": "蘑菇",
-      "customDescription": "一小堆刚从林子里采来的蘑菇，还带着土。得做熟了才能吃。\n\n【消耗品】饱食 +15\n【消耗品】温暖 +8\n【消耗品】便意 +10",
+      "customDescription": "刚采的蘑菇。\n\n【消耗品】饱食 +15\n【消耗品】温暖 +8\n【消耗品】便意 +10",
       "price": 30,
       "weight": 0.2,
       "typeAddiction": 0,
@@ -1261,7 +1261,7 @@
     {
       "id": 1333,
       "customTitle": "热红酒",
-      "customDescription": "煮过的红酒，里面扔了橙片和肉桂。冬天在酒保这儿来一杯，从嗓子一路暖到脚底。\n\n【消耗品】醉意 +30\n【消耗品】温暖 +45\n【消耗品】士气 +35\n【消耗品】疾病 -3\n【消耗品】暖身（短时）+1\n【消耗品】毒性 +4",
+      "customDescription": "煮过的红酒，加了橙片和肉桂。\n\n【消耗品】醉意 +30\n【消耗品】温暖 +45\n【消耗品】士气 +35\n【消耗品】疾病 -3\n【消耗品】暖身（短时）+1\n【消耗品】毒性 +4",
       "price": 65,
       "weight": 0.3,
       "typeAddiction": 0,
@@ -1327,7 +1327,7 @@
     {
       "id": 1334,
       "customTitle": "格罗格",
-      "customDescription": "朗姆兑热水，再加一勺糖和柠檬。水手的老方子。\n\n【消耗品】醉意 +40\n【消耗品】温暖 +50\n【消耗品】士气 +35\n【消耗品】饱食 +15\n【消耗品】疾病 -5\n【消耗品】暖身（短时）+2\n【消耗品】毅力 +4\n【消耗品】毒性 +5",
+      "customDescription": "朗姆酒兑热水，加糖和柠檬。\n\n【消耗品】醉意 +40\n【消耗品】温暖 +50\n【消耗品】士气 +35\n【消耗品】饱食 +15\n【消耗品】疾病 -5\n【消耗品】暖身（短时）+2\n【消耗品】毅力 +4\n【消耗品】毒性 +5",
       "price": 80,
       "weight": 0.3,
       "typeAddiction": 0,
@@ -1393,7 +1393,7 @@
     {
       "id": 1341,
       "customTitle": "没味的药水",
-      "customDescription": "喝下去身上那股味儿就淡了，街上没人多看你一眼。偷东西失手，也没人把你当贼。",
+      "customDescription": "遮味儿的药水。喝完身上不显眼，偷东西失手也不会被当成贼。",
       "price": 120,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -1459,7 +1459,7 @@
     {
       "id": 1342,
       "customTitle": "千杯不醉",
-      "customDescription": "苦得发涩。喝完再灌伏特加，跟喝水差不多。",
+      "customDescription": "喝了不容易醉。",
       "price": 120,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -1525,7 +1525,7 @@
     {
       "id": 1343,
       "customTitle": "铁胃药",
-      "customDescription": "胃里像糊了一层老茧。馊的、过期的、滤过的酒精，随便往嘴里倒。",
+      "customDescription": "喝了吃坏东西也不闹肚子。",
       "price": 100,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -1591,7 +1591,7 @@
     {
       "id": 1344,
       "customTitle": "回光返照",
-      "customDescription": "只救命，不治病。真到了那口气上，它能替你挡一下。",
+      "customDescription": "能顶一次要命的伤。",
       "price": 200,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -1657,7 +1657,7 @@
     {
       "id": 1345,
       "customTitle": "猫眼药",
-      "customDescription": "喝完夜里看东西亮堂。别的没什么变化。",
+      "customDescription": "喝了夜里看得清。",
       "price": 90,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -1723,7 +1723,7 @@
     {
       "id": 1346,
       "customTitle": "疾风药",
-      "customDescription": "腿像被谁推着走。跑起来比平时快一截，也更省劲。",
+      "customDescription": "喝了跑得快。",
       "price": 110,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -1789,7 +1789,7 @@
     {
       "id": 1347,
       "customTitle": "力大无穷",
-      "customDescription": "喝完浑身发硬。能多背点东西，别的没指望。",
+      "customDescription": "喝了能多背东西。",
       "price": 100,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -1855,7 +1855,7 @@
     {
       "id": 1348,
       "customTitle": "幸运星",
-      "customDescription": "金黄色的，闻着像蜂蜜。翻垃圾箱的时候手气会好一点。",
+      "customDescription": "喝了翻垃圾手气好。",
       "price": 150,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -1921,7 +1921,7 @@
     {
       "id": 1349,
       "customTitle": "醒酒灵",
-      "customDescription": "苦得舌头发麻。酒全醒了，人也精神了，就是胃里不太舒服。",
+      "customDescription": "解酒药。",
       "price": 60,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -1987,7 +1987,7 @@
     {
       "id": 1350,
       "customTitle": "不明药水",
-      "customDescription": "一锅没熬好的东西，颜色说不清。喝一口，今天算是交代了。",
+      "customDescription": "熬坏了的一锅东西。",
       "price": 5,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -2053,7 +2053,7 @@
     {
       "id": 1351,
       "customTitle": "降灵药",
-      "customDescription": "喝完手不抖了，翻垃圾箱那种细活也能一次做好。",
+      "customDescription": "喝了手稳，做细活一次就成。",
       "price": 180,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -2119,7 +2119,7 @@
     {
       "id": 1352,
       "customTitle": "隐身药水",
-      "customDescription": "喝下去没人理你。伸手就拿，拿多久都行。",
+      "customDescription": "喝了别人看不见你。",
       "price": 260,
       "weight": 0.1,
       "typeAddiction": 0,
@@ -2185,7 +2185,7 @@
     {
       "id": 1322,
       "customTitle": "变了味的威士忌",
-      "customDescription": "酒色清亮，挂杯也对——可味道不对。\n\n【消耗品】醉意 +30\n【消耗品】温暖 +15\n【消耗品】士气 +10\n【消耗品】毒性 +50",
+      "customDescription": "味道不对的威士忌。\n\n【消耗品】醉意 +30\n【消耗品】温暖 +15\n【消耗品】士气 +10\n【消耗品】毒性 +50",
       "iconPath": "assets/icons/ub_whisky_odd.png",
       "price": 300,
       "weight": 0.3,
@@ -2383,7 +2383,7 @@
     {
       "id": 1301,
       "customTitle": "旧项链",
-      "customDescription": "不知道是谁留下的旧项链，坠子上的红石擦一擦还亮。\n\n【饰品】魅力 +6",
+      "customDescription": "一条旧项链。\n\n【饰品】魅力 +6",
       "iconPath": "assets/icons/ub_copper_ring.png",
       "price": 150,
       "weight": 0.05,
@@ -2398,7 +2398,7 @@
     {
       "id": 1302,
       "customTitle": "偷来的自行车",
-      "customDescription": "一辆来路不明的蓝色自行车。骑着它，能多带点东西，也跑得快一点。\n\n【载具】负重 +6\n【载具】移速 +15%",
+      "customDescription": "蓝色自行车。骑着能多带点东西，也快一点。\n\n【载具】负重 +6\n【载具】移速 +15%",
       "iconPath": "assets/icons/ub_stolen_bike.png",
       "price": 800,
       "weight": 0.05,
@@ -2413,7 +2413,7 @@
     {
       "id": 1304,
       "customTitle": "家传银器",
-      "customDescription": "比格斯家传的银器。做工讲究，就是样式老了点。\n\n【饰品】魅力 +10\n【饰品】防御 +8",
+      "customDescription": "比格斯家的银器。\n\n【饰品】魅力 +10\n【饰品】防御 +8",
       "iconPath": "assets/icons/ub_family_silver.png",
       "price": 2000,
       "weight": 0.05,
@@ -2428,7 +2428,7 @@
     {
       "id": 1305,
       "customTitle": "银戒指",
-      "customDescription": "万加铺子里的旧银戒指，内圈磨得发亮。\n\n【饰品】魅力 +5\n【饰品】抗寒 +6",
+      "customDescription": "万加铺子里的旧银戒指。\n\n【饰品】魅力 +5\n【饰品】抗寒 +6",
       "iconPath": "assets/icons/ub_silver_ring.png",
       "price": 300,
       "weight": 0.05,
@@ -2443,7 +2443,7 @@
     {
       "id": 1306,
       "customTitle": "金十字架",
-      "customDescription": "一枚金十字架。信不信由你。\n\n【饰品】防御 +6\n【饰品】抗毒 +9",
+      "customDescription": "一枚金十字架。\n\n【饰品】防御 +6\n【饰品】抗毒 +9",
       "iconPath": "assets/icons/ub_gold_cross.png",
       "price": 500,
       "weight": 0.05,
@@ -2458,7 +2458,7 @@
     {
       "id": 1309,
       "customTitle": "木雕护身符",
-      "customDescription": "万加亲手刻的木雕护身符，背面有看不清的符文。\n\n【饰品】防御 +4\n【饰品】抗毒 +4",
+      "customDescription": "万加刻的木雕护身符，背面有看不清的符文。\n\n【饰品】防御 +4\n【饰品】抗毒 +4",
       "iconPath": "assets/icons/ub_amulet_wood.png",
       "price": 120,
       "weight": 0.05,
@@ -2473,7 +2473,7 @@
     {
       "id": 1310,
       "customTitle": "骨制护身符",
-      "customDescription": "不知道是什么骨头的，摸上去温温的。\n\n【饰品】攻击 +4\n【饰品】魅力 +3",
+      "customDescription": "骨制护身符，摸着有点温。\n\n【饰品】攻击 +4\n【饰品】魅力 +3",
       "iconPath": "assets/icons/ub_amulet_bone.png",
       "price": 180,
       "weight": 0.05,
@@ -2488,7 +2488,7 @@
     {
       "id": 1311,
       "customTitle": "琥珀戒指",
-      "customDescription": "万加从旧货堆里翻出来的琥珀戒指，戒面里像封着一小团火。\n\n【饰品】魅力 +9",
+      "customDescription": "琥珀戒指。\n\n【饰品】魅力 +9",
       "iconPath": "assets/icons/ub_amber_ring.png",
       "price": 400,
       "weight": 0.02,
@@ -2503,7 +2503,7 @@
     {
       "id": 1314,
       "customTitle": "黑暗碎片",
-      "customDescription": "一块黑得发亮的小石头，摸上去冰凉。当年万加就是用这种东西把酒神权杖上的漏洞补上的。\n\n【道具】据说里面还留着一点什么。",
+      "customDescription": "黑得发亮的小石头，摸着冰凉。\n\n【道具】据说里面还留着一点什么。",
       "iconPath": "assets/icons/ub_dark_shard.png",
       "price": 0,
       "weight": 0.05,
@@ -2518,7 +2518,7 @@
     {
       "id": 1315,
       "customTitle": "万加的符文木牌",
-      "customDescription": "木牌上刻着一道看不清的符文。不算护身符，是张「借条」——借了什么，迟早要还。\n\n【饰品】防御 +5\n【饰品】抗毒 +4",
+      "customDescription": "刻着符文的木牌。\n\n【饰品】防御 +5\n【饰品】抗毒 +4",
       "iconPath": "assets/icons/ub_vanga_rune_plaque.png",
       "price": 0,
       "weight": 0.05,
@@ -2533,7 +2533,7 @@
     {
       "id": 1316,
       "customTitle": "埃米尔的骨符",
-      "customDescription": "不知什么骨头磨成的骨环，摸上去阴冷。戴上就欠了一笔。\n\n【饰品】攻击 +6\n【饰品】魅力 +3",
+      "customDescription": "埃米尔给的骨环。\n\n【饰品】攻击 +6\n【饰品】魅力 +3",
       "iconPath": "assets/icons/ub_emil_bone_charm.png",
       "price": 0,
       "weight": 0.05,
@@ -2548,7 +2548,7 @@
     {
       "id": 1317,
       "customTitle": "新家庭的念珠",
-      "customDescription": "一串黑木念珠，坠子是一枚小小的倒十字。戴上它的人都是“家人”——家人之间不讲名字。\n\n【饰品】魅力 +7\n【饰品】防御 +4",
+      "customDescription": "黑木念珠，坠子是小小的倒十字。\n\n【饰品】魅力 +7\n【饰品】防御 +4",
       "iconPath": "assets/icons/ub_newfamily_rosary.png",
       "price": 0,
       "weight": 0.05,
@@ -2563,7 +2563,7 @@
     {
       "id": 1318,
       "customTitle": "圣·莫里斯的旧圣徽",
-      "customDescription": "一枚磨得发亮的旧银牌，正面刻着十字。原来挂在圣像上，现在归你了。\n\n【饰品】防御 +9\n【饰品】抗毒 +7",
+      "customDescription": "旧银牌，正面刻着十字。\n\n【饰品】防御 +9\n【饰品】抗毒 +7",
       "iconPath": "assets/icons/ub_burian_medal.png",
       "price": 0,
       "weight": 0.05,
@@ -2578,7 +2578,7 @@
     {
       "id": 1319,
       "customTitle": "终极豪饮的银杯",
-      "customDescription": "压箱底的银酒杯。杯口磕了几处，杯底还留着酒渍。\n\n【饰品】魅力 +10\n【饰品】防御 +6",
+      "customDescription": "银酒杯，杯口磕了几处。\n\n【饰品】魅力 +10\n【饰品】防御 +6",
       "iconPath": "assets/icons/ub_zachy_silver_cup.png",
       "price": 0,
       "weight": 0.05,
@@ -2593,7 +2593,7 @@
     {
       "id": 1335,
       "customTitle": "旧怀表",
-      "customDescription": "铜壳的旧怀表，表盖上有几道划痕。上了弦还能走，就是慢几分钟。",
+      "customDescription": "铜壳旧怀表。上了弦还能走。",
       "iconPath": "assets/icons/ub_pocket_watch.png",
       "price": 480,
       "weight": 0.2,
@@ -2608,7 +2608,7 @@
     {
       "id": 1336,
       "customTitle": "铜烛台",
-      "customDescription": "黄铜烛台，擦一擦还挺亮。底上压着一圈花纹。",
+      "customDescription": "黄铜烛台。",
       "iconPath": "assets/icons/ub_candlestick.png",
       "price": 260,
       "weight": 0.8,
@@ -2623,7 +2623,7 @@
     {
       "id": 1337,
       "customTitle": "老照片",
-      "customDescription": "一张泛黄的合影。上面的人穿得挺体面，看着挺高兴。",
+      "customDescription": "一张泛黄的合影。",
       "iconPath": "assets/icons/ub_old_photo.png",
       "price": 180,
       "weight": 0.05,
@@ -2638,7 +2638,7 @@
     {
       "id": 1338,
       "customTitle": "青花瓷茶壶",
-      "customDescription": "蓝白瓷的茶壶，壶嘴有个小缺口。摆在架子上挺像那么回事。",
+      "customDescription": "蓝白瓷茶壶，壶嘴有个缺口。",
       "iconPath": "assets/icons/ub_teapot.png",
       "price": 520,
       "weight": 0.6,

@@ -123,6 +123,11 @@
                                               "type": "GiveReputation",
                                               "key": "",
                                               "value": 6
+                                            },
+                                            {
+                                              "type": "SetGlobalBool",
+                                              "key": "UB_S_W4_Done",
+                                              "value": 1
                                             }
                                           ],
                                           "conditions": [],
@@ -291,6 +296,11 @@
                                               "type": "GiveReputation",
                                               "key": "",
                                               "value": 6
+                                            },
+                                            {
+                                              "type": "SetGlobalBool",
+                                              "key": "UB_S_W4_Done",
+                                              "value": 1
                                             }
                                           ],
                                           "conditions": [],
@@ -465,6 +475,11 @@
                                       "type": "GiveReputation",
                                       "key": "",
                                       "value": 6
+                                    },
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W4_Done",
+                                      "value": 1
                                     }
                                   ],
                                   "conditions": [],
@@ -633,6 +648,11 @@
                                       "type": "GiveReputation",
                                       "key": "",
                                       "value": 6
+                                    },
+                                    {
+                                      "type": "SetGlobalBool",
+                                      "key": "UB_S_W4_Done",
+                                      "value": 1
                                     }
                                   ],
                                   "conditions": [],

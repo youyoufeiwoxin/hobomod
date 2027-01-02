@@ -3137,6 +3137,11 @@
                                                               "type": "QuestDone",
                                                               "key": "UB_Wine.Node_Done_0",
                                                               "value": 0
+                                                            },
+                                                            {
+                                                              "type": "SetGlobalBool",
+                                                              "key": "UB_Wine_Done",
+                                                              "value": 1
                                                             }
                                                           ],
                                                           "conditions": [],
@@ -3234,6 +3239,11 @@
                                                               "type": "QuestDone",
                                                               "key": "UB_Wine.Node_Done_0",
                                                               "value": 0
+                                                            },
+                                                            {
+                                                              "type": "SetGlobalBool",
+                                                              "key": "UB_Wine_Done",
+                                                              "value": 1
                                                             }
                                                           ],
                                                           "conditions": [],
@@ -3395,6 +3405,11 @@
                                                               "type": "QuestDone",
                                                               "key": "UB_Wine.Node_Done_0",
                                                               "value": 0
+                                                            },
+                                                            {
+                                                              "type": "SetGlobalBool",
+                                                              "key": "UB_Wine_Done",
+                                                              "value": 1
                                                             }
                                                           ],
                                                           "conditions": [],
@@ -3492,6 +3507,11 @@
                                                               "type": "QuestDone",
                                                               "key": "UB_Wine.Node_Done_0",
                                                               "value": 0
+                                                            },
+                                                            {
+                                                              "type": "SetGlobalBool",
+                                                              "key": "UB_Wine_Done",
+                                                              "value": 1
                                                             }
                                                           ],
                                                           "conditions": [],

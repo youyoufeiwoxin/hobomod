@@ -4276,7 +4276,7 @@
             },
             {
               "type": "GlobalBool",
-              "key": "UB_Chef_G_519",
+              "key": "UB_Chef_G_1321",
               "value": 0
             },
             {
@@ -4286,7 +4286,7 @@
             },
             {
               "type": "Item",
-              "key": "519",
+              "key": "1321",
               "value": 1
             }
           ],
@@ -4352,12 +4352,12 @@
             },
             {
               "type": "GlobalBool",
-              "key": "UB_Chef_G_519",
+              "key": "UB_Chef_G_1321",
               "value": 0
             },
             {
               "type": "Item",
-              "key": "519",
+              "key": "1321",
               "value": 1
             }
           ],

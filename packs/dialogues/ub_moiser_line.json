@@ -27,7 +27,7 @@
           "reactions": [
             {
               "id": "UB_MK_OPEN_R",
-              "text": "成了。凯蒂把最后一步迈过去了。\\n\\n现在的克拉肯，成色稳了——比之前那批强得多。",
+              "text": "成了。凯蒂把最后一步迈过去了。\\n\\n现在的克拉肯，成色稳了，比之前那批强得多。",
               "showNativeExit": false,
               "gameRes": 0,
               "actions": [],
@@ -581,7 +581,7 @@
           "reactions": [
             {
               "id": "UB_MK_ABOVE_R",
-              "text": "好得过头了。\\n\\n上面有人来打过招呼——要抽成。……这事你别管，好好送你的货。",
+              "text": "好得过头了。\\n\\n上面有人来打过招呼，要抽成。……这事你别管，好好送你的货。",
               "showNativeExit": false,
               "gameRes": 0,
               "actions": [],
