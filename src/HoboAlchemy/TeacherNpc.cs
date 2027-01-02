@@ -15,6 +15,7 @@ namespace HoboAlchemy;
 ///  6 教学：教第 n+1 个配方要 信任 ≥ 30+7n；教满 2 个 → 试炼（自己熬一瓶 1343）→ 7
 ///  7 试炼期（交 1343，+15 信任）→ 8 继续教学
 /// 信任值 = 原版 Character.reputations[3100] 那条 X/100；耐心上限 = 原版 Character.GetMaxPatiencePoint = min(信任, 90)。
+/// 对话形状照原版：root 不带文字；玩家只说「……」/「你到底是什么人？」/他刚提过的事；派活、摊牌、教不教全由他开口（他摊牌时也不报地点，让玩家自己去找）。
 /// 耐心自己存一份（teacher_patience_&lt;guid&gt;.json）：每 30 游戏分钟回 1 点；接差事扣耐心；进对话同步到原版 talkable 让原版那个沙漏数字显示。</summary>
 public static class TeacherNpc
 {
@@ -34,7 +35,7 @@ public static class TeacherNpc
     public const string OptWho = "TCH_WHO", OptMutter = "TCH_MUTTER", OptMagic = "TCH_MAGIC", OptAskHerb = "TCH_ASKHERB", OptGiveHerb = "TCH_HERB";
     public const string OptTeach = "UB_TCH_TEACH", OptDone = "TCH_DONE", OptBye = "TCH_BYE", OptWhy = "TCH_WHY";
     public const string OptAskBrew = "TCH_ASKBREW", OptGiveBrew = "TCH_BREW";
-    public const string OptReveal = "TCH_REVEAL", OptReport = "TCH_REPORT", OptHint = "TCH_HINT", OptProgress = "TCH_PROG";
+    public const string OptReveal = "TCH_REVEAL", OptReport = "TCH_REPORT", OptHint = "TCH_HINT", OptProgress = "TCH_PROG", OptWhoIs = "TCH_WHOIS";
     public const string OptWork = "TCH_WORK", OptDeliver = "TCH_DELIVER", OptRemind = "TCH_REMIND";
 
     static ManualLogSource L => AlchemyPlugin.L;
@@ -458,7 +459,6 @@ public static class TeacherNpc
     {
         var o = MkOpt(id, text, false, null); o.nextIndxs.Add(reactIdx); os.Add(o); return os.Count - 1;
     }
-    const string HintText = "……教堂那位神父，布里安。……城东看水晶球的女人，万加。……还有「最后一饮」地窖里供着的那根权杖——去问扎奇。……城外的魔像传说，去问穆勒教授。……再有就是后巷那帮拜撒旦的，马蒂。……凑够三处，回来告诉我。";
 
     public static FMC_Map GetMap()
     {
@@ -499,49 +499,35 @@ public static class TeacherNpc
             root.nextIndxs = new Il2CppSystem.Collections.Generic.List<int>();
             reacts.Add(root); // 0
 
-            string rootText = null;
+            string rootText = null;   // 原版 root 不带文字（172 段原版对话 root 全空）→ 一律不加
             string optId = null, optText = null, reactId = null, reactText = null;
             switch (stage)
             {
                 case S_WHO:
-                    optId = OptWho; optText = "你是哪位？";
+                    optId = OptWho; optText = "你为什么躲在这儿？";
                     reactId = "TCH_R_WHO0"; reactText = "喝你的酒。……一个糟老头子，有什么好问的。";
                     break;
                 case S_MUTTER:
-                    rootText = "他盯着面前的酒杯，嘴唇动了动。杯里的酒面，晃了一下。";
-                    optId = OptMutter; optText = "你刚才念的什么？";
+                    optId = OptMutter; optText = "你刚才嘴里念的什么？";
                     reactId = "TCH_R_MUTTER"; reactText = "……没什么。你听错了。";
                     break;
                 case S_MAGIC:
-                    rootText = "杯子里的酒结了一层薄冰，还冒着白气。";
-                    optId = OptMagic; optText = "你会魔法。";
-                    reactId = "TCH_R_MAGIC"; reactText = "……小声点。会一点。你要是嘴不严，我这条命就没了。……想学？拿株草药来。别声张。";
+                    optId = OptMagic; optText = "你刚才做了什么？酒都结冰了。";
+                    reactId = "TCH_R_MAGIC"; reactText = "……小声点。……会一点。……你要是嘴不严，我这条命就没了。……想学？拿株草药来。别声张。";
                     break;
                 case S_HERB:
                     if (hasHerb)
                     {
-                        rootText = "……草药呢？";
                         optId = OptGiveHerb; optText = "草药，带来了。";
-                        reactId = "TCH_R_HERB"; reactText = "成色还行。……不过想学，光一株草可不够。……先替我跑几天腿吧。";
+                        reactId = "TCH_R_HERB"; reactText = "……成色还行。……不过想学，光一株草可不够。……先替我跑几天腿吧。";
                     }
                     else
                     {
-                        rootText = "……还没弄来？";
-                        optId = OptAskHerb; optText = "草药去哪儿找？";
+                        optId = OptAskHerb; optText = "草药上哪儿找？";
                         reactId = "TCH_R_ASKHERB"; reactText = "垃圾桶、草药铺子，随你找。别声张。";
                     }
                     break;
-                case S_ERRAND:
-                    if (trust >= RevealTrust)
-                    {
-                        rootText = "……行了。你坐下。……有些话，我该跟你说了。";
-                        optId = OptReveal; optText = "你到底是什么人？";
-                        reactId = "TCH_R_REVEAL"; reactText = "……我不是来喝酒的。……上头派我来看这座城——底下到底有多少人碰过那玩意儿，用到了什么地步。……我一个外乡人，自己在街上问这些，活不过两天。……所以我要一双腿。……这城里的魔法痕迹，替我摸清三处，回来告诉我。……办好了，方子的事，我教你。";
-                    }
-                    else rootText = "……来了。";
-                    break;
                 case S_INVEST:
-                    rootText = "……查得怎么样了？";
                     if (traces >= NeedTraces)
                     {
                         optId = OptReport; optText = "我摸清三处了。";
@@ -552,59 +538,51 @@ public static class TeacherNpc
                         optId = OptProgress; optText = "我摸到 " + traces + " 处了。";
                         reactId = "TCH_R_PROG"; reactText = "……还差 " + (NeedTraces - traces) + " 处。……再去。";
                     }
-                    {
-                        int hi = AddReact(reacts, "TCH_R_HINT", HintText);
-                        AddOpt(opts, OptHint, "那些痕迹都在什么地方？", hi);
-                    }
                     break;
                 case S_TRIAL:
                     if (hasBrew)
                     {
-                        rootText = "……熬出来了？";
                         optId = OptGiveBrew; optText = "铁胃药，熬好了。";
                         reactId = "TCH_R_BREW"; reactText = "……嗯。手没抖。……行了，接着学吧。";
                     }
                     else
                     {
-                        rootText = "……药呢？";
                         optId = OptAskBrew; optText = "怎么熬？";
                         reactId = "TCH_R_ASKBREW"; reactText = "两株草药，一味调料。……三样丢进锅，火候自己看。……别熬糊了。";
                     }
                     break;
-                default:   // S_TEACH / S_TEACH2
-                    rootText = "……坐下吧。";
-                    if (!hasNext)
+                default:   // S_TEACH / S_TEACH2：玩家只说「……」，教不教、卡不卡门槛、该不该试炼，全由他开口
+                    if (stage != S_ERRAND)
                     {
-                        optId = OptDone; optText = "还有别的方子吗？";
-                        reactId = "TCH_R_DONE"; reactText = "该教的都教了......剩下的路，你自己走。";
-                    }
-                    else if (trust < need)
-                    {
-                        optId = OptTeach; optText = "教我炼药。";
-                        reactId = "TCH_R_TRUST"; reactText = "……方子我这儿有。可你我的交情，还没到那一步。（信任值 " + trust + "/100，还差 " + (need - trust) + "）……替我多跑几趟活。";
-                    }
-                    else if (stage == S_TEACH && taught == 2)
-                    {
-                        optId = OptTeach; optText = "教我炼药。";
-                        reactId = "TCH_R_GATE"; reactText = "……停。……方子记在脑子里，手不动，等于没学。……把我教你的那一方熬出来——一瓶【铁胃药】，熬好了拿来。……别拿半吊子糊弄我。";
-                    }
-                    else
-                    {
-                        optId = OptTeach; optText = "教我炼药。";
-                        reactId = "TCH_R_TEACH"; reactText = "拿好这一方：" + nextNote + "。药材自己凑，火候自己看。熬坏了，别来找我。";
+                        optId = OptTeach; optText = "……";
+                        if (!hasNext)
+                        {
+                            reactId = "TCH_R_DONE"; reactText = "该教的都教了......剩下的路，你自己走。";
+                        }
+                        else if (trust < need)
+                        {
+                            reactId = "TCH_R_TRUST"; reactText = "……方子我这儿有。可你我的交情，还没到那一步。\n（信任值 " + trust + "/100，还差 " + (need - trust) + "）";
+                        }
+                        else if (stage == S_TEACH && taught == 2)
+                        {
+                            reactId = "TCH_R_GATE"; reactText = "……停。……方子记在脑子里，手不动，等于没学。……把我教你的那一方熬出来——一瓶【铁胃药】，熬好了拿来。……别拿半吊子糊弄我。";
+                        }
+                        else
+                        {
+                            reactId = "TCH_R_TEACH"; reactText = "……拿好这一方：" + nextNote + "。药材自己凑，火候自己看。熬坏了，别来找我。";
+                        }
                     }
                     break;
             }
             if (!string.IsNullOrEmpty(rootText)) root.t = rootText;
 
-            int rAIdx = -1;
             if (!string.IsNullOrEmpty(optId) && !string.IsNullOrEmpty(reactId))
             {
-                rAIdx = AddReact(reacts, reactId, reactText);
+                int rAIdx = AddReact(reacts, reactId, reactText);
                 AddOpt(opts, optId, optText, rAIdx);
             }
 
-            // 小差事（stage >= 跑腿期）
+            // 小差事：跑腿期 / 调查期 用「……」让他自己开口；试炼期 / 教学期另给「有要我跑的吗？」
             if (stage >= S_ERRAND)
             {
                 if (eid == 0)
@@ -612,7 +590,8 @@ public static class TeacherNpc
                     var nd = NextErrand(es);
                     bool affordable = nd != null && pat >= nd.cost;
                     int ri = AddReact(reacts, "TCH_R_WORK", affordable ? nd.ask : "……今天没那个兴致。……改天吧。");
-                    AddOpt(opts, OptWork, "有什么要跑的腿？", ri);
+                    string workLabel = (stage == S_ERRAND || stage == S_INVEST) ? "……" : "有要我跑的吗？";
+                    AddOpt(opts, OptWork, workLabel, ri);
                 }
                 else
                 {
@@ -630,11 +609,15 @@ public static class TeacherNpc
                 }
             }
 
-            // 闲聊（跑腿期起）
-            if (stage >= S_ERRAND)
+            // 「你到底是什么人？」——阶段 2 起就能问；交情不够一句打发，信任 ≥ 30 才摊牌（只给委托，不给地点）
+            if (stage == S_MAGIC || stage == S_HERB || stage == S_ERRAND)
             {
-                int why = AddReact(reacts, "TCH_R_WHY", "……这条街上，没人会多看一眼一个醉老头子。……二十年前，城那边的人可不这么想。……问那么多干什么。");
-                AddOpt(opts, OptWhy, "你为什么躲在这儿？", why);
+                bool reveal = stage == S_ERRAND && trust >= RevealTrust;
+                int ri = AddReact(reacts, reveal ? "TCH_R_REVEAL" : "TCH_R_WHOIS",
+                    reveal
+                    ? "……我不是来喝酒的。……上头派我来看这座城——底下到底有多少人碰过那玩意儿，用到了什么地步。……我一个外乡人，自己在街上问这些，活不过两天。……这城里用过魔法的地方，替我找。找到三处，回来告诉我。……办好了，方子的事，我教你。"
+                    : "……一个糟老头子。喝你的酒。");
+                AddOpt(opts, OptWhoIs, "你到底是什么人？", ri);
             }
 
             var oBye = MkOpt(OptBye, "[离开]", true, "#bb786b");
@@ -682,7 +665,7 @@ public static class TeacherNpc
                 }
                 return;
             }
-            if (id == OptReveal)
+            if (id == OptWhoIs)
             {
                 if (st == S_ERRAND && Trust() >= RevealTrust) { SetStage(S_INVEST); L.LogInfo("[Teacher] stage 4 -> 5 (reveal, investigate)"); }
                 return;
