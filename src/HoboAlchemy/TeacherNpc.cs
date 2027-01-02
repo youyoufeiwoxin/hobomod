@@ -20,8 +20,9 @@ public static class TeacherNpc
     public const string NpcName = "卡雷尔";
     public const uint HerbId = 383;
     public const string OptWho = "TCH_WHO", OptMutter = "TCH_MUTTER", OptMagic = "TCH_MAGIC", OptAskHerb = "TCH_ASKHERB", OptGiveHerb = "TCH_HERB", OptTeach = "UB_TCH_TEACH", OptDone = "TCH_DONE", OptBye = "TCH_BYE";
-    public const string OptAskBrew = "TCH_ASKBREW", OptGiveBrew = "TCH_BREW", OptWhy = "TCH_WHY";
+    public const string OptAskBrew = "TCH_ASKBREW", OptGiveBrew = "TCH_BREW", OptWhy = "TCH_WHY", OptWine = "TCH_WINE";
     public const uint BrewPotionId = 1343;   // 铁胃药（第二道门槛：学徒试炼——自己熬一瓶来）
+    public const uint WineId = 651;          // 伏特加（给他带一瓶，信任值 +10）
     static ManualLogSource L => AlchemyPlugin.L;
 
     static string StageFile() { return "teacher_stage_" + HoboCore.SaveScope.WorldKey() + ".json"; }
@@ -63,6 +64,55 @@ public static class TeacherNpc
         catch (Exception e) { L.LogWarning("[Teacher] head: " + e.Message); }
     }
 
+    // ---- 信任值（原版 Character.reputations[3100]，对话界面的「信任值 X/100」条）----
+    // 门槛和它挂钩：教第 n+1 个配方需要 信任值 >= 30 + 7*n（n=已教配方数）；不够就说「交情还没到那一步」。
+    // 来源：你是哪位 +5 / 你刚才念的什么 +5 / 你会魔法 +10 / 草药 +10 / 每教一个配方 +5 / 试炼(铁胃药) +15 / 送一瓶伏特加 +10（可重复，封顶 100）。
+    public static int Trust()
+    {
+        try { int v = 0; if (Character.GetReputation((NPCAttributes.Archetype)ArchId, out v)) return v; } catch { }
+        return 0;
+    }
+    public static int TrustNeed(int taught) { return 30 + 7 * taught; }
+    public static void AddTrust(int delta)
+    {
+        try
+        {
+            if (delta == 0) return;
+            EnsureReputation();
+            int cur = Trust();
+            int nv = cur + delta; if (nv < 0) nv = 0; if (nv > 100) nv = 100;
+            if (nv == cur) return;
+            bool ok = Character.ChangeReputation((NPCAttributes.Archetype)ArchId, nv - cur);
+            L.LogInfo("[Teacher] trust " + cur + " -> " + nv + " (" + (delta > 0 ? "+" : "") + delta + ") ok=" + ok);
+            try { var gm = UI.GUIManager.Instance; var gc = gm != null ? gm.gUIConversation : null; if (gc != null) gc.ActualizeReputationSlider(nv - cur); } catch { }
+        }
+        catch (Exception e) { L.LogWarning("[Teacher] AddTrust: " + e.Message); }
+    }
+    static int TaughtCount()
+    {
+        try { var l = HoboCore.StateFile.Load<System.Collections.Generic.List<uint>>(TaughtFile()); return l != null ? l.Count : 0; }
+        catch { return 0; }
+    }
+    // 旧存档/旧进度没有信任值 → 按 stage 与已教配方数把下限补齐（不重复加）
+    public static void EnsureTrustFloor()
+    {
+        try
+        {
+            int st = Stage(); int taught = TaughtCount();
+            int floor = 0;
+            if (st >= 1) floor += 5;
+            if (st >= 2) floor += 5;
+            if (st >= 3) floor += 10;
+            if (st >= 4) floor += 10;
+            if (st >= 6) floor += 15;
+            floor += 5 * taught;
+            if (floor > 100) floor = 100;
+            int cur = Trust();
+            if (cur < floor) AddTrust(floor - cur);
+        }
+        catch (Exception e) { L.LogWarning("[Teacher] EnsureTrustFloor: " + e.Message); }
+    }
+
     public static void EnsureInjected(Game.Inside inside)
     {
         try
@@ -71,6 +121,7 @@ public static class TeacherNpc
             PlaceOfInterest.PlaceType pt;
             try { pt = inside.MyPlaceType; } catch { return; }
             if (pt != PlaceOfInterest.PlaceType.Pub) return;
+            EnsureTrustFloor();
             var ar = inside.Archetypes;
             if (ar == null) { ar = new Il2CppSystem.Collections.Generic.List<NPCAttributes.Archetype>(); inside.Archetypes = ar; }
             for (int k = 0; k < ar.Count; k++) if ((int)ar[k] == ArchId) return;
@@ -190,6 +241,11 @@ public static class TeacherNpc
             try { hasHerb = Character.Instance.GetCountOfItemFromInventory(HerbId) > 0; } catch { }
             bool hasBrew = false;
             try { hasBrew = Character.Instance.GetCountOfItemFromInventory(BrewPotionId) > 0; } catch { }
+            bool hasWine = false;
+            try { hasWine = Character.Instance.GetCountOfItemFromInventory(WineId) > 0; } catch { }
+            int taught = TaughtCount();
+            int trust = Trust();
+            int need = TrustNeed(taught);
 
             var map = new FMC_Map();
             map.isHobo = false; map.archetype = (NPCAttributes.Archetype)ArchId; map.title = NpcName;
@@ -249,7 +305,13 @@ public static class TeacherNpc
                     break;
                 default:
                     rootText = "……坐下吧。";
-                    if (stage == 4 && known == 3)
+                    if (trust < need)
+                    {
+                        // 门槛和信任值挂钩：交情不够，不教（提示还差多少，送酒可加）
+                        optId = OptTeach; optText = "教我炼药。";
+                        reactId = "TCH_R_TRUST"; reactText = "……方子我这儿有。可你我的交情，还没到那一步。（信任值 " + trust + "/100，还差 " + (need - trust) + "）……要真想学，就常来坐坐。";
+                    }
+                    else if (stage == 4 && taught == 2)
                     {
                         // 教完两方（1342/1343）后，第三次“教我炼药”改成学徒试炼：自己熬一瓶铁胃药来，拿来才继续教
                         optId = OptTeach; optText = "教我炼药。";
@@ -271,15 +333,20 @@ public static class TeacherNpc
 
             var rA = MkReact(reactId, reactText);
             reacts.Add(rA); // 1
+            int rAIdx = 1;
 
             bool addWhy = (stage == 4 || stage == 6);   // 学徒阶段的闲聊：问他为什么躲在这儿
-            FMC_Reaction rWhy = null;
-            if (addWhy) { rWhy = MkReact("TCH_R_WHY", "……这条街上，没人会多看一眼一个醉老头子。……二十年前，城那边的人可不这么想。……问那么多干什么，学你的。"); reacts.Add(rWhy); /* 2 */ }
+            FMC_Reaction rWhy = null; int whyReactIdx = -1;
+            if (addWhy) { rWhy = MkReact("TCH_R_WHY", "……这条街上，没人会多看一眼一个醉老头子。……二十年前，城那边的人可不这么想。……问那么多干什么，学你的。"); whyReactIdx = reacts.Count; reacts.Add(rWhy); }
 
-            var oA = MkOpt(optId, optText, false, null); oA.nextIndxs.Add(1);
+            bool addWine = (stage >= 4 && stage <= 6) && hasWine && trust < 100;   // 递酒：信任 +10，可重复到 100
+            FMC_Reaction rWine = null; int wineReactIdx = -1;
+            if (addWine) { rWine = MkReact("TCH_R_WINE", "……嗯。……算你还有点眼力见儿。……这话我记下了。"); wineReactIdx = reacts.Count; reacts.Add(rWine); }
+
+            var oA = MkOpt(optId, optText, false, null); oA.nextIndxs.Add(rAIdx);
             opts.Add(oA); // 0
-            int whyIdx = -1;
-            if (addWhy) { whyIdx = opts.Count; var oWhy = MkOpt(OptWhy, "你为什么躲在这儿？", false, null); oWhy.nextIndxs.Add(2); opts.Add(oWhy); }
+            if (addWhy) { var oWhy = MkOpt(OptWhy, "你为什么躲在这儿？", false, null); oWhy.nextIndxs.Add(whyReactIdx); opts.Add(oWhy); }
+            if (addWine) { var oWine = MkOpt(OptWine, "（递给他一瓶伏特加）", false, null); oWine.nextIndxs.Add(wineReactIdx); opts.Add(oWine); }
             var oBye = MkOpt(OptBye, "[离开]", true, "#bb786b");
             opts.Add(oBye);
             int byeIdx = opts.Count - 1;
@@ -287,10 +354,11 @@ public static class TeacherNpc
             for (int oi = 0; oi < opts.Count; oi++) root.nextIndxs.Add(oi);
             rA.nextIndxs.Add(byeIdx); // 反应后只剩 [离开]，要推进得重新对话
             if (rWhy != null) rWhy.nextIndxs.Add(byeIdx);
+            if (rWine != null) rWine.nextIndxs.Add(byeIdx);
 
             map.reacts = reacts; map.opts = opts; map.firstIndx = 0;
             try { map.AfterDeserialize(); } catch (Exception ex) { L.LogWarning("[Teacher] AfterDeserialize: " + ex.Message); }
-            L.LogInfo("[Teacher] map built: stage=" + stage + " total=" + total + " known=" + known + " next=" + nextId + " hasHerb=" + hasHerb + " opt=" + optId);
+            L.LogInfo("[Teacher] map built: stage=" + stage + " trust=" + trust + "/" + need + " taught=" + taught + " total=" + total + " known=" + known + " next=" + nextId + " hasHerb=" + hasHerb + " hasWine=" + hasWine + " opt=" + optId);
             return map;
         }
         catch (Exception e)
@@ -309,15 +377,16 @@ public static class TeacherNpc
         {
             if (myOption == null) return;
             string id = myOption.id; int st = Stage();
-            if (id == OptWho && st == 0) { SetStage(1); L.LogInfo("[Teacher] stage 0 -> 1"); return; }
-            if (id == OptMutter && st == 1) { SetStage(2); L.LogInfo("[Teacher] stage 1 -> 2"); return; }
-            if (id == OptMagic && st == 2) { SetStage(3); L.LogInfo("[Teacher] stage 2 -> 3 (ask herb)"); return; }
+            if (id == OptWho && st == 0) { SetStage(1); AddTrust(5); L.LogInfo("[Teacher] stage 0 -> 1"); return; }
+            if (id == OptMutter && st == 1) { SetStage(2); AddTrust(5); L.LogInfo("[Teacher] stage 1 -> 2"); return; }
+            if (id == OptMagic && st == 2) { SetStage(3); AddTrust(10); L.LogInfo("[Teacher] stage 2 -> 3 (ask herb)"); return; }
             if (id == OptGiveHerb)
             {
                 int cnt = 0; try { cnt = Character.Instance.GetCountOfItemFromInventory(HerbId); } catch { }
                 if (cnt <= 0) { L.LogInfo("[Teacher] give: no herb"); return; }
                 try { bool del; Character.Instance.RemoveItem(HerbId, 1, true, out del); } catch (Exception ee) { L.LogWarning("[Teacher] take herb: " + ee.Message); }
                 SetStage(4);
+                AddTrust(10);
                 L.LogInfo("[Teacher] stage 3 -> 4 (herb " + cnt + "->" + (cnt - 1) + "), teaching unlocked");
                 return;
             }
@@ -327,13 +396,14 @@ public static class TeacherNpc
                 if (st < 4) { L.LogInfo("[Teacher] teach blocked (stage=" + st + ")"); return; }
                 var beh = AlchemyBehaviour.Inst; var db = beh != null ? beh.Db : null;
                 if (beh == null || db == null || db.recipes == null) return;
-                int knownNow = 0;
-                for (int k = 0; k < db.recipes.Count; k++) if (beh.KnowsRecipe(db.recipes[k].result)) knownNow++;
-                if (st == 4 && knownNow == 3) { SetStage(5); L.LogInfo("[Teacher] stage 4 -> 5 (brew trial: 铁胃药 1343)"); return; }
+                int taughtNow = TaughtCount();
+                int needNow = TrustNeed(taughtNow);
+                if (Trust() < needNow) { L.LogInfo("[Teacher] teach blocked by trust: trust=" + Trust() + " need=" + needNow + " taught=" + taughtNow); return; }
+                if (st == 4 && taughtNow == 2) { SetStage(5); L.LogInfo("[Teacher] stage 4 -> 5 (brew trial: 铁胃药 1343)"); return; }
                 for (int i = 0; i < db.recipes.Count; i++)
                 {
                     var rc = db.recipes[i];
-                    if (!beh.KnowsRecipe(rc.result)) { beh.LearnRecipe(rc.result); RecordTaught(rc.result); L.LogInfo("[Teacher] taught recipe result=" + rc.result + " (" + rc.note + ")"); break; }
+                    if (!beh.KnowsRecipe(rc.result)) { beh.LearnRecipe(rc.result); RecordTaught(rc.result); AddTrust(5); L.LogInfo("[Teacher] taught recipe result=" + rc.result + " (" + rc.note + ")"); break; }
                 }
             }
             if (id == OptGiveBrew)
@@ -342,7 +412,17 @@ public static class TeacherNpc
                 if (cnt2 <= 0) { L.LogInfo("[Teacher] give brew: none"); return; }
                 try { bool del; Character.Instance.RemoveItem(BrewPotionId, 1, true, out del); } catch (Exception ee) { L.LogWarning("[Teacher] take brew: " + ee.Message); }
                 SetStage(6);
+                AddTrust(15);
                 L.LogInfo("[Teacher] stage 5 -> 6 (铁胃药 " + cnt2 + "->" + (cnt2 - 1) + ")");
+                return;
+            }
+            if (id == OptWine)
+            {
+                int cnt3 = 0; try { cnt3 = Character.Instance.GetCountOfItemFromInventory(WineId); } catch { }
+                if (cnt3 <= 0) { L.LogInfo("[Teacher] wine: none"); return; }
+                try { bool del; Character.Instance.RemoveItem(WineId, 1, true, out del); } catch (Exception ee) { L.LogWarning("[Teacher] take wine: " + ee.Message); }
+                AddTrust(10);
+                L.LogInfo("[Teacher] wine given (" + cnt3 + "->" + (cnt3 - 1) + ")");
                 return;
             }
         }
