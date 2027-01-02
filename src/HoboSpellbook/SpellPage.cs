@@ -863,7 +863,7 @@ public partial class SpellBehaviour : MonoBehaviour
         try
         {
             if (Input.GetMouseButtonDown(0)) { _pendingTabT = Time.unscaledTime; _pendingTabPos = Input.mousePosition; }
-            if (_pendingTabT < 0f || Time.unscaledTime - _pendingTabT > 0.8f) return;
+            if (_pendingTabT < 0f || Time.unscaledTime - _pendingTabT > 1.2f) return;
             if (sheet == null || sheet.primaryMenu == null || sheet.primaryMenu.menuImgs == null) return;
             var pms = sheet.primaryMenu.menuImgs;
             for (int i = 0; i < pms.Length; i++)

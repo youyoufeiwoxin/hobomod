@@ -76,9 +76,77 @@ public static class TeacherNpc
             for (int k = 0; k < ar.Count; k++) if ((int)ar[k] == ArchId) return;
             ar.Add((NPCAttributes.Archetype)ArchId);
             inside.Archetypes = ar;
+            EnsureReputation();
             L.LogInfo("[Teacher] injected arch 3100 into Pub inside (count=" + inside.Archetypes.Count + ")");
         }
         catch (Exception e) { L.LogWarning("[Teacher] inject: " + e.Message); }
+    }
+
+    // v2.87：把 3100 写进原版数据——世界加载时一次性塞进 Pub 的 Inside.Archetypes（不再是等 SetInside 才临时塞），
+    // 并补登记 ArchetypeInfo（ArchetypesManager.archetypes，缺了会回退 default）和声望字典条目。
+    static bool _archetypeInfoOk; static bool _dictWarned;
+    public static void EnsureReputation()
+    {
+        try
+        {
+            if (Character.reputations == null) return;
+            var key = (NPCAttributes.Archetype)ArchId;
+            if (!Character.reputations.ContainsKey(key)) Character.reputations[key] = 0;
+        }
+        catch (Exception e) { L.LogWarning("[Teacher] EnsureReputation: " + e.Message); }
+    }
+
+    public static void EnsureArchetypeInfo()
+    {
+        try
+        {
+            var sbf = System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public;
+            object raw = null;
+            var f = typeof(Game.ArchetypesManager).GetField("archetypes", sbf);
+            if (f != null) raw = f.GetValue(null);
+            if (raw == null) { var pr = typeof(Game.ArchetypesManager).GetProperty("archetypes", sbf); if (pr != null) raw = pr.GetValue(null); }
+            var dict = raw as Il2CppSystem.Collections.Generic.Dictionary<NPCAttributes.Archetype, Game.ArchetypeInfo>;
+            if (dict == null) { if (!_dictWarned) { _dictWarned = true; L.LogWarning("[Teacher] EnsureArchetypeInfo: dict null raw=" + (raw != null ? raw.GetType().FullName : "null")); } return; }
+            if (dict.ContainsKey((NPCAttributes.Archetype)ArchId)) { _archetypeInfoOk = true; return; }
+            Game.ArchetypeInfo src = null;
+            try { if (dict.ContainsKey((NPCAttributes.Archetype)5)) src = dict[(NPCAttributes.Archetype)5]; } catch { }   // Specific_Hektor（也泡在 Pub）
+            if (src == null) { foreach (var kv in dict) { src = kv.Value; if (src != null) break; } }
+            if (src == null) return;
+            var info = new Game.ArchetypeInfo();
+            info.voiceType = src.voiceType; info.voiceIndex = src.voiceIndex; info.defaultBT = src.defaultBT;
+            info.shopTable = src.shopTable; info.sellTable = src.sellTable; info.beggingPrimTable = src.beggingPrimTable; info.beggingSecondTable = src.beggingSecondTable;
+            info.pricePercentSell = src.pricePercentSell; info.pricePercentShop = src.pricePercentShop;
+            info.isRandom = src.isRandom; info.randomMin = src.randomMin; info.randomMax = src.randomMax; info.differentMinMax = src.differentMinMax;
+            info.defense = src.defense; info.strength = src.strength; info.criticalChance = src.criticalChance;
+            dict[(NPCAttributes.Archetype)ArchId] = info;
+            _archetypeInfoOk = true;
+            L.LogInfo("[Teacher] archetype info registered for 3100 (clone of 5)");
+        }
+        catch (Exception e) { L.LogWarning("[Teacher] EnsureArchetypeInfo: " + e.Message); }
+    }
+
+    public static void EnsureWorld()
+    {
+        try
+        {
+            var pm = UnityEngine.Object.FindObjectOfType<Game.Props_Manager>();
+            var arr = pm != null ? pm.allInsides : null;
+            int n = 0;
+            if (arr != null)
+            {
+                for (int i = 0; i < arr.Length; i++)
+                {
+                    var ins = arr[i]; if (ins == null) continue;
+                    PlaceOfInterest.PlaceType pt; try { pt = ins.MyPlaceType; } catch { continue; }
+                    if (pt != PlaceOfInterest.PlaceType.Pub) continue;
+                    EnsureInjected(ins); n++;
+                }
+            }
+            EnsureArchetypeInfo();
+            EnsureReputation();
+            L.LogInfo("[Teacher] EnsureWorld: pub insides=" + n + " archetypeInfo=" + _archetypeInfoOk);
+        }
+        catch (Exception e) { L.LogWarning("[Teacher] EnsureWorld: " + e.Message); }
     }
 
     static FMC_Reaction MkReact(string id, string text)
@@ -319,4 +387,22 @@ public static class PatchTeacherHead
 public static class PatchTeacherTeach
 {
     public static void Postfix(FMC_Option myOption) { TeacherNpc.OnSelect(myOption); }
+}
+
+[HarmonyPatch(typeof(Game.ArchetypesManager), "LoadArchetypesInGames")]
+public static class PatchTeacherArchetypeInfo
+{
+    public static void Postfix() { TeacherNpc.EnsureArchetypeInfo(); }
+}
+
+[HarmonyPatch(typeof(Game.Inside), "GetInsiders")]
+public static class PatchTeacherInsiders
+{
+    public static void Prefix(Game.Inside __instance) { TeacherNpc.EnsureInjected(__instance); }
+}
+
+[HarmonyPatch(typeof(Game.Props_Manager), "Instance_OnSceneEntered")]
+public static class PatchTeacherWorld2
+{
+    public static void Postfix() { TeacherNpc.EnsureWorld(); }
 }
