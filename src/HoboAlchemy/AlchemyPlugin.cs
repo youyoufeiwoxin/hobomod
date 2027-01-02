@@ -551,6 +551,14 @@ public class AlchemyBehaviour : MonoBehaviour
                     for (int i = 0; i < Math.Max(1, n); i++) { var gi = ItemDatabase.GetItem(gid, 1, false, true); Character.Instance.AddItemToInventory(gi, true); } return "gave " + gid + " x" + n;
                 case "hooks": return HoboCore.HookRegistry.Status();
                 case "learn": { if (p.Length < 2) return "need id|all"; if (p[1] == "all") { foreach (var r in _db.recipes) _known.Add(r.result); SaveKnown(); return "learned all known=" + _known.Count; } uint lid; if (!uint.TryParse(p[1], out lid)) return "bad id"; _known.Add(lid); SaveKnown(); return "learned " + lid + " known=" + _known.Count; }
+                case "drink": { uint did; if (p.Length >= 2 && uint.TryParse(p[1], out did)) { Character.Instance.ConsumeItem(did); return "drank " + did + " fx=" + PotionEffects.Status(); } return "need id"; }
+                case "teacher": {
+                    if (p.Length >= 3 && p[1] == "trace") { int a; if (!int.TryParse(p[2], out a)) return "bad arch"; TeacherNpc.NoteTrace(a); return "traces=" + TeacherNpc.TraceCount(); }
+                    if (p.Length >= 3 && p[1] == "trust") { int t; if (!int.TryParse(p[2], out t)) return "bad n"; TeacherNpc.AddTrust(t - TeacherNpc.Trust()); return "trust=" + TeacherNpc.Trust(); }
+                    if (p.Length >= 3 && p[1] == "pat") { int v; if (!int.TryParse(p[2], out v)) return "bad n"; TeacherNpc.DevSetPatience(v); return "pat=" + TeacherNpc.PatienceCur() + "/" + TeacherNpc.PatienceMax(); }
+                    if (p.Length >= 3 && p[1] == "stage") { int v; if (!int.TryParse(p[2], out v)) return "bad n"; TeacherNpc.DevSetStage(v); return "stage=" + TeacherNpc.Stage(); }
+                    return "cash=" + (Character.Instance != null ? Character.Instance.cash : -1) + " stage=" + TeacherNpc.Stage() + " trust=" + TeacherNpc.Trust() + " taught=" + TeacherNpc.TaughtCount() + " pat=" + TeacherNpc.PatienceCur() + "/" + TeacherNpc.PatienceMax() + " traces=" + TeacherNpc.TraceCount() + " errand=" + TeacherNpc.ErrandId() + " drank=" + TeacherNpc.ErrandDrank();
+                }
                 case "state": return "reg=" + _registered + " db=" + (_db != null) + " mats=" + (_db != null ? _db.materials.Count : 0) + " recipes=" + (_db != null ? _db.recipes.Count : 0) + " known=" + _known.Count + " mana=" + ManaFile.Read().ToString("F1") + " fx=" + PotionEffects.Status();
                 case "use": { uint uid; if (p.Length >= 2 && uint.TryParse(p[1], out uid)) { PotionEffects.OnConsumed(uid); return "use " + uid + " fx=" + PotionEffects.Status(); } return "need id"; }
                 case "fx": return PotionEffects.Status();
